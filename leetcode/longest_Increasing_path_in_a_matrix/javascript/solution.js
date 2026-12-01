@@ -12,45 +12,45 @@ class Solution {
       const ROWS = matrix.length;
       const COLS = matrix[0].length;
       const DIRECTIONS = [[-1, 0], [1, 0], [0, -1], [0, 1]];
-      // memoization for longest increating path values
+      // memoization for longest increasing path values
       // memo[row][col] = lip value
       const memo = Array.from({ length: ROWS }, () => Array(COLS).fill(-1));
 
       const dfs = (row, col, prevVal) => {
          if (
-            row === -1 ||
-            col === -1 ||
-            row === ROWS ||
-            col === COLS ||
-            matrix[row][col] <= prevVal
-         )
-            return 0
-         else if (memo[row][col] !== -1)
-            return memo[row][col]
+            row === -1 || row === ROWS
+            || col === -1 || col === COLS
+            || matrix[row][col] <= prevVal
+         ) {
+            return 0;
+         }
+         else if (memo[row][col] !== -1) {
+            return memo[row][col];
+         }
 
          let lis = 1;
-         for (const [dr, dc] of DIRECTIONS) {
-            const [r, c] = [row + dr, col + dc];
-            lis = Math.max(lis, 1 + dfs(r, c, matrix[row][col]));
-         }
-         memo[row][col] = lis;
-         return lis
-      }
 
-      for (let row = 0; row < ROWS; row++) {
-         for (let col = 0; col < COLS; col++) {
-            dfs(row, col, -1);
+         for (const [dr, dc] of DIRECTIONS) {
+            lis = Math.max(
+               lis,
+               1 + dfs(row + dr, col + dc, matrix[row][col])
+            );
          }
+
+         memo[row][col] = lis;
+         return lis;
       }
 
       let lis = 1;
+
       for (let row = 0; row < ROWS; row++) {
          for (let col = 0; col < COLS; col++) {
-            lis = Math.max(lis, memo[row][col]);
+            lis = Math.max(lis, dfs(row, col, -1));
          }
       }
-      return lis
-   };
+
+      return lis;
+   }
 }
 
 

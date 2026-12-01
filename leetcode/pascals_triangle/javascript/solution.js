@@ -11,18 +11,20 @@ class Solution {
    generate(rowCount) {
       const triangle = [];
 
-      for (let index = 1; index <= rowCount; index++) {
-         const row = Array(index).fill(1);
+      for (let idx = 1; idx < rowCount + 1; idx++) {
+         const row = Array(idx).fill(1);
 
-         for (let col = 0; col < index - 2; col++) {
+         for (let col = 0; col < idx - 2; col++) {
             row[col + 1] = (
                triangle[triangle.length - 1][col] + 
                triangle[triangle.length - 1][col + 1]
             );
          }
+
          triangle.push(row);
       }
-      return triangle
+
+      return triangle;
    }
 }
 

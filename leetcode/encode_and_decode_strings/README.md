@@ -1,24 +1,15 @@
 # Encode and Decode Strings
 https://neetcode.io/problems/string-encode-and-decode
 
-<p>
-Design an algorithm to encode a list of strings to a string. The encoded string is then sent over the network and is decoded back to the original list of strings.
+<p>Design an algorithm to <mark data-md-highlight="">encode</mark> <b>a list of strings</b> to <b>a string</b>. The <mark data-md-highlight="">encode</mark>d string is then sent over the network and is <mark data-md-highlight="">decode</mark>d back to the original list of strings.</p> <p>Machine 1 (sender) has the function:</p> <div class="lc-example"><pre>string <mark data-md-highlight="">encode</mark>(vector&lt;string&gt; strs) {
+  // ... your code
+  return <mark data-md-highlight="">encode</mark>d_string;
+}</pre><button type="button" class="lc-example__copy" aria-label="Copy"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 21H8V7h11m0-2H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2m-3-4H4a2 2 0 0 0-2 2v14h2V3h12z"></path></svg></button></div> <p>Machine 2 (receiver) has the function:</p> <div class="lc-example"><pre>vector&lt;string&gt; <mark data-md-highlight="">decode</mark>(string s) {
+  //... your code
+  return strs;
+}
+</pre><button type="button" class="lc-example__copy" aria-label="Copy"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 21H8V7h11m0-2H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2m-3-4H4a2 2 0 0 0-2 2v14h2V3h12z"></path></svg></button></div> <p>So Machine 1 does:</p> <div class="lc-example"><pre>string <mark data-md-highlight="">encode</mark>d_string = <mark data-md-highlight="">encode</mark>(strs);
+</pre><button type="button" class="lc-example__copy" aria-label="Copy"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 21H8V7h11m0-2H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2m-3-4H4a2 2 0 0 0-2 2v14h2V3h12z"></path></svg></button></div> <p>and Machine 2 does:</p> <div class="lc-example"><pre>vector&lt;string&gt; strs2 = <mark data-md-highlight="">decode</mark>(<mark data-md-highlight="">encode</mark>d_string);
+</pre><button type="button" class="lc-example__copy" aria-label="Copy"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 21H8V7h11m0-2H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2m-3-4H4a2 2 0 0 0-2 2v14h2V3h12z"></path></svg></button></div> <p><code>strs2</code> in Machine 2 should be the same as <code>strs</code> in Machine 1.</p> <p>Implement the <code><mark data-md-highlight="">encode</mark></code> and <code><mark data-md-highlight="">decode</mark></code> methods.</p> <p>You are not allowed to&nbsp;solve the problem using any serialize methods (such as <code>eval</code>).</p> 
 
-Please implement encode and decode
-
-Because the string may contain any of the 256 legal ASCII characters, your algorithm must be able to handle any character that may appear
-
-Do not rely on any libraries, the purpose of this problem is to implement the "encode" and "decode" algorithms on your own
-</p>
-
-<pre>
-<b>Example 1:</b>
-Input: ["code","site","who","you"]
-Output:["code","site","who","you"]
-</pre>
-
-<pre>
-<b>Example 2:</b>
-Input: ["we","say",":","yes"]
-Output: ["we","say",":","yes"]
-</pre>
+<p><strong>Constraints:</strong></p> <ul> <li><code>1 &lt;= strs.length &lt;= 200</code></li> <li><code>0 &lt;= strs[i].length &lt;= 200</code></li> <li><code>strs[i]</code> contains any possible characters out of <code>256</code> valid ASCII characters.</li> </ul> <p>&nbsp;</p> <p><strong>Follow up: </strong>Could you write a generalized algorithm to work on any possible set of characters?</p>

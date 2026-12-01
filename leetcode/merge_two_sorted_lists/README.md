@@ -1,32 +1,17 @@
 # Merge Two Sorted Lists
 https://leetcode.com/problems/merge-two-sorted-lists/
 
-<p>
-You are given the heads of two sorted linked lists list1 and list2.
+<p>You are given the heads of two sorted linked lists <code>list1</code> and <code>list2</code>.</p>
 
-Merge the two lists into one sorted list. The list should be made by splicing together the nodes of the first two lists.
+<p>Merge the two lists into one <strong>sorted</strong> list. The merged list must contain all the original nodes, with their links rearranged so that the values are in non-decreasing order.</p>
 
-Return the head of the merged linked list.
-</p>
+<p>Return <em>the head of the merged linked list</em>.</p>
 
-<pre>
-<b>Example 1:</b>
-Input: list1 = [1,2,4]
-1 &rarr; 2 &rarr; 4
-list2 = [1,3,4]
-1 &rarr; 3 &rarr; 4
-Output: [1,1,2,3,4,4]
-1 &rarr; 1 &rarr; 2 &rarr; 4 &rarr; 4 &rarr; 4
-</pre>
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-<pre>
-<b>Example 2:</b>
-Input: list1 = [], list2 = []
-Output: []
-</pre>
-
-<pre>
-<b>Example 3:</b>
-Input: list1 = [], list2 = [0]
-Output: [0]
-<pre>
+<ul>
+	<li>The number of nodes in both lists is in the range <code>[0, 50]</code>.</li>
+	<li><code>-100 &lt;= Node.val &lt;= 100</code></li>
+	<li>Both <code>list1</code> and <code>list2</code> are sorted in <strong>non-decreasing</strong> order.</li>
+</ul>

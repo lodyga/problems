@@ -1,30 +1,19 @@
 # Combination Sum IV
 https://leetcode.com/problems/combination-sum-iv/
 
-<p>
-Given an array of distinct integers nums and a target integer target, return the number of possible combinations that add up to target.
+<p>Given an array of <strong>distinct</strong> integers <code>nums</code> and a target integer <code>target</code>, return <em>the number of possible combinations that add up to</em>&nbsp;<code>target</code>.</p>
 
-The test cases are generated so that the answer can fit in a 32-bit integer.
-</p>
+<p>The test cases are generated so that the answer can fit in a <strong>32-bit</strong> integer.</p>
 
-<pre>
-<b>Example 1:</b>
-Input: nums = [1,2,3], target = 4
-Output: 7
-Explanation:
-The possible combination ways are:
-(1, 1, 1, 1)
-(1, 1, 2)
-(1, 2, 1)
-(1, 3)
-(2, 1, 1)
-(2, 2)
-(3, 1)
-Note that different sequences are counted as different combinations.
-</pre>
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-<pre>
-<b>Example 2:</b>
-Input: nums = [9], target = 3
-Output: 0
-</pre>
+<ul>
+	<li><code>1 &lt;= nums.length &lt;= 200</code></li>
+	<li><code>1 &lt;= nums[i] &lt;= 1000</code></li>
+	<li>All the elements of <code>nums</code> are <strong>unique</strong>.</li>
+	<li><code>1 &lt;= target &lt;= 1000</code></li>
+</ul>
+
+<p>&nbsp;</p>
+<p><strong>Follow up:</strong> What if negative numbers are allowed in the given array? How does it change the problem? What limitation we need to add to the question to allow negative numbers?</p>

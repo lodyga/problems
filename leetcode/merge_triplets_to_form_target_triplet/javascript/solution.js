@@ -13,18 +13,21 @@ class Solution {
       let [isA, isB, isC] = [false, false, false];
 
       for (const [a, b, c] of triplets) {
-         if (a > tA || b > tB || c > tC)
-            continue
+         if (a > tA || b > tB || c > tC) {
+            continue;
+         }
 
-         isA = isA || a === tA;
-         isB = isB || b === tB;
-         isC = isC || c === tC;
+         isA |= a === tA;
+         isB |= b === tB;
+         isC |= c === tC;
 
-         if (isA && isB && isC)
-            return true
+         if (isA && isB && isC) {
+            return true;
+         }
       }
-      return false
-   };
+
+      return false;
+   }
 }
 
 

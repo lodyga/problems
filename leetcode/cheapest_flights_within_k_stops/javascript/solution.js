@@ -6,7 +6,7 @@ class Solution {
     * Time complexity: O(Elog(V*k))
     * Auxiliary space complexity: O(V*k)
     * Tags:
-    *     DS: heap, array
+    *     DS: heap, list
     *     A: greedy, Dijkstra with cache
     *     Model: graph
     * @param {number} n
@@ -16,43 +16,47 @@ class Solution {
     * @param {number} k
     * @return {number}
     */
-   findCheapestPrice(N, flights, src, dst, k) {
-      const UPPER_BOUND = 10 ** 6
-      const cache = Array.from({ length: N }, () => Array(k + 2).fill(UPPER_BOUND));
-      const adjCities = Array.from({ length: N }, () => []);
+   findCheapestPrice(n, flights, firstSrc, finalDst, k) {
+      const INT_MAX = 2 ** 32 - 1
+      const cache = Array.from({ length: n }, () => Array(k + 2).fill(INT_MAX));
+      const flightPaths = Array.from({ length: n }, () => []);
 
-      for (const [city, destination, price] of flights) {
-         adjCities[city].push([destination, price]);
+      for (const [src, dst, price] of flights) {
+         flightPaths[src].push([dst, price]);
       }
 
-      const flightHeap = new MinPriorityQueue(vertex => vertex[0]);
-      // Heap([price, city, transits])
-      flightHeap.enqueue([0, src, 0]);
+      const flightHeap = new MinPriorityQueue(city => city[0]);
+      // Heap([partial price, city, transit counter])
+      flightHeap.push([0, firstSrc, 0]);
 
-      while (flightHeap.size()) {
-         const [price, city, transits] = flightHeap.dequeue();
+      while (!flightHeap.isEmpty()) {
+         const [partialPrice, city, transitCounter] = flightHeap.pop();
 
-         if (city === dst) {
-            return price
+         if (city === finalDst) {
+            return partialPrice;
          } else if (
-            transits === k + 1 ||
-            price > cache[city][transits]
+            partialPrice > cache[city][transitCounter]
+            || transitCounter === k + 1
          ) {
-            continue
+            continue;
          }
 
-         for (const [adjCity, adjPrice] of adjCities[city]) {
-            const partialPrice = price + adjPrice;
-            
-            if (partialPrice < cache[adjCity][transits + 1]) {
-               cache[adjCity][transits + 1] = partialPrice;
-               flightHeap.enqueue([partialPrice, adjCity, transits + 1]);
+         for (const [nextCity, nextPrice] of flightPaths[city]) {
+            const nextPartialPrice = partialPrice + nextPrice;
+
+            if (nextPartialPrice < cache[nextCity][transitCounter + 1]) {
+               cache[nextCity][transitCounter + 1] = nextPartialPrice;
+               flightHeap.push([nextPartialPrice, nextCity, transitCounter + 1]);
             }
          }
       }
-      return - 1
-   };
 
+      return - 1;
+   }
+}
+
+
+class Solution {
    /**
     * Time complexity: O(E*k)
     *     O(E*V) => O(E*V)
@@ -68,25 +72,28 @@ class Solution {
     * @param {number} k
     * @return {number}
     */
-   findCheapestPrice(n, flights, src, dst, k) {
-      const COST_BOUND = 10**6
-      let costCache = Array(n).fill(COST_BOUND);
-      costCache[src] = 0;
+   findCheapestPrice(n, flights, firstScr, finalDst, k) {
+      const INT_MAX = 2 ** 32 - 1;
+      let costCache = Array(n).fill(INT_MAX);
+      costCache[firstScr] = 0;
 
       for (let transits = 0; transits <= k; transits++) {
          const cacheCacheCopy = costCache.slice();
 
-         for (const [source, destination, price] of flights) {
-            if (costCache[source] === COST_BOUND) {
-               continue
-            } else if (costCache[source] + price < cacheCacheCopy[destination]) {
-               cacheCacheCopy[destination] = costCache[source] + price;
+         for (const [src, dst, price] of flights) {
+            if (costCache[src] === INT_MAX) {
+               continue;
+            }
+            else if (costCache[src] + price < cacheCacheCopy[dst]) {
+               cacheCacheCopy[dst] = costCache[src] + price;
             }
          }
+
          costCache = cacheCacheCopy;
       }
-      return costCache[dst] !== COST_BOUND ? costCache[dst] : -1
-   };
+
+      return costCache[finalDst] !== INT_MAX ? costCache[finalDst] : -1;
+   }
 }
 
 

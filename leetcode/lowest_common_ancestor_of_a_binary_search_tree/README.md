@@ -1,51 +1,17 @@
 # Lowest Common Ancestor of a Binary Search Tree
 https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/
 
-<p>
-Given a binary search tree (BST), find the lowest common ancestor (LCA) node of two given nodes in the BST.
+<p>Given a binary search tree (BST), find the lowest common ancestor (LCA) node of two given nodes in the BST.</p>
 
-According to the definition of LCA on Wikipedia: “The lowest common ancestor is defined between two nodes p and q as the lowest node in T that has both p and q as descendants (where we allow a node to be a descendant of itself).”
-</p>
+<p>According to the <a href="https://en.wikipedia.org/wiki/Lowest_common_ancestor" target="_blank">definition of LCA on Wikipedia</a>: “The lowest common ancestor is defined between two nodes <code>p</code> and <code>q</code> as the lowest node in <code>T</code> that has both <code>p</code> and <code>q</code> as descendants (where we allow <strong>a node to be a descendant of itself</strong>).”</p>
 
-<pre>
-<b>Example 1:</b>
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-    ______6__
-   /         \
-  2__         8
- /   \       / \
-0     4     7   9
-     / \
-    3   5
-
-Input: root = [6,2,8,0,4,7,9,null,null,3,5], p = 2, q = 8
-Output: 6
-Explanation: The LCA of nodes 2 and 8 is 6.
-</pre>
-
-<pre>
-<b>Example 2:</b>
-
-    ______6__
-   /         \
-  2__         8
- /   \       / \
-0     4     7   9
-     / \
-    3   5
-
-Input: root = [6,2,8,0,4,7,9,null,null,3,5], p = 2, q = 4
-Output: 2
-Explanation: The LCA of nodes 2 and 4 is 2, since a node can be a descendant of itself according to the LCA definition.
-</pre>
-
-<pre>
-<b>Example 3:</b>
-
-  2
- /
-1
-
-Input: root = [2,1], p = 2, q = 1
-Output: 2
-</pre>
+<ul>
+	<li>The number of nodes in the tree is in the range <code>[2, 10<sup>5</sup>]</code>.</li>
+	<li><code>-10<sup>9</sup> &lt;= Node.val &lt;= 10<sup>9</sup></code></li>
+	<li>All <code>Node.val</code> are <strong>unique</strong>.</li>
+	<li><code>p != q</code></li>
+	<li><code>p</code> and <code>q</code> will exist in the BST.</li>
+</ul>

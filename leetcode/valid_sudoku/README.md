@@ -1,60 +1,26 @@
 # Valid Sudoku
 https://leetcode.com/problems/valid-sudoku/
 
-<p>
-Determine if a 9 x 9 Sudoku board is valid. Only the filled cells need to be validated according to the following rules:
+<p>Determine if a&nbsp;<code>9 x 9</code> Sudoku board&nbsp;is valid.&nbsp;Only the filled cells need to be validated&nbsp;<strong>according to the following rules</strong>:</p>
 
-1. Each row must contain the digits 1-9 without repetition.
-2. Each column must contain the digits 1-9 without repetition.
-3. Each of the nine 3 x 3 sub-boxes of the grid must contain the digits 1-9 without repetition.
+<ol>
+	<li>Each row&nbsp;must contain the&nbsp;digits&nbsp;<code>1-9</code> without repetition.</li>
+	<li>Each column must contain the digits&nbsp;<code>1-9</code>&nbsp;without repetition.</li>
+	<li>Each of the nine&nbsp;<code>3 x 3</code> sub-boxes of the grid must contain the digits&nbsp;<code>1-9</code>&nbsp;without repetition.</li>
+</ol>
 
-Note:
-- A Sudoku board (partially filled) could be valid but is not necessarily solvable.
-- Only the filled cells need to be validated according to the mentioned rules.
-</p>
- 
- <pre>
-<b>Example 1:</b>
-Input: board =
-[["5","3",".",".","7",".",".",".","."]
-,["6",".",".","1","9","5",".",".","."]
-,[".","9","8",".",".",".",".","6","."]
-,["8",".",".",".","6",".",".",".","3"]
-,["4",".",".","8",".","3",".",".","1"]
-,["7",".",".",".","2",".",".",".","6"]
-,[".","6",".",".",".",".","2","8","."]
-,[".",".",".","4","1","9",".",".","5"]
-,[".",".",".",".","8",".",".","7","9"]]
-Output: true
-</pre>
+<p><strong>Note:</strong></p>
 
-<pre>
-<b>Example 2:</b>
-Input: board = 
-[["8","3",".",".","7",".",".",".","."]
-,["6",".",".","1","9","5",".",".","."]
-,[".","9","8",".",".",".",".","6","."]
-,["8",".",".",".","6",".",".",".","3"]
-,["4",".",".","8",".","3",".",".","1"]
-,["7",".",".",".","2",".",".",".","6"]
-,[".","6",".",".",".",".","2","8","."]
-,[".",".",".","4","1","9",".",".","5"]
-,[".",".",".",".","8",".",".","7","9"]]
-Output: false
-Explanation: Same as Example 1, except with the 5 in the top left corner being modified to 8. Since there are two 8's in the top left 3x3 sub-box, it is invalid.
-</pre>
+<ul>
+	<li>A Sudoku board (partially filled) could be valid but is not necessarily solvable.</li>
+	<li>Only the filled cells need to be validated according to the mentioned&nbsp;rules.</li>
+</ul>
 
-<pre>
-<b>Example 3:</b>
-Input: board = 
-[[".", ".", ".", ".", "5", ".", ".", "1", "."]
-,[".", "4", ".", "3", ".", ".", ".", ".", "."]
-,[".", ".", ".", ".", ".", "3", ".", ".", "1"]
-,["8", ".", ".", ".", ".", ".", ".", "2", "."]
-,[".", ".", "2", ".", "7", ".", ".", ".", "."]
-,[".", "1", "5", ".", ".", ".", ".", ".", "."]
-,[".", ".", ".", ".", ".", "2", ".", ".", "."]
-,[".", "2", ".", "9", ".", ".", ".", ".", "."]
-,[".", ".", "4", ".", ".", ".", ".", ".", "."]]
-Output: false
-</pre>
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
+
+<ul>
+	<li><code>board.length == 9</code></li>
+	<li><code>board[i].length == 9</code></li>
+	<li><code>board[i][j]</code> is a digit <code>1-9</code> or <code>'.'</code>.</li>
+</ul>

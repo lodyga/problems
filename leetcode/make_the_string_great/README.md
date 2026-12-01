@@ -1,38 +1,25 @@
 # Make The String Great
 https://leetcode.com/problems/make-the-string-great/
 
-<p>
-Given a string s of lower and upper case English letters.
+<p>Given a string <code>s</code> of lower and upper case English letters.</p>
 
-A good string is a string which doesn't have two adjacent characters s[i] and s[i + 1] where:
+<p>A good string is a string which doesn't have <strong>two adjacent characters</strong> <code>s[i]</code> and <code>s[i + 1]</code> where:</p>
 
-0 <= i <= s.length - 2
-s[i] is a lower-case letter and s[i + 1] is the same letter but in upper-case or vice-versa.
-To make the string good, you can choose two adjacent characters that make the string bad and remove them. You can keep doing this until the string becomes good.
+<ul>
+	<li><code>0 &lt;= i &lt;= s.length - 2</code></li>
+	<li><code>s[i]</code> is a lower-case letter and <code>s[i + 1]</code> is the same letter but in upper-case or <strong>vice-versa</strong>.</li>
+</ul>
 
-Return the string after making it good. The answer is guaranteed to be unique under the given constraints.
+<p>To make the string good, you can choose <strong>two adjacent</strong> characters that make the string bad and remove them. You can keep doing this until the string becomes good.</p>
 
-Notice that an empty string is also good.
-</p>
+<p>Return <em>the string</em> after making it good. The answer is guaranteed to be unique under the given constraints.</p>
 
-<pre>
-<b>Example 1:</b>
-Input: s = "leEeetcode"
-Output: "leetcode"
-Explanation: In the first step, either you choose i = 1 or i = 2, both will result "leEeetcode" to be reduced to "leetcode".
-</pre>
+<p><strong>Notice</strong> that an empty string is also good.</p>
 
-<pre>
-<b>Example 2:</b>
-Input: s = "abBAcC"
-Output: ""
-Explanation: We have many possible scenarios, and all lead to the same answer. For example:
-"abBAcC" --> "aAcC" --> "cC" --> ""
-"abBAcC" --> "abBA" --> "aA" --> ""
-</pre>
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-<pre>
-<b>Example 3:</b>
-Input: s = "s"
-Output: "s"
-</pre>
+<ul>
+	<li><code>1 &lt;= s.length &lt;= 100</code></li>
+	<li><code>s</code> contains only lower and upper case English letters.</li>
+</ul>

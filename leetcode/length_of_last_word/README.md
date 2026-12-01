@@ -1,29 +1,15 @@
 # Length of Last Word
 https://leetcode.com/problems/length-of-last-word/
 
-<p>
-Given a string s consisting of words and spaces, return the length of the last word in the string.
+<p>Given a string <code>s</code> consisting of words and spaces, return <em>the length of the <strong>last</strong> word in the string.</em></p>
 
-A word is a maximal consisting of non-space characters only.
-</p>
+<p>A <strong>word</strong> is a maximal <span data-keyword="substring-nonempty" class=" cursor-pointer relative text-dark-blue-s text-sm"><button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="radix-_r_u_" data-state="closed" class="">substring</button></span> consisting of non-space characters only.</p>
 
-<pre>
-<b>Example 1:</b>
-Input: s = "Hello World"
-Output: 5
-Explanation: The last word is "World" with length 5.
-</pre>
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-<pre>
-<b>Example 2:</b>
-Input: s = "   fly me   to   the moon  "
-Output: 4
-Explanation: The last word is "moon" with length 4.
-</pre>
-
-<pre>
-<b>Example 3:</b>
-Input: s = "luffy is still joyboy"
-Output: 6
-Explanation: The last word is "joyboy" with length 6.
-</pre>
+<ul>
+	<li><code>1 &lt;= s.length &lt;= 10<sup>4</sup></code></li>
+	<li><code>s</code> consists of only English letters and spaces <code>' '</code>.</li>
+	<li>There will be at least one word in <code>s</code>.</li>
+</ul>

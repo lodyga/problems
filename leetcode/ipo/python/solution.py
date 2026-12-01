@@ -11,19 +11,20 @@ class Solution:
             A: greedy
         """
         # min-heap((capital, profit), )
-        project_heap = list(zip(capital_list, profits))
-        heapq.heapify(project_heap)
-
+        capital_profit_heap = []
         # max-heap((-profit), )
         profit_heap = []
 
+        for (capital_i, profit_i) in zip(capital_list, profits):
+            heapq.heappush(capital_profit_heap, (capital_i, profit_i))
+
         for _ in range(project_count):
-            while project_heap and project_heap[0][0] <= capital:
-                _, profit = heapq.heappop(project_heap)
+            while capital_profit_heap and capital_profit_heap[0][0] <= capital:
+                _, profit = heapq.heappop(capital_profit_heap)
                 heapq.heappush(profit_heap, -profit)
 
             if not profit_heap:
-                break
+                return capital
 
             capital -= heapq.heappop(profit_heap)
 

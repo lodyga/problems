@@ -1,40 +1,12 @@
 # Balanced Binary Tree
 https://leetcode.com/problems/balanced-binary-tree/
 
-<p>
-Given a binary tree, determine if it is height-balanced. A height-balanced binary tree is a binary tree in which the depth of the two subtrees of every node never differs by more than one.
-</p>
+<p>Given a binary tree, determine if it is <span data-keyword="height-balanced" class=" cursor-pointer relative text-dark-blue-s text-sm"><button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="radix-_r_u_" data-state="closed" class=""><strong>height-balanced</strong></button></span>.</p>
 
-<pre>
-<b>Example 1:</b>
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-  3___
- /    \
-9     _20
-     /   \
-    15    7
-
-Input: root = [3,9,20,null,null,15,7]
-Output: true
-</pre>
-
-<pre>
-<b>Example 2:</b>
-
-        __1
-       /   \
-    __2     2
-   /   \
-  3     3
- / \
-4   4
-
-Input: root = [1,2,2,3,3,null,null,4,4]
-Output: false
-</pre>
-
-<pre>
-<b>Example 3:</b>
-Input: root = []
-Output: true
-</pre>
+<ul>
+	<li>The number of nodes in the tree is in the range <code>[0, 5000]</code>.</li>
+	<li><code>-10<sup>4</sup> &lt;= Node.val &lt;= 10<sup>4</sup></code></li>
+</ul>

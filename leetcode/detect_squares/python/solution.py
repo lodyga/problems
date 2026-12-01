@@ -9,33 +9,30 @@ class DetectSquares:
         A: iteration
     """
 
-    def __init__(self):
-        # {(x, y): counter}
+    def __init__(self) -> None:
+        # {(x, y): frequency}
         self.points = {}
 
     def add(self, point: list[int]) -> None:
-        p = tuple(point)
-        self.points[p] = self.points.get(p, 0) + 1
+        point_tuple = (point[0], point[1])
+        self.points[point_tuple] = self.points.get(point_tuple, 0) + 1
 
     def count(self, new_point: list[int]) -> int:
         nx, ny = new_point
-        counter = 0
+        res = 0
 
-        for x, y in self.points:
+        for (x, y) in self.points.keys():
             if (
-                nx != x and
-                ny != y and
-                abs(nx - x) == abs(ny - y) and
-                (nx, y) in self.points and
-                (x, ny) in self.points
+                x != nx and y != ny
+                and abs(x - nx) == abs(y - ny)
+                and (nx, y) in self.points
+                and (x, ny) in self.points
             ):
-                counter += (
-                    self.points[(x, y)] *
-                    self.points[(nx, y)] *
-                    self.points[(x, ny)]
-                )
+                res += self.points[(x, y)] \
+                    * self.points[(nx, y)] \
+                    * self.points[(x, ny)]
 
-        return counter
+        return res
 
 
 detectSquares = DetectSquares()

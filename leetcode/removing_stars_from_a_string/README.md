@@ -1,37 +1,29 @@
 # Removing Stars From a String
 https://leetcode.com/problems/removing-stars-from-a-string/
 
-<p>
-You are given a string s, which contains stars *.
+<p>You are given a string <code>s</code>, which contains stars <code>*</code>.</p>
 
-In one operation, you can:
+<p>In one operation, you can:</p>
 
-- Choose a star in s.
-- Remove the closest non-star character to its left, as well as remove the star itself.
+<ul>
+	<li>Choose a star in <code>s</code>.</li>
+	<li>Remove the closest <strong>non-star</strong> character to its <strong>left</strong>, as well as remove the star itself.</li>
+</ul>
 
-Return the string after all stars have been removed.
+<p>Return <em>the string after <strong>all</strong> stars have been removed</em>.</p>
 
-Note:
+<p><strong>Note:</strong></p>
 
-- The input will be generated such that the operation is always possible.
-- It can be shown that the resulting string will always be unique.
+<ul>
+	<li>The input will be generated such that the operation is always possible.</li>
+	<li>It can be shown that the resulting string will always be unique.</li>
+</ul>
 
-</p>
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-<pre>
-<b>Example 1:</b>
-Input: s = "leet**cod*e"
-Output: "lecoe"
-Explanation: Performing the removals from left to right:
-- The closest character to the 1st star is 't' in "leet**cod*e". s becomes "lee*cod*e".
-- The closest character to the 2nd star is 'e' in "lee*cod*e". s becomes "lecod*e".
-- The closest character to the 3rd star is 'd' in "lecod*e". s becomes "lecoe".
-There are no more stars, so we return "lecoe".
-</pre>
-
-<pre>
-<b>Example 2:</b>
-Input: s = "erase*****"
-Output: ""
-Explanation: The entire string is removed, so we return an empty string.
-</pre>
+<ul>
+	<li><code>1 &lt;= s.length &lt;= 10<sup>5</sup></code></li>
+	<li><code>s</code> consists of lowercase English letters and stars <code>*</code>.</li>
+	<li>The operation above can be performed on <code>s</code>.</li>
+</ul>

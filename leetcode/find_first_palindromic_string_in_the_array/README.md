@@ -1,30 +1,15 @@
 # Find First Palindromic String in the Array
 https://leetcode.com/problems/find-first-palindromic-string-in-the-array/
 
-<p>
-Given an array of strings words, return the first palindromic string in the array. If there is no such string, return an empty string "".
+<p>Given an array of strings <code>words</code>, return <em>the first <strong>palindromic</strong> string in the array</em>. If there is no such string, return <em>an <strong>empty string</strong> </em><code>""</code>.</p>
 
-A string is palindromic if it reads the same forward and backward.
-</p>
+<p>A string is <strong>palindromic</strong> if it reads the same forward and backward.</p>
 
-<pre>
-<b>Example 1:</b>
-Input: words = ["abc","car","ada","racecar","cool"]
-Output: "ada"
-Explanation: The first string that is palindromic is "ada".
-Note that "racecar" is also palindromic, but it is not the first.
-</pre>
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-<pre>
-<b>Example 2:</b>
-Input: words = ["notapalindrome","racecar"]
-Output: "racecar"
-Explanation: The first and only string that is palindromic is "racecar".
-</pre>
-
-<pre>
-<b>Example 3:</b>
-Input: words = ["def","ghi"]
-Output: ""
-Explanation: There are no palindromic strings, so the empty string is returned.
-</pre>
+<ul>
+	<li><code>1 &lt;= words.length &lt;= 100</code></li>
+	<li><code>1 &lt;= words[i].length &lt;= 100</code></li>
+	<li><code>words[i]</code> consists only of lowercase English letters.</li>
+</ul>

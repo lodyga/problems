@@ -17,30 +17,34 @@ class Solution {
       const DIRECTIONS = [[-1, 0], [1, 0], [0, -1], [0, 1]];
       const visited = Array.from({ length: ROWS }, () => Array(COLS).fill(false));
       const waterHeap = new MinPriorityQueue(water => water[0]);
-      waterHeap.enqueue([grid[0][0], 0, 0]);
-      let highestWaterLevel = grid[0][0];
+      waterHeap.push([grid[0][0], 0, 0]);
+      let res = grid[0][0];
       visited[0][0] = true;
 
-      while (waterHeap.size()) {
+      while (!waterHeap.isEmpty()) {
          const [waterLevel, row, col] = waterHeap.dequeue();
-         highestWaterLevel = Math.max(highestWaterLevel, waterLevel);
+         res = Math.max(res, waterLevel);
 
-         if (row === ROWS - 1 && col === COLS - 1)
-            return highestWaterLevel
+         if (row === ROWS - 1 && col === COLS - 1) {
+            return res;
+         }
 
          for (const [dr, dc] of DIRECTIONS) {
             const [r, c] = [row + dr, col + dc];
+
             if (
-               -1 < r && r < ROWS &&
-               -1 < c && c < COLS &&
-               !visited[r][c]
+               -1 < r && r < ROWS
+               && -1 < c && c < COLS
+               && !visited[r][c]
             ) {
-               waterHeap.enqueue([grid[r][c], r, c]);
+               waterHeap.push([grid[r][c], r, c]);
                visited[r][c] = true;
             }
          }
       }
-   };
+
+      return -1;
+   }
 }
 
 

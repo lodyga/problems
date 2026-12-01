@@ -35,10 +35,10 @@ class Solution:
         """
         triangle = []
 
-        for index in range(1, num_rows + 1):
-            row = [1] * index
+        for idx in range(1, num_rows + 1):
+            row = [1] * idx
 
-            for col in range(index - 2):
+            for col in range(idx - 2):
                 row[col + 1] = triangle[-1][col] + triangle[-1][col + 1]
 
             triangle.append(row)

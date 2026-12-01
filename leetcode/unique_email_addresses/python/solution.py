@@ -41,24 +41,24 @@ class Solution:
 
         for emial in emails:
             local = []
-            index = 0
+            idx = 0
 
             while True:
-                char = emial[index]
+                char = emial[idx]
                 if char == ".":
-                    index += 1
+                    idx += 1
                     continue
                 elif char == "@":
-                    domain = emial[index + 1: ]
+                    domain = emial[idx + 1: ]
                     break
                 elif char == "+":
-                    while emial[index + 1] != "@":
+                    while emial[idx + 1] != "@":
                         if char not in ".+":
                             local.append(char)
-                        index += 1
+                        idx += 1
                 else:
                     local.append(char)
-                index += 1
+                idx += 1
 
             email_set.add((tuple(local), domain))
 
@@ -80,17 +80,17 @@ class Solution:
 
         for emial in emails:
             local = []
-            index = 0
+            idx = 0
 
-            while emial[index] not in "@+":
-                if emial[index] != ".":
-                    local.append(emial[index])
-                index += 1
+            while emial[idx] not in "@+":
+                if emial[idx] != ".":
+                    local.append(emial[idx])
+                idx += 1
 
-            while emial[index] != "@":
-                index += 1
+            while emial[idx] != "@":
+                idx += 1
 
-            domain = emial[index + 1:]
+            domain = emial[idx + 1:]
             email_set.add((tuple(local), domain))
 
         return len(email_set)

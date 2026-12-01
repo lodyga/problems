@@ -1,19 +1,12 @@
 # Longest Palindromic Substring
 https://leetcode.com/problems/longest-palindromic-substring/
 
-<p>
-Given a string s, return the longest palindromic substring in s.
-</p>
+<p>Given a string <code>s</code>, return <em>the longest</em> <span data-keyword="palindromic-string" class=" cursor-pointer relative text-dark-blue-s text-sm"><button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="radix-_r_v_" data-state="closed" class=""><em>palindromic</em></button></span> <span data-keyword="substring-nonempty" class=" cursor-pointer relative text-dark-blue-s text-sm"><button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="radix-_r_10_" data-state="closed" class=""><em>substring</em></button></span> in <code>s</code>.</p>
 
-<pre>
-<b>Example 1:</b>
-Input: s = "babad"
-Output: "bab"
-Explanation: "aba" is also a valid answer.
-</pre>
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-<pre>
-<b>Example 2:</b>
-Input: s = "cbbd"
-Output: "bb"
-</pre>
+<ul>
+	<li><code>1 &lt;= s.length &lt;= 1000</code></li>
+	<li><code>s</code> consist of only digits and English letters.</li>
+</ul>

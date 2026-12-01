@@ -11,22 +11,24 @@ class Solution {
       digits.reverse();
       let carry = 1;
 
-      for (let index = 0; index < digits.length; index++) {
-         let digit = digits[index] + carry;
+      for (let idx = 0; idx < digits.length; idx++) {
+         let digit = digits[idx] + carry;
          carry = 0;
+
          if (digit === 10) {
             carry = 1;
             digit = 0;
          }
-         digits[index] = digit;
+
+         digits[idx] = digit;
       }
 
       if (carry) {
          digits.push(1);
       }
 
-      return digits.reverse()
-   };
+      return digits.reverse();
+   }
 }
 
 

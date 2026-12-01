@@ -2,7 +2,7 @@ import heapq
 
 
 class Solution:
-    def carPooling(self, trips: list[list[int]], cap: int) -> bool:
+    def carPooling(self, trips: list[list[int]], capacity: int) -> bool:
         """
         Time complexity: O(nlogn)
         Auxiliary space complexity: O(n)
@@ -11,25 +11,27 @@ class Solution:
             A: line sweep, sorting, iteration
         """
         trips.sort(key=lambda x: x[1])
-        # heap((end, passengers), )
-        exit_heap = []
+        # heap((exit stop, passengers_exiting), )
+        trip_heap = []
+        passengers_in_car = 0
 
-        for passengers, start, end in trips:
-            while exit_heap and exit_heap[0][0] <= start:
-                _, exit_passengers = heapq.heappop(exit_heap)
-                cap += exit_passengers
+        for passengers_exiting, start, end in trips:
+            while trip_heap and trip_heap[0][0] <= start:
+                _, passengers_to_drop = heapq.heappop(trip_heap)
+                passengers_in_car -= passengers_to_drop
 
-            cap -= passengers
-            if cap < 0:
+            passengers_in_car += passengers_exiting
+
+            if passengers_in_car > capacity:
                 return False
 
-            heapq.heappush(exit_heap, (end, passengers))
+            heapq.heappush(trip_heap, (end, passengers_exiting))
 
         return True
 
 
 class Solution:
-    def carPooling(self, trips: list[list[int]], cap: int) -> bool:
+    def carPooling(self, trips: list[list[int]], capacity: int) -> bool:
         """
         Time complexity: O(nlogn)
         Auxiliary space complexity: O(n)
@@ -38,22 +40,25 @@ class Solution:
             A: line sweep, prefix sum, sorting, iteration
         """
         events = []
+
         for passengers, start, end in trips:
             events.append((start, passengers))
             events.append((end, -passengers))
         events.sort()
 
         total = 0
+
         for _, passengers in events:
             total += passengers
-            if total > cap:
+
+            if total > capacity:
                 return False
-        
+
         return True
 
 
 class Solution:
-    def carPooling(self, trips: list[list[int]], cap: int) -> bool:
+    def carPooling(self, trips: list[list[int]], capacity: int) -> bool:
         """
         Time complexity: O(n)
         Auxiliary space complexity: O(n)
@@ -68,11 +73,12 @@ class Solution:
             time_line[start] += passengers
             time_line[end] -= passengers
 
-        for index in range(UPPER_BOUND):
-            cap -= time_line[index]
-            if cap < 0:
+        for idx in range(UPPER_BOUND):
+            capacity -= time_line[idx]
+
+            if capacity < 0:
                 return False
-    
+
         return True
 
 

@@ -9,9 +9,10 @@
  */
 class DetectSquares {
    constructor() {
-      // {(x, y): counter}
+      // {(x, y): frequency}
       this.points = new Map();
-   };
+   }
+
    /**
     * @param {number[]} point 
     * @returns {number}
@@ -19,7 +20,7 @@ class DetectSquares {
    add(point) {
       const [x, y] = point;
       this.points.set(`${x},${y}`, (this.points.get(`${x},${y}`) || 0) + 1);
-   };
+   }
 
    /**
     * @param {number[]} point 
@@ -27,25 +28,26 @@ class DetectSquares {
     */
    count(newPoint) {
       const [nx, ny] = newPoint;
-      let counter = 0;
+      let res = 0;
 
       for (const point of this.points.keys()) {
-         const [x, y] = point.split(',').map((value) => Number(value));
+         const [x, y] = point.split(',').map((val) => Number(val));
+
          if (
-            x !== nx &&
-            y !== ny &&
-            Math.abs(x - nx) === Math.abs(y - ny) &&
-            this.points.has(`${x},${ny}`) &&
-            this.points.has(`${nx},${y}`)
+            x !== nx && y !== ny
+            && Math.abs(x - nx) === Math.abs(y - ny)
+            && this.points.has(`${x},${ny}`)
+            && this.points.has(`${nx},${y}`)
          )
-            counter += (
+            res += (
                this.points.get(`${x},${y}`) *
                this.points.get(`${nx},${y}`) *
                this.points.get(`${x},${ny}`)
             );
       }
-      return counter
-   };
+
+      return res;
+   }
 }
 
 

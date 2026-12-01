@@ -1,29 +1,28 @@
 class DSU:
-    def __init__(self, N) -> None:
-        self.size = [1] * N
-        self.parent = list(range(N))
+    def __init__(self, n) -> None:
+        self.size = [1] * n
+        self.parent = list(range(n))
 
-    def find(self, vertex):
-        # if vertex != self.parent[vertex]:
-        #     self.parent[vertex] = self.find(self.parent[vertex])
-        # return self.parent[vertex]
-        while vertex != self.parent[vertex]:
-            self.parent[vertex] = self.parent[self.parent[vertex]]
-            vertex = self.parent[vertex]
-        return vertex
+    def find(self, u: int) -> int:
+        while u != self.parent[u]:
+            self.parent[u] = self.parent[self.parent[u]]
+            u = self.parent[u]
+        return u
 
-    def union(self, u, v):
+    def union(self, u: int, v: int) -> bool:
         pu = self.find(u)
         pv = self.find(v)
 
         if pu == pv:
             return True
-        elif self.size[pu] >= self.size[pv]:
-            self.size[pu] += self.size[pv]
-            self.parent[pv] = pu
-        else:
-            self.size[pv] += self.size[pu]
-            self.parent[pu] = pv
+
+        if self.size[pv] > self.size[pu]:
+            (pu, pv) = (pv, pu)
+
+        self.parent[pv] = pu
+        self.size[pu] += self.size[pv]
+
+        return False
 
 
 class Solution:
@@ -37,9 +36,11 @@ class Solution:
         """
         dsu = DSU(len(edges))
 
-        for u, v in edges:
+        for (u, v) in edges:
             if dsu.union(u - 1, v - 1):
                 return [u, v]
+
+        return [-1, -1]
 
 
 print(Solution().findRedundantConnection([[1, 2], [1, 3], [2, 3]]) == [2, 3])

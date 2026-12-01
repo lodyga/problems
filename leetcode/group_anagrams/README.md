@@ -1,29 +1,13 @@
 # Group Anagrams
 https://leetcode.com/problems/group-anagrams/
 
-<p>
-Given an array of strings strs, group the
-together. You can return the answer in any order.
-</p>
+<p>Given an array of strings <code>strs</code>, group the <span data-keyword="anagram" class=" cursor-pointer relative text-dark-blue-s text-sm"><button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="radix-_r_u_" data-state="closed" class="">anagrams</button></span> together. You can return the answer in <strong>any order</strong>.</p>
 
-<pre>
-<b>Example 1:</b>
-Input: strs = ["eat","tea","tan","ate","nat","bat"]
-Output: [["bat"],["nat","tan"],["ate","eat","tea"]]
-Explanation:
-- There is no string in strs that can be rearranged to form "bat".
-- The strings "nat" and "tan" are anagrams as they can be rearranged to form each other.
-- The strings "ate", "eat", and "tea" are anagrams as they can be rearranged to form each other.
-</pre>
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-<pre>
-<b>Example 2:</b>
-Input: strs = [""]
-Output: [[""]]
-</pre>
-
-<pre>
-<b>Example 3:</b>
-Input: strs = ["a"]
-Output: [["a"]]
-</pre>
+<ul>
+	<li><code>1 &lt;= strs.length &lt;= 10<sup>4</sup></code></li>
+	<li><code>0 &lt;= strs[i].length &lt;= 100</code></li>
+	<li><code>strs[i]</code> consists of lowercase English letters.</li>
+</ul>

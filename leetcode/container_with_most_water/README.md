@@ -1,35 +1,19 @@
 # Container With Most Water
 https://leetcode.com/problems/container-with-most-water/
 
-<p>
-You are given an integer array height of length n. There are n vertical lines drawn such that the two endpoints of the ith line are (i, 0) and (i, height[i]).
+<p>You are given an integer array <code>height</code> of length <code>n</code>. There are <code>n</code> vertical lines drawn such that the two endpoints of the <code>i<sup>th</sup></code> line are <code>(i, 0)</code> and <code>(i, height[i])</code>.</p>
 
-Find two lines that together with the x-axis form a container, such that the container contains the most water.
+<p>Find two lines that together with the x-axis form a container, such that the container contains the most water.</p>
 
-Return the maximum amount of water a container can store.
+<p>Return <em>the maximum amount of water a container can store</em>.</p>
 
-Notice that you may not slant the container.
-</p>
+<p><strong>Notice</strong> that you may not slant the container.</p>
 
-<pre>
-<b>Example 1:</b>
- 8 |   █         █           8 |   █                
- 7 |   █         █   █       7 |   █░░░░░░░░░░░░░█  
- 6 |   █ █       █   █       6 |   █             █  
- 5 |   █ █   █   █   █       5 |   █             █  
- 4 |   █ █   █ █ █   █   =>  4 |   █     49      █  
- 3 |   █ █   █ █ █ █ █       3 |   █             █  
- 2 |   █ █ █ █ █ █ █ █       2 |   █             █  
- 1 | █ █ █ █ █ █ █ █ █       1 |   █             █  
-   +-------------------        +------------------- 
-     0 1 2 3 4 5 6 7 8           0 1 2 3 4 5 6 7 8  
-Input: height = [1,8,6,2,5,4,8,3,7]
-Output: 49
-Explanation: The above vertical lines are represented by array [1,8,6,2,5,4,8,3,7]. In this case, the max area of water (blue section) the container can contain is 49.
-</pre>
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-<pre>
-<b>Example 2:</b>
-Input: height = [1,1]
-Output: 1
-</pre>
+<ul>
+	<li><code>n == height.length</code></li>
+	<li><code>2 &lt;= n &lt;= 10<sup>5</sup></code></li>
+	<li><code>0 &lt;= height[i] &lt;= 10<sup>4</sup></code></li>
+</ul>

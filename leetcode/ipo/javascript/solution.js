@@ -11,34 +11,38 @@ class Solution {
     * @param {number} projectCount
     * @param {number} capital
     * @param {number[]} profits
-    * @param {number[]} capital_list
+    * @param {number[]} capitalList
     * @return {number}
     */
-   findMaximizedCapital(projectCount, capital, profits, capital_list) {
+   findMaximizedCapital(projectCount, capital, profits, capitalList) {
       // min-heap((capital, profit), )
       const projectHeap = new MinPriorityQueue(project => project[0]);
-      for (let index = 0; index < profits.length; index++) {
-         projectHeap.enqueue([capital_list[index], profits[index]]);
+
+      for (let idx = 0; idx < profits.length; idx++) {
+         projectHeap.push([capitalList[idx], profits[idx]]);
       }
 
       // max-heap((profit), )
       const profitHeap = new MaxPriorityQueue();
 
-      for (let i = 0; i < projectCount; i++) {
+      for (let idx = 0; idx < projectCount; idx++) {
          while (
-            projectHeap.size() &&
+            !projectHeap.isEmpty() &&
             projectHeap.front()[0] <= capital
          ) {
-            const [, profit] = projectHeap.dequeue();
-            profitHeap.enqueue(profit);
+            const [, profit] = projectHeap.pop();
+            profitHeap.push(profit);
          }
-         if (profitHeap.isEmpty())
-            break
 
-         capital += profitHeap.dequeue();
+         if (profitHeap.isEmpty()) {
+            break;
+         }
+
+         capital += profitHeap.pop();
       }
-      return capital
-   };
+
+      return capital;
+   }
 }
 
 

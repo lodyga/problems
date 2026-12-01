@@ -1,6 +1,39 @@
 class Solution:
     def checkValidString(self, text: str) -> bool:
         """
+        Time complexity: O(n)
+        Auxiliary space complexity: O(1)
+        Tags:
+            A: greedy
+        """
+        min_opened = 0
+        max_opened = 0
+
+        for char in text:
+            match char:
+                case "(":
+                    min_opened += 1
+                    max_opened += 1
+
+                case ")":
+                    min_opened -= 1
+                    max_opened -= 1
+
+                case "*":
+                    min_opened -= 1
+                    max_opened += 1
+
+            min_opened = max(min_opened, 0)
+
+            if max_opened < 0:
+                return False
+
+        return min_opened == 0
+
+
+class Solution:
+    def checkValidString(self, text: str) -> bool:
+        """
         Time complexity: O(n3)
         Auxiliary space complexity: O(n2)
         Tags:
@@ -37,46 +70,21 @@ class Solution:
         return bool(res)
 
 
-class Solution:
-    def checkValidString(self, text: str) -> bool:
-        """
-        Time complexity: O(n)
-        Auxiliary space complexity: O(1)
-        Tags:
-            A: greedy
-        """
-        min_opened = 0
-        max_opened = 0
-
-        for char in text:
-            if char == "(":
-                min_opened += 1
-                max_opened += 1
-            
-            elif char == ")":
-                min_opened -= 1
-                max_opened -= 1
-            
-            else:  # "*"
-                min_opened -= 1
-                max_opened += 1
-
-            if max_opened < 0:
-                return False
-
-            min_opened = max(min_opened, 0)
-
-        return min_opened == 0
-
-
-print(Solution().checkValidString("*()") == True)
-print(Solution().checkValidString(")") == False)
 print(Solution().checkValidString("()") == True)
-print(Solution().checkValidString("(*") == True)
 print(Solution().checkValidString("(*)") == True)
 print(Solution().checkValidString("(*))") == True)
+print(Solution().checkValidString(")") == False)
+print(Solution().checkValidString("(*") == True)
+print(Solution().checkValidString("*(") == False)
+print(Solution().checkValidString("*()") == True)
 print(Solution().checkValidString("(*)(") == False)
+print(Solution().checkValidString("(*())") == True)
+print(Solution().checkValidString("(**(") == False)
 print(Solution().checkValidString("(*)*()") == True)
+print(Solution().checkValidString("(*)((") == False)
 print(Solution().checkValidString("))(())") == False)
 print(Solution().checkValidString("((*)*)*)((*") == False)
-print(Solution().checkValidString("(((((*(()((((*((**(((()()*)()()()*((((**)())*)*)))))))(())(()))())((*()()(((()((()*(())*(()**)()(())") == False)
+print(Solution().checkValidString(
+    "(((((*(()((((*((**(((()()*)()()()*((((**)())*)*)))))))(())(()))())((*()()(((()((()*(())*(()**)()(())") == False)
+print(Solution().checkValidString(
+    "((((()(()()()*()(((((*)()*(**(())))))(())()())(((())())())))))))(((((())*)))()))(()((*()*(*)))(*)()") == True)

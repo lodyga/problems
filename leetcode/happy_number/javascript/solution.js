@@ -9,26 +9,30 @@ class Solution {
     * @return {boolean}
     */
    isHappy(num) {
-      const sumOfSquares = (num) => {
-         let nextNumber = 0;
+      const getNextNum = (num) => {
+         let nextNum = 0;
+
          while (num) {
-            nextNumber += (num % 10) ** 2;
+            nextNum += (num % 10) ** 2;
             num = Math.floor(num / 10);
          }
-         return nextNumber
+
+         return nextNum;
       };
 
-      const prevNumbers = new Set();
-      while (!prevNumbers.has(num)) {
-         prevNumbers.add(num);
-         num = sumOfSquares(num);
+      const prevNums = new Set();
 
-         if (num === 1)
-            return true
+      while (num !== 1 && !prevNums.has(num)) {
+         prevNums.add(num);
+         num = getNextNum(num);
       }
-      return false
-   };
 
+      return num === 1;
+   }
+}
+
+
+class Solution {
    /**
     * Time complexity: O(logn)
     * Auxiliary space complexity: O(1)
@@ -40,26 +44,30 @@ class Solution {
     */
    isHappy(num) {
       const sumOfSquares = (num) => {
-         let nextNumber = 0;
+         let nextNum = 0;
          while (num) {
-            nextNumber += (num % 10) ** 2;
+            nextNum += (num % 10) ** 2;
             num = Math.floor(num / 10);
          }
-         return nextNumber
-      };
+
+         return nextNum;
+      }
+
       let slow = num;
       let fast = sumOfSquares(num);
 
       while (slow !== 1 && fast !== 1) {
-         if (slow === fast)
-            return false
+         if (slow === fast) {
+            return false;
+         }
 
          slow = sumOfSquares(slow);
          fast = sumOfSquares(fast);
          fast = sumOfSquares(fast);
       }
-      return true
-   };
+
+      return true;
+   }
 }
 
 

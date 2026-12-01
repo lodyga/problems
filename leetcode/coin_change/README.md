@@ -1,29 +1,17 @@
 # Coin Change
 https://leetcode.com/problems/coin-change/
 
-<p>
-You are given an integer array coins representing coins of different denominations and an integer amount representing a total amount of money.
+<p>You are given an integer array <code>coins</code> representing coins of different denominations and an integer <code>amount</code> representing a total amount of money.</p>
 
-Return the fewest number of coins that you need to make up that amount. If that amount of money cannot be made up by any combination of the coins, return -1.
+<p>Return the <strong>fewest</strong> number of coins that you need to make up that amount. If that amount of money cannot be made up by any combination of the coins, return -1.</p>
 
-You may assume that you have an infinite number of each kind of coin.
-</p>
+<p>You may assume that you have an infinite number of each kind of coin.</p>
 
-<pre>
-<b>Example 1:</b>
-Input: coins = [1,2,5], amount = 11
-Output: 3
-Explanation: 11 = 5 + 5 + 1
-</pre>
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-<pre>
-<b>Example 2:</b>
-Input: coins = [2], amount = 3
-Output: -1
-</pre>
-
-<pre>
-<b>Example 3:</b>
-Input: coins = [1], amount = 0
-Output: 0
-</pre>
+<ul>
+	<li><code>1 &lt;= coins.length &lt;= 12</code></li>
+	<li><code>1 &lt;= coins[i] &lt;= 2<sup>31</sup> - 1</code></li>
+	<li><code>0 &lt;= amount &lt;= 10<sup>4</sup></code></li>
+</ul>

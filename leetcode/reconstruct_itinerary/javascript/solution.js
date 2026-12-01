@@ -1,4 +1,4 @@
-class Solution {
+class Solution2 {
    /**
     * Time complexity: O(V*E)
     * Auxiliary space complexity: O(V*E)
@@ -10,43 +10,44 @@ class Solution {
     * @return {string[]}
     */
    findItinerary(tickets) {
+      const backtrack = (city) => {
+         if (flightPath.length === tickets.length + 1) {
+            return true;
+         }
+
+         for (let idx = 0; idx < nextCities.get(city).length; idx++) {
+            const adjCity = nextCities.get(city)[idx];
+            nextCities.get(city).splice(idx, 1);
+            flightPath.push(adjCity);
+
+            if (backtrack(adjCity)) {
+               return flightPath;
+            }
+
+            nextCities.get(city).splice(idx, 0, adjCity);
+            flightPath.pop();
+         }
+      };
+
       tickets.sort();
       const nextCities = new Map();
 
       for (const [src, dst] of tickets) {
-         if (!nextCities.has(src))
+         if (!nextCities.has(src)) {
             nextCities.set(src, []);
-         nextCities.get(src).push(dst)
-      }
-
-      const flightPath = ['JFK'];
-
-      const backtrack = (city) => {
-         if (flightPath.length === tickets.length + 1) {
-            return true
-         } else if (nextCities.get(city).length === 0) {
-            return false
          }
 
-         const nextCitiesCopy = nextCities.get(city).slice();
-         for (let index = 0; index < nextCitiesCopy.length; index++) {
-            const adjCity = nextCitiesCopy[index];
-            nextCities.get(city).splice(index, 1);
-            flightPath.push(adjCity);
-
-            if (backtrack(adjCity))
-               return true
-
-            flightPath.pop();
-            nextCities.get(city).splice(index, 0, adjCity);
-         }
-         return false
+         nextCities.get(src).push(dst);
       }
 
-      backtrack('JFK');
+      const flightPath = ["JFK"];
+      backtrack("JFK");
       return flightPath
-   };
+   }
+}
 
+
+class Solution {
    /**
     * Time complexity: O(ElogE)
     * Auxiliary space complexity: O(E)
@@ -58,18 +59,6 @@ class Solution {
     * @return {string[]}
     */
    findItinerary(tickets) {
-      // Sort only by destination.
-      tickets.sort((a, b) => b[1].localeCompare(a[1]));
-      const nextCities = new Map();
-
-      for (const [src, dst] of tickets) {
-         if (!nextCities.has(src))
-            nextCities.set(src, []);
-         nextCities.get(src).push(dst)
-      }
-
-      const flightPath = [];
-
       const dfs = (city) => {
          while (nextCities.get(city)?.length > 0) {
             const nextCity = nextCities.get(city).pop();
@@ -79,10 +68,24 @@ class Solution {
          flightPath.push(city);
       };
 
-      dfs("JFK")
-      flightPath.reverse()
-      return flightPath
-   };
+      // Sort only by destination.
+      tickets.sort((a, b) => b[1].localeCompare(a[1]));
+      const nextCities = new Map();
+
+      for (const [src, dst] of tickets) {
+         if (!nextCities.has(src)) {
+            nextCities.set(src, []);
+         }
+
+         nextCities.get(src).push(dst);
+      }
+
+      const flightPath = [];
+
+      dfs("JFK");
+      flightPath.reverse();
+      return flightPath;
+   }
 }
 
 

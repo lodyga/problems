@@ -1,12 +1,19 @@
 class Solution:
     def makeGood(self, text: str) -> str:
+        """
+        Time complexity: O(n)
+        Auxiliary space complexity: O(n)
+        Tags:
+            DS: stack
+            A: iteration
+        """
         stack = []
 
         for letter in text:
             if (
-                stack and
-                stack[-1] != letter and
-                stack[-1].upper() == letter.upper()
+                stack
+                and stack[-1] != letter
+                and stack[-1].upper() == letter.upper()
             ):
                 stack.pop()
             else:

@@ -1,68 +1,13 @@
 # Walls and Gates
 https://neetcode.io/problems/islands-and-treasure
 
-<p>
-You are given an m x n grid rooms initialized with these three possible values.
+<p>You are given an <code>m x n</code> grid <code>rooms</code>&nbsp;initialized with these three possible values.</p>
 
-- -1 A wall or an obstacle.
-- 0 A gate.
-- INF Infinity means an empty room. We use the value 231 - 1 = 2147483647 to represent INF as you may assume that the distance to a gate is less than 2147483647.
+<ul> <li><code>-1</code>&nbsp;A wall or an obstacle.</li> <li><code>0</code> A gate.</li> <li><code>INF</code> Infinity means an empty room. We use the value <code>2<sup>31</sup> - 1 = 2147483647</code> to represent <code>INF</code> as you may assume that the distance to a gate is less than <code>2147483647</code>.</li> </ul>
 
-Fill each empty room with the distance to its nearest gate. If it is impossible to reach a gate, it should be filled with INF.
-</p>
+<p>Fill each empty room with the distance to <em>its nearest gate</em>. If it is impossible to reach a gate, it should be filled with <code>INF</code>.</p>
 
-<pre>
-<b>Example 1:</b>
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-┌─────────┐          ┌─────────┐
-│ ∞ ■ · ∞ │          │ 3 ■ 0 1 │
-│ ∞ ∞ ∞ ■ │    =>    │ 2 2 1 ■ │
-│ ∞ ■ ∞ ■ │          │ 1 ■ 2 ■ │
-│ · ■ ∞ ∞ │          │ 0 ■ 3 4 │
-└─────────┘          └─────────┘
-
-Input: [
-  [2147483647,-1,0,2147483647],
-  [2147483647,2147483647,2147483647,-1],
-  [2147483647,-1,2147483647,-1],
-  [0,-1,2147483647,2147483647]
-]
-
-
-Output: [
-  [3,-1,0,1],
-  [2,2,1,-1],
-  [1,-1,2,-1],
-  [0,-1,3,4]
-]
-</pre>
-
-<pre>
-<b>Example 2:</b>
-
-┌─────┐         ┌─────┐
-│ · ■ │    =>   │ 0 ■ │
-│ ∞ ∞ │         │ 1 2 │
-└─────┘         └─────┘
-
-Input: [
-  [0,-1],
-  [2147483647,2147483647]
-]
-
-Output: [
-  [0,-1],
-  [1,2]
-]
-</pre>
-
-<pre>
-<b>Example 3:</b>
-
-┌───┐
-│ ■ │
-└───┘
-
-Input: rooms = [[-1]]
-Output: [[-1]]
-</pre>
+<ul> <li><code>m == rooms.length</code></li> <li><code>n == rooms[i].length</code></li> <li><code>1 &lt;= m, n &lt;= 250</code></li> <li><code>rooms[i][j]</code> is <code>-1</code>, <code>0</code>, or <code>2<sup>31</sup> - 1</code>.</li> </ul>

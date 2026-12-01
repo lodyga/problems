@@ -8,31 +8,33 @@ class Solution:
             A: backtracking, sorting
             Model: graph
         """
-        N = len(tickets)
-        tickets.sort(reverse=True)
-        next_cities = {src: [] for src, _ in tickets}
-        
-        for src, dst in tickets:
-            next_cities[src].append(dst)
-
-        flight_path = ["JFK"]
-        
-        def backtrack(city):
-            if len(flight_path) == N + 1:
+        def backtrack(city: str) -> bool:
+            if len(flight_path) == n + 1:
                 return True
-            
-            next_cities_copy = next_cities[city]
-            for index in range(len(next_cities_copy) - 1, -1, -1):
-                next_city = next_cities[city].pop(index)
+
+            for idx in range(len(next_cities[city]) - 1, -1, -1):
+                next_city = next_cities[city].pop(idx)
                 flight_path.append(next_city)
 
                 if backtrack(next_city):
                     return True
 
+                next_cities[city].insert(idx, next_city)
                 flight_path.pop()
-                next_cities[city].insert(index, next_city)
 
+            return False
+
+        n = len(tickets)
+        tickets.sort(reverse=True)
+        next_cities = {src: [] for src, _ in tickets}
+
+        for src, dst in tickets:
+            next_cities[src].append(dst)
+
+        flight_path = ["JFK"]
+        
         backtrack("JFK")
+        
         return flight_path
 
 
@@ -46,27 +48,24 @@ class Solution:
             A: post-order dfs on edges, Hierholzer
             Model: graph
         """
-        tickets.sort(reverse=True)
-        next_cities = {}
-        
-        for src, dst in tickets:
-            if src not in next_cities:
-                next_cities[src] = []
-            next_cities[src].append(dst)
-
-        flight_path = []
-        
-        def dfs(city):
+        def dfs(city: str) -> None:
             while next_cities.get(city, None):
                 next_city = next_cities[city].pop()
                 dfs(next_city)
             
             flight_path.append(city)
 
+        tickets.sort(reverse=True)
+        next_cities = {src: [] for src, _ in tickets}
+        
+        for src, dst in tickets:
+            next_cities[src].append(dst)
+
+        flight_path = []        
+
         dfs("JFK")
         flight_path.reverse()
         return flight_path
-
 
 
 print(Solution().findItinerary([["MUC", "LHR"], ["JFK", "MUC"], ["SFO", "SJC"], ["LHR", "SFO"]]) == ["JFK", "MUC", "LHR", "SFO", "SJC"])

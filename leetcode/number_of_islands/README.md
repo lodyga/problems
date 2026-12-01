@@ -1,48 +1,16 @@
 # Number of Islands
 https://leetcode.com/problems/number-of-islands/
 
-<p>
-Given an m x n 2D binary grid grid which represents a map of '1's (land) and '0's (water), return the number of islands.
+<p>Given an <code>m x n</code> 2D binary grid <code>grid</code> which represents a map of <code>'1'</code>s (land) and <code>'0'</code>s (water), return <em>the number of islands</em>.</p>
 
-An island is surrounded by water and is formed by connecting adjacent lands horizontally or vertically. You may assume all four edges of the grid are all surrounded by water.
-</p>
+<p>An <strong>island</strong> is surrounded by water and is formed by connecting adjacent lands horizontally or vertically. You may assume all four edges of the grid are all surrounded by water.</p>
 
-<pre>
-<b>Example 1:</b>
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-┌───────────┐
-│ ■ ■ ■ ■ · │
-│ ■ ■ · ■ · │
-│ ■ ■ · · · │
-│ · · · · · │
-└───────────┘
-
-Input: grid = [
-  ["1","1","1","1","0"],
-  ["1","1","0","1","0"],
-  ["1","1","0","0","0"],
-  ["0","0","0","0","0"]
-]
-
-Output: 1
-</pre>
-
-<pre>
-<b>Example 2:</b>
-
-┌───────────┐
-│ ■ ■ · · · │
-│ ■ ■ · · · │
-│ · · ■ · · │
-│ · · · ■ ■ │
-└───────────┘
-
-Input: grid = [
-  ["1","1","0","0","0"],
-  ["1","1","0","0","0"],
-  ["0","0","1","0","0"],
-  ["0","0","0","1","1"]
-]
-
-Output: 3
-</pre>
+<ul>
+	<li><code>m == grid.length</code></li>
+	<li><code>n == grid[i].length</code></li>
+	<li><code>1 &lt;= m, n &lt;= 300</code></li>
+	<li><code>grid[i][j]</code> is <code>'0'</code> or <code>'1'</code>.</li>
+</ul>

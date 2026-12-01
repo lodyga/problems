@@ -14,7 +14,8 @@ class Solution {
       for (const char of text) {
          if (stack.length && char === '*') {
             stack.pop();
-         } else {
+         }
+         else {
             stack.push(char);
          }
       }

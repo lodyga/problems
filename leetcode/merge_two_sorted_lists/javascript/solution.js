@@ -31,7 +31,8 @@ class Solution {
          if (node1.val < node2.val) {
             node.next = node1;
             node1 = node1.next;
-         } else {
+         } 
+         else {
             node.next = node2;
             node2 = node2.next;
          }

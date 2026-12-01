@@ -11,37 +11,46 @@ class Solution {
     * @return {boolean}
     */
    isMatch(text, pattern) {
-      const memo = Array.from({ length: text.length + 1 }, () => Array(pattern.length).fill(-1));
+      const memo = Array.from(
+         { length: text.length + 1 },
+         () => Array(pattern.length).fill(-1)
+      );
 
-      const dfs = (index1, index2) => {
-         if (index2 === pattern.length) {
-            return index1 === text.length
-         } else if (memo[index1][index2] !== -1) {
-            return memo[index1][index2]
+      const dfs = (idx1, idx2) => {
+         if (idx2 === pattern.length) {
+            return idx1 === text.length;
+         } else if (memo[idx1][idx2] !== -1) {
+            return memo[idx1][idx2];
          }
 
-         const isLetterMatched = index1 < text.length && (pattern[index2] === '.' || pattern[index2] === text[index1]);
-         const isStarNext = pattern[index2 + 1] === "*";
+         const isLetterMatched = (
+            idx1 < text.length
+            && (pattern[idx2] === '.' || pattern[idx2] === text[idx1])
+         );
+         const isStarNext = pattern[idx2 + 1] === "*";
 
-         let res = 0
+         let res = 0;
+
          if (isStarNext) {
-            // Skip current pattrn.
-            if (dfs(index1, index2 + 2)) {
+            // Skip current pattern.
+            if (dfs(idx1, idx2 + 2)) {
                res = 1;
             }
-            // if letter matched and use parrtern
-            else if (isLetterMatched && dfs(index1 + 1, index2)) {
+            // if letter matched and use pattern
+            else if (isLetterMatched && dfs(idx1 + 1, idx2)) {
                res = 1;
             }
-         } else if (isLetterMatched) {
-            res = dfs(index1 + 1, index2 + 1);
+         }
+         else if (isLetterMatched) {
+            res = dfs(idx1 + 1, idx2 + 1);
          }
 
-         memo[index1][index2] = res;
-         return res
+         memo[idx1][idx2] = res;
+         return res;
       }
-      return Boolean(dfs(0, 0))
-   };
+
+      return Boolean(dfs(0, 0));
+   }
 }
 
 

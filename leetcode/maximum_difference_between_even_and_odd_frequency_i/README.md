@@ -1,37 +1,16 @@
 # Maximum Difference Between Even and Odd Frequency I
 https://leetcode.com/problems/maximum-difference-between-even-and-odd-frequency-i/
 
-<p>
-You are given a string s consisting of lowercase English letters.
+<p>You are given a <strong>0-indexed</strong> integer array <code>nums</code>, where <code>nums[i]</code> represents the score of the <code>i<sup>th</sup></code> student. You are also given an integer <code>k</code>.</p>
 
-Your task is to find the maximum difference diff = freq(a1) - freq(a2) between the frequency of characters a1 and a2 in the string such that:
+<p>Pick the scores of any <code>k</code> students from the array so that the <strong>difference</strong> between the <strong>highest</strong> and the <strong>lowest</strong> of the <code>k</code> scores is <strong>minimized</strong>.</p>
 
-- a1 has an odd frequency in the string.
-- a2 has an even frequency in the string.
+<p>Return <em>the <strong>minimum</strong> possible difference</em>.</p>
 
-Return this maximum difference.
-</p>
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-<pre>
-<b>Example 1:</b>
-Input: s = "aaaaabbc"
-
-Output: 3
-
-Explanation:
-
-The character 'a' has an odd frequency of 5, and 'b' has an even frequency of 2.
-The maximum difference is 5 - 2 = 3.
-</pre>
-
-<pre>
-<b>Example 2:</b>
-Input: s = "abcabcab"
-
-Output: 1
-
-Explanation:
-
-The character 'a' has an odd frequency of 3, and 'c' has an even frequency of 2.
-The maximum difference is 3 - 2 = 1.
-</pre>
+<ul>
+	<li><code>1 &lt;= k &lt;= nums.length &lt;= 1000</code></li>
+	<li><code>0 &lt;= nums[i] &lt;= 10<sup>5</sup></code></li>
+</ul>

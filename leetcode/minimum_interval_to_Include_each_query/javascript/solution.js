@@ -14,36 +14,38 @@ class Solution {
     */
    minInterval(intervals, queries) {
       intervals.sort((a, b) => a[0] === b[0] ? a[1] - b[1] : a[0] - b[0]);
-      const sortedQueries = [...queries].sort((a, b) => a - b);
+      const queryData = Array.from({
+         length: queries.length
+      },
+         (_, k) => [queries[k], k]
+      );
+      queryData.sort((a, b) => a[0] === b[0] ? a[1] - b[1] : a[0] - b[0]);
       const intervalHeap = new MinPriorityQueue(x => x[0]);
-      const minIntervals = new Map();
-      let index = 0;
+      let intervalIdx = 0;
+      const res = Array(queries.length).fill(-1);
 
-      for (const query of sortedQueries) {
-         // Skip intervals that end before query.
+      for (const [query, queryIdx] of queryData) {
          while (
-            index < intervals.length &&
-            intervals[index][1] < query
-         ) index++;
-
-         while (
-            index < intervals.length &&
-            intervals[index][0] <= query
+            intervalIdx < intervals.length
+            && intervals[intervalIdx][0] <= query
          ) {
-            const [start, end] = intervals[index];
-            intervalHeap.enqueue([end - start + 1, end]);
-            index++
+            const [start, end] = intervals[intervalIdx];
+            intervalHeap.push([end - start + 1, end]);
+            intervalIdx++;
          }
          while (
-            intervalHeap.size() &&
-            intervalHeap.front()[1] < query
+            !intervalHeap.isEmpty()
+            && intervalHeap.front()[1] < query
          )
-            intervalHeap.dequeue();
+            intervalHeap.pop();
 
-         minIntervals.set(query, intervalHeap.size() ? intervalHeap.front()[0] : -1)
+         if (!intervalHeap.isEmpty()) {
+            res[queryIdx] = intervalHeap.front()[0];
+         }
       }
-      return queries.map((query) => minIntervals.get(query))
-   };
+
+      return res;
+   }
 }
 
 

@@ -7,24 +7,22 @@ class Solution:
             DS: hash set
             A: iteration
         """
-        def sum_of_squares(num):
+        def get_next_num(num: int) -> int:
             next_num = 0
+
             while num:
                 next_num += (num % 10) ** 2
                 num //= 10
+
             return next_num
 
         prev_nums = set()
 
-        while num not in prev_nums:
+        while num != 1 and num not in prev_nums:
             prev_nums.add(num)
-            next_num = sum_of_squares(num)
+            num = get_next_num(num)
 
-            if next_num == 1:
-                return True
-            num = next_num
-
-        return False
+        return num == 1
 
 
 class Solution:

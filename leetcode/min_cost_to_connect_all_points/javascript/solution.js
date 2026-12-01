@@ -13,17 +13,18 @@ class Solution {
     * @return {number}
     */
    minCostConnectPoints(points) {
-      const N = points.length;
+      const n = points.length;
       // frontier map
       // {vertex: {(adjacent vertex, distance), ...}, ...}
       const adjVertices = new Map();
-      for (let vertex = 0; vertex < N; vertex++) {
+      for (let vertex = 0; vertex < n; vertex++) {
          adjVertices.set(vertex, [])
       }
-      for (let u = 0; u < N; u++) {
+
+      for (let u = 0; u < n; u++) {
          const [x1, y1] = points[u];
 
-         for (let v = 0; v < N; v++) {
+         for (let v = 0; v < n; v++) {
             const [x2, y2] = points[v];
 
             if (u > v) {
@@ -34,33 +35,70 @@ class Solution {
          }
       }
 
-      const visited = Array(N).fill(false);
+      const visited = Array(n).fill(false);
       let edgeCounter = 0;
+      let totalDistance = 0;
+      const vertexHeap = new MinPriorityQueue(x => x[0]);
+      vertexHeap.push([0, 0]);
 
-      const helper = (vertex) => {
-         let totalDistance = 0;
-         const vertexHeap = new MinPriorityQueue(x => x[0]);
-         vertexHeap.enqueue([0, vertex]);
+      while (edgeCounter < n) {
+         const [distance, vertex] = vertexHeap.pop();
 
-         while (edgeCounter < N) {
-            const [distance, vertex] = vertexHeap.dequeue();
+         if (visited[vertex]) {
+            continue;
+         }
 
-            if (visited[vertex])
-               continue
-            visited[vertex] = true;
-            edgeCounter++;
-            totalDistance += distance;
+         visited[vertex] = true;
+         edgeCounter++;
+         totalDistance += distance;
 
-            for (const [adjVertex, adjDistance] of adjVertices.get(vertex)) {
-               if (!visited[adjVertex])
-                  vertexHeap.enqueue([adjDistance, adjVertex])
+         for (const [adjVertex, adjDistance] of adjVertices.get(vertex)) {
+            if (!visited[adjVertex]) {
+               vertexHeap.push([adjDistance, adjVertex]);
             }
          }
-         return totalDistance
       }
-      return helper(0)
-   };
 
+      return totalDistance;
+   }
+}
+
+
+class DSU {
+   constructor(n) {
+      this.size = Array(n).fill(1);
+      this.parent = Array.from({ length: n }, (_, node) => node);
+      this.components = n;
+   }
+
+   find(u) {
+      while (u !== this.parent[u]) {
+         this.parent[u] = this.parent[this.parent[u]];
+         u = this.parent[u];
+      }
+      return u;
+   }
+
+   union(u, v) {
+      let pu = this.find(u);
+      let pv = this.find(v);
+
+      if (pu === pv) {
+         return false;
+      }
+      else if (this.size[pu] > this.size[pv]) {
+         [pu, pv] = [pv, pu];
+      }
+
+      this.size[pu] += this.size[pv];
+      this.parent[pv] = pu;
+      this.components--;
+      return true;
+   }
+}
+
+
+class Solution {
    /**
     * Time complexity: O(V2logV)
     * Auxiliary space complexity: O(V2)
@@ -72,19 +110,21 @@ class Solution {
     * @return {number}
     */
    minCostConnectPoints(points) {
-      const N = points.length;
-      const dsu = new DSU(N);
+      const n = points.length;
+      const dsu = new DSU(n);
       // const edges = [];
       const edges = new MinPriorityQueue(x => x[0]);
 
-      for (let u = 0; u < N; u++) {
+      for (let u = 0; u < n; u++) {
          const [x1, y1] = points[u];
-         for (let v = 0; v < N; v++) {
+
+         for (let v = 0; v < n; v++) {
             const [x2, y2] = points[v];
+
             if (u > v) {
                const distance = Math.abs(x1 - x2) + Math.abs(y1 - y2)
                // edges.push([distance, u, v]);
-               edges.enqueue([distance, u, v]);
+               edges.push([distance, u, v]);
             }
          }
       }
@@ -92,52 +132,19 @@ class Solution {
       let totalDistance = 0;
       // edges.sort((a, b) => a[0] - b[0]);
 
-      let index = 0;
+      let idx = 0;
       while (dsu.components > 1) {
-         // const [distance, u, v] = edges[index];
-         const [distance, u, v] = edges.dequeue();
-         if (dsu.union(u, v))
-            totalDistance += distance
-         index++;
+         // const [distance, u, v] = edges[idx];
+         const [distance, u, v] = edges.pop();
+         if (dsu.union(u, v)) {
+            totalDistance += distance;
+         }
+
+         idx++;
       }
-      return totalDistance
-   };
-}
 
-
-class DSU {
-   constructor(N) {
-      this.size = Array(N).fill(1);
-      this.parent = Array.from({ length: N }, (_, index) => index);
-      this.components = N
-   };
-
-   find(vertex) {
-      while (vertex !== this.parent[vertex]) {
-         this.parent[vertex] = this.parent[this.parent[vertex]];
-         vertex = this.parent[vertex];
-      }
-      return vertex
-   };
-
-   union(u, v) {
-      const pu = this.find(u);
-      const pv = this.find(v);
-
-      if (pu == pv) {
-         return false
-      } else if (this.size[pu] >= this.size[pv]) {
-         this.size[pu] += this.size[pv];
-         this.parent[pv] = this.parent[pu];
-         this.parent[v] = this.parent[pu];
-      } else {
-         this.size[pv] += this.size[pu];
-         this.parent[pu] = this.parent[pv];
-         this.parent[u] = this.parent[pv];
-      }
-      this.components--;
-      return true
-   };
+      return totalDistance;
+   }
 }
 
 

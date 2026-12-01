@@ -13,59 +13,31 @@ class Solution:
             A: intervals
         """
         intervals.sort()
-        # heap((interval size, end), )
+        query_data = [(query, idx) for idx, query in enumerate(queries)]
+        query_data.sort()
+        # heap((interval size, interval end), )
         interval_heap = []
-        index = 0
-        min_intervals = {}
+        interval_idx = 0
+        res = [-1] * len(queries)
 
-        for query in sorted(queries):
-            # Skip intervals that end before query.
+        # for start, end in intervals:
+        for query, query_idx in query_data:
             while (
-                index < len(intervals) and
-                intervals[index][1] < query
+                interval_idx < len(intervals)
+                and intervals[interval_idx][0] <= query
             ):
-                index += 1
-
-            while (
-                index < len(intervals) and
-                intervals[index][0] <= query
-            ):
-                start, end = intervals[index]
+                start, end = intervals[interval_idx]
                 heapq.heappush(interval_heap, (end - start + 1, end))
-                index += 1
+                interval_idx += 1
 
             while interval_heap and interval_heap[0][1] < query:
                 heapq.heappop(interval_heap)
 
-            min_intervals[query] = interval_heap[0][0] if interval_heap else -1
+            if interval_heap:
+                res[query_idx] = interval_heap[0][0]
 
-        return [min_intervals[query] for query in queries]
+        return res
 
 
 print(Solution().minInterval([[1, 4], [2, 4], [3, 6], [4, 4]], [2, 3, 4, 5]) == [3, 3, 1, 4])
 print(Solution().minInterval([[2, 3], [2, 5], [1, 8], [20, 25]], [2, 19, 5, 22]) == [2, -1, 4, 6])
-
-
-class Solution:
-    def minInterval(self, intervals: list[list[int]], queries: list[int]) -> list[int]:
-        """
-        Time complexity: O(n2)
-        Auxiliary space complexity: O(n)
-        Tags: intervals, brute-force, tle
-        """
-        query_set = set(queries)
-        day_smallest_interval = {query: 10**7 + 1 for query in query_set}
-
-        for start, end in intervals:
-            for day in query_set:
-                if start <= day <= end:
-                    day_smallest_interval[day] = min(
-                        day_smallest_interval[day], 
-                        end - start + 1
-                    )
-        
-        return [-1 if day_smallest_interval[query] == 10**7 + 1
-                else day_smallest_interval[query]
-                for query in queries
-                ]
-

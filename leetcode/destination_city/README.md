@@ -20,7 +20,7 @@ Input: paths = [["B","C"],["D","B"],["C","A"]]
 Output: "A"
 Explanation: All possible trips are:
 - "D" -> "B" -> "C" -> "A". 
-- "B" -> "C" -> "A". 
+<!-- - "B" -> "C" -> "A".  -->
 - "C" -> "A". 
 - "A". 
 

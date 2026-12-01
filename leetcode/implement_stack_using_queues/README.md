@@ -1,35 +1,32 @@
 # Implement Stack using Queues
 https://leetcode.com/problems/implement-stack-using-queues/
 
-<p>
-Implement a last-in-first-out (LIFO) stack using only two queues. The implemented stack should support all the functions of a normal stack (push, top, pop, and empty).
+<p>Implement a last-in-first-out (LIFO) stack using only two queues. The implemented stack should support all the functions of a normal stack (<code>push</code>, <code>top</code>, <code>pop</code>, and <code>empty</code>).</p>
 
-Implement the MyStack class:
+<p>Implement the <code>MyStack</code> class:</p>
 
-- void push(int x) Pushes element x to the top of the stack.
-- int pop() Removes the element on the top of the stack and returns it.
-- int top() Returns the element on the top of the stack.
-- boolean empty() Returns true if the stack is empty, false otherwise.
+<ul>
+	<li><code>void push(int x)</code> Pushes element x to the top of the stack.</li>
+	<li><code>int pop()</code> Removes the element on the top of the stack and returns it.</li>
+	<li><code>int top()</code> Returns the element on the top of the stack.</li>
+	<li><code>boolean empty()</code> Returns <code>true</code> if the stack is empty, <code>false</code> otherwise.</li>
+</ul>
 
-Notes:
+<p><b>Notes:</b></p>
 
-- You must use only standard operations of a queue, which means that only push to back, peek/pop from front, size and is empty operations are valid.
-- Depending on your language, the queue may not be supported natively. You may simulate a queue using a list or deque (double-ended queue) as long as you use only a queue's standard operations.
-<p>
+<ul>
+	<li>You must use <strong>only</strong> standard operations of a queue, which means that only <code>push to back</code>, <code>peek/pop from front</code>, <code>size</code> and <code>is empty</code> operations are valid.</li>
+	<li>Depending on your language, the queue may not be supported natively. You may simulate a queue using a list or deque (double-ended queue) as long as you use only a queue's standard operations.</li>
+</ul>
 
-<pre>
-<b>Example 1:</b>
-Input
-["MyStack", "push", "push", "top", "pop", "empty"]
-[[], [1], [2], [], [], []]
-Output
-[null, null, null, 2, 2, false]
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-Explanation
-MyStack myStack = new MyStack();
-myStack.push(1);
-myStack.push(2);
-myStack.top(); // return 2
-myStack.pop(); // return 2
-myStack.empty(); // return False
-</pre>
+<ul>
+	<li><code>1 &lt;= x &lt;= 9</code></li>
+	<li>At most <code>100</code> calls will be made to <code>push</code>, <code>pop</code>, <code>top</code>, and <code>empty</code>.</li>
+	<li>All the calls to <code>pop</code> and <code>top</code> are valid.</li>
+</ul>
+
+<p>&nbsp;</p>
+<p><strong>Follow-up:</strong> Can you implement the stack using only one queue?</p>

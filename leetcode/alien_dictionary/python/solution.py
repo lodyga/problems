@@ -9,51 +9,55 @@ class Solution:
             A: multi-source DFS, topological sort with cycle detection
             Model: graph
         """
-        prereqs = {letter: set() for word in words for letter in word}
+        def compare_words(word1: str, word2: str) -> bool:
+            for idx in range(max(len(word1), len(word2))):
+                if idx == len(word2):
+                    return False  # incorrect
+                elif idx == len(word1):
+                    return True  # ok
+                elif word1[idx] != word2[idx]:
+                    prev_letters[word2[idx]].append(word1[idx])
+                    break
 
-        for index in range(len(words) - 1):
-            word = words[index]
-            next_word = words[index + 1]
+            return True
 
-            for index, letter in enumerate(word):
-                if index == len(next_word):
-                    return ""
+        def dfs(letter: str) -> bool:
+            idx = ord(letter) - ord('a')
 
-                next_letter = next_word[index]
-                if letter == next_letter:
-                    continue
+            if visited[idx] != -1:
+                return bool(visited[idx])
 
-                prereqs[next_letter].add(letter)
-                break
+            visited[idx] = 0
+
+            for prev_letter in prev_letters[letter]:
+                if dfs(prev_letter) is False:
+                    return False
+
+            res.append(letter)
+            visited[idx] = 1
+
+            return True
+
+        n = len(words)
+        prev_letters = {letter: [] for word in words for letter in word}
+
+        for idx in range(n - 1):
+            if compare_words(words[idx], words[idx + 1]) is False:
+                return ""
 
         # -1: not visited, 0: visited, 1: in path (detect a cycle)
         visited = [-1] * 26
+        res = []
 
-        def dfs(letter):
-            index = ord(letter) - ord("a")
-            if visited[index] != -1:
-                return visited[index]
-
-            visited[index] = 1
-
-            for prereq in prereqs[letter]:
-                if dfs(prereq):
-                    return True
-
-            alien_dict.append(letter)
-            visited[index] = 0
-            return 0
-
-        alien_dict = []
-        for letter in prereqs:
-            if dfs(letter):
+        for letter in prev_letters:
+            if dfs(letter) is False:
                 return ""
 
-        return "".join(alien_dict)
+        return "".join(res)
 
 
 print(Solution().alienOrder(["z", "x"]) == "zx")
-print(Solution().alienOrder(["z", "o", "z"]) == "")
+print(Solution().alienOrder(["z", "x", "z"]) == "")
 print(Solution().alienOrder(["a", "ab", "bc", "c"]) == "abc")
 print(Solution().alienOrder(["wrt", "wrf", "er", "ett", "rftt"]) == "wertf")
 print(Solution().alienOrder(["hrn", "hrf", "er", "enn", "rfnn"]) == "hernf")

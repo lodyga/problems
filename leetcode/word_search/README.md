@@ -1,38 +1,20 @@
 # Word Search
 https://leetcode.com/problems/word-search/
 
-<p>
-Given an m x n grid of characters board and a string word, return true if word exists in the grid.
+<p>Given an <code>m x n</code> grid of characters <code>board</code> and a string <code>word</code>, return <code>true</code> <em>if</em> <code>word</code> <em>exists in the grid</em>.</p>
 
-The word can be constructed from letters of sequentially adjacent cells, where adjacent cells are horizontally or vertically neighboring. The same letter cell may not be used more than once.
-</p>
+<p>The word can be constructed from letters of sequentially adjacent cells, where adjacent cells are horizontally or vertically neighboring. The same letter cell may not be used more than once.</p>
 
-<pre>
-<b>Example 1:</b>
-|A → B → C↓  E|
-|S   F   C↓  S|
-|A   D ← E   E|
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-Input: board = [["A","B","C","E"],["S","F","C","S"],["A","D","E","E"]], word = "ABCCED"
-Output: true
-</pre>
+<ul>
+	<li><code>m == board.length</code></li>
+	<li><code>n = board[i].length</code></li>
+	<li><code>1 &lt;= m, n &lt;= 6</code></li>
+	<li><code>1 &lt;= word.length &lt;= 15</code></li>
+	<li><code>board</code> and <code>word</code> consists of only lowercase and uppercase English letters.</li>
+</ul>
 
-<pre>
-<b>Example 2:</b>
-|A   B   C   E |
-|S   F   C   S↓|
-|A   D   E ← E |
-
-Input: board = [["A","B","C","E"],["S","F","C","S"],["A","D","E","E"]], word = "SEE"
-Output: true
-</pre>
-
-<pre>
-<b>Example 3:</b>
-|A → B → C × E|
-|S   F   C   S|
-|A   D   E   E|
-
-Input: board = [["A","B","C","E"],["S","F","C","S"],["A","D","E","E"]], word = "ABCB"
-Output: false
-</pre>
+<p>&nbsp;</p>
+<p><strong>Follow up:</strong> Could you use search pruning to make your solution faster with a larger <code>board</code>?</p>

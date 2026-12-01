@@ -10,20 +10,22 @@ class Solution {
     * @param {string[]}
     * @return {number}
     */
-   numUniqueEmails(emials) {
+   numUniqueEmails(emails) {
       const cleanEmails = new Set();
 
-      for (const emial of emials) {
-         const [localName, domain] = emial.split('@');
+      for (const email of emails) {
+         const [localName, domain] = email.split('@');
          const localPrefix = [];
 
          for (const letter of localName) {
 
             if (letter === '.') {
-               continue
-            } else if (letter === '+') {
-               break
-            } else {
+               continue;
+            }
+            else if (letter === '+') {
+               break;
+            }
+            else {
                localPrefix.push(letter);
             }
          }

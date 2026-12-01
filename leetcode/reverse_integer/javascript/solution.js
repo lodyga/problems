@@ -8,8 +8,8 @@ class Solution {
     * @return {number}
     */
    reverse(x) {
-      const MIN = -(2 ** 31);  // -2_147_483_648
-      const MAX = 2 ** 31 - 1;  // 2_147_483_647
+      const INT_MAX = 2 ** 31 - 1;  // 2_147_483_647
+      const INT_MIN = -(2 ** 31);  // -2_147_483_648
       let res = 0;
 
       while (x) {
@@ -17,20 +17,24 @@ class Solution {
          x = Math.trunc(x / 10);
 
          if (
-            res > Math.floor(MAX / 10) ||
-            res == Math.floor(MAX / 10) && digit > MAX % 10
-         )
-            return 0
+            res > Math.floor(INT_MAX / 10) ||
+            res == Math.floor(INT_MAX / 10) && digit > INT_MAX % 10
+         ) {
+            return 0;
+         }
          else if (
-            res < Math.max(MIN / 10) ||
-            res == Math.max(MIN / 10) && digit < MIN % 10
+            res < Math.max(INT_MIN / 10) ||
+            res == Math.max(INT_MIN / 10) && digit < INT_MIN % 10
          )
-            return 0
+         {
+            return 0;
+         }
 
          res = (res * 10) + digit;
       }
-      return res
-   };
+
+      return res;
+   }
 }
 
 

@@ -1,31 +1,19 @@
 # Minimum Window Substring
 https://leetcode.com/problems/minimum-window-substring/
 
-<p>
-Given two strings s and t of lengths m and n respectively, return the minimum window 
-substring of s such that every character in t (including duplicates) is included in the window. If there is no such substring, return the empty string "".
+<p>Given two strings <code>s</code> and <code>t</code> of lengths <code>m</code> and <code>n</code> respectively, return <em>the <strong>minimum window</strong></em> <span data-keyword="substring-nonempty" class=" cursor-pointer relative text-dark-blue-s text-sm"><button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="radix-_r_u_" data-state="closed" class=""><strong><em>substring</em></strong></button></span><em> of </em><code>s</code><em> such that every character in </em><code>t</code><em> (<strong>including duplicates</strong>) is included in the window</em>. If there is no such substring, return <em>the empty string </em><code>""</code>.</p>
 
-The testcases will be generated such that the answer is unique.
-<p>
+<p>The testcases will be generated such that the answer is <strong>unique</strong>.</p>
 
-<pre>
-<b>Example 1:</b>
-Input: s = "ADOBECODEBANC", t = "ABC"
-Output: "BANC"
-Explanation: The minimum window substring "BANC" includes 'A', 'B', and 'C' from string t.
-</pre>
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-<pre>
-<b>Example 2:</b>
-Input: s = "a", t = "a"
-Output: "a"
-Explanation: The entire string s is the minimum window.
-</pre>
+<ul>
+	<li><code>m == s.length</code></li>
+	<li><code>n == t.length</code></li>
+	<li><code>1 &lt;= m, n &lt;= 10<sup>5</sup></code></li>
+	<li><code>s</code> and <code>t</code> consist of uppercase and lowercase English letters.</li>
+</ul>
 
-<pre>
-<b>Example 3:</b>
-Input: s = "a", t = "aa"
-Output: ""
-Explanation: Both 'a's from t must be included in the window.
-Since the largest window of s only has one 'a', return empty string.
-</pre>
+<p>&nbsp;</p>
+<p><strong>Follow up:</strong> Could you find an algorithm that runs in <code>O(m + n)</code> time?</p>

@@ -1,20 +1,15 @@
 # Pascal's Triangle
 https://leetcode.com/problems/pascals-triangle/
 
-<p>
-Given an integer numRows, return the first numRows of Pascal's triangle.
+<p>You are given an integer <code>numRows</code>.</p>
 
-In Pascal's triangle, each number is the sum of the two numbers directly above it as shown:
-</p>
+<p>Return the first <code>numRows</code> of <strong>Pascal's triangle</strong>.</p>
 
-<pre>
-<b>Example 1:</b>
-Input: numRows = 5
-Output: [[1],[1,1],[1,2,1],[1,3,3,1],[1,4,6,4,1]]
-</pre>
+<p>In <strong>Pascal's triangle</strong>, each number is the sum of the two numbers directly above it and the first and last number on each row must be equal to 1, as shown below:</p>
 
-<pre>
-<b>Example 2:</b>
-Input: numRows = 1
-Output: [[1]]
-</pre>
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
+
+<ul>
+	<li><code>1 &lt;= numRows &lt;= 30</code></li>
+</ul>

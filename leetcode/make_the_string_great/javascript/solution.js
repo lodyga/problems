@@ -13,16 +13,18 @@ class Solution {
 
       for (const letter of text) {
          if (
-            letterStack.length &&
-            letter !== letterStack[letterStack.length - 1] &&
-            letter.toLowerCase() === letterStack[letterStack.length - 1].toLowerCase()
+            letterStack.length
+            && letter !== letterStack[letterStack.length - 1]
+            && letter.toLowerCase() === letterStack[letterStack.length - 1].toLowerCase()
          ) {
             letterStack.pop();
-         } else {
+         }
+         else {
             letterStack.push(letter);
          }
 
       }
+
       return letterStack.join('');
    }
 }

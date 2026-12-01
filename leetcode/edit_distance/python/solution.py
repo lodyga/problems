@@ -17,30 +17,31 @@ class Solution:
             DS: array
             A: top-down
         """
-        UPPER_BOUND = len(word1) + len(word2)
-        # memo = [(index1, index2): min distance]
-        memo = [[-1] * len(word2) for _ in range(len(word1))]
+        ROWS = len(word1)
+        COLS = len(word2)
+        # memo = [(idx1, idx2): min distance]
+        memo = [[-1] * COLS for _ in range(ROWS)]
 
-        def dfs(index1: int, index2: int) -> int:
-            if (
-                index1 == len(word1) or
-                index2 == len(word2)
-            ):
-                return len(word2) - index2 or len(word1) - index1
-            elif memo[index1][index2] != -1:
-                return memo[index1][index2]
+        def dfs(idx1: int, idx2: int) -> int:
+            if idx1 == ROWS or idx2 == COLS:
+                return (ROWS - idx1) + (COLS - idx2)
+            elif memo[idx1][idx2] != -1:
+                return memo[idx1][idx2]
 
-            # if letter match
-            if word1[index1] == word2[index2]:
-                distance = dfs(index1 + 1, index2 + 1)
+            if word1[idx1] == word2[idx2]:
+                res = dfs(idx1 + 1, idx2 + 1)
             else:
-                insert_chr = 1 + dfs(index1, index2 + 1)
-                delete_chr = 1 + dfs(index1 + 1, index2)
-                replace_chr = 1 + dfs(index1 + 1, index2 + 1)
-                distance = min(insert_chr, delete_chr, replace_chr)
+                res = 1 + min(
+                    # insert
+                    dfs(idx1, idx2 + 1),
+                    # delete
+                    dfs(idx1 + 1, idx2),
+                    # replace
+                    dfs(idx1 + 1, idx2 + 1)
+                )
 
-            memo[index1][index2] = distance
-            return distance
+            memo[idx1][idx2] = res
+            return res
 
         return dfs(0, 0)
 
@@ -54,20 +55,19 @@ class Solution:
             DS: array
             A: bottom-up
         """
-        # cache = [(index1, index2): min distance]
+        # cache = [(idx1, idx2): min distance]
         ROWS = len(word1)
         COLS = len(word2)
         cache = [[0] * (COLS + 1) for _ in range(ROWS + 1)]
-        
+
         for row in range(ROWS):
             cache[row][COLS] = ROWS - row
-        
+
         for col in range(COLS):
             cache[ROWS][col] = COLS - col
 
         for row in range(ROWS - 1, -1, -1):
             for col in range(COLS - 1, -1, -1):
-                # if letter match
                 if word1[row] == word2[col]:
                     cache[row][col] = cache[row + 1][col + 1]
                 else:
@@ -92,16 +92,15 @@ class Solution:
             DS: array
             A: bottom-up
         """
-        # cache = [index2: min distance]
+        # cache = [idx2: min distance]
         ROWS = len(word1)
         COLS = len(word2)
         next_cache = list(range(COLS, -1, -1))
 
         for row in range(ROWS - 1, -1, -1):
             cache = [ROWS - row] * (COLS + 1)
-            
+
             for col in range(COLS - 1, -1, -1):
-                # if letter match
                 if word1[row] == word2[col]:
                     cache[col] = next_cache[col + 1]
                 else:
@@ -113,11 +112,14 @@ class Solution:
                         # replace
                         next_cache[col + 1]
                     )
+            
             next_cache = cache
 
         return next_cache[0]
 
 
+print(Solution().minDistance("horse", "ros") == 3)
+print(Solution().minDistance("intention", "execution") == 5)
 print(Solution().minDistance("a", "a") == 0)
 print(Solution().minDistance("", "b") == 1)
 print(Solution().minDistance("b", "") == 1)
@@ -126,6 +128,6 @@ print(Solution().minDistance("ab", "b") == 1)
 print(Solution().minDistance("ba", "b") == 1)
 print(Solution().minDistance("b", "ba") == 1)
 print(Solution().minDistance("aa", "b") == 2)
-print(Solution().minDistance("horse", "ros") == 3)
-print(Solution().minDistance("intention", "execution") == 5)
 print(Solution().minDistance("dinitrophenylhydrazine", "acetylphenylhydrazine") == 6)
+
+

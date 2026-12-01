@@ -17,14 +17,17 @@ class Solution {
          const midNum = nums[mid];
 
          if (target === midNum) {
-            return mid
-         } else if (target < midNum) {
+            return mid;
+         }
+         else if (target < midNum) {
             right = mid - 1;
-         } else {
+         }
+         else {
             left = mid + 1;
          }
       }
-      return left
+
+      return left;
    }
 }
 

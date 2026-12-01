@@ -1,30 +1,34 @@
 class DSU {
-   constructor(N) {
-      this.size = Array(N).fill(1);
-      this.parent = Array.from({ length: N }, (_, node) => node);
+   constructor(n) {
+      this.size = Array(n).fill(1);
+      this.parent = Array.from({ length: n }, (_, node) => node);
    }
 
    find(node) {
-      while (node != this.parent[node]) {
+      while (node !== this.parent[node]) {
          this.parent[node] = this.parent[this.parent[node]];
          node = this.parent[node];
       }
-      return node
+
+      return node;
    }
 
    union(u, v) {
-      const pu = this.find(u);
-      const pv = this.find(v);
+      let pu = this.find(u);
+      let pv = this.find(v);
 
-      if (pu === pv) 
-         return true
-      else if (pu >= pv) {
-         this.size[pu] += this.size[pv];
-         this.parent[pv] = pu;
-      } else {
-         this.size[pv] += this.size[pu];
-         this.parent[pu] = pv;
+      if (pu === pv) {
+         return true;
       }
+
+      if (this.size[pu] > this.size[pv]) {
+         [pu, pv] = [pv, pu];
+      }
+
+      this.parent[pv] = pu;
+      this.size[pu] += this.size[pv];
+
+      return false;
    }
 }
 
@@ -41,11 +45,14 @@ class Solution {
     */
    findRedundantConnection(edges) {
       const dsu = new DSU(edges.length);
-      
+
       for (const [u, v] of edges) {
-         if (dsu.union(u - 1, v - 1))
-            return [u, v]
+         if (dsu.union(u - 1, v - 1)) {
+            return [u, v];
+         }
       }
+
+      return [-1, -1];
    };
 }
 

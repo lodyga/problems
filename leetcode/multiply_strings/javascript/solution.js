@@ -10,32 +10,36 @@ class Solution {
     * @return {string}
     */
    multiply(text1, text2) {
-      if (text1 === '0' || text2 === '0')
-         return '0'
-      
-      const num_list = Array(text1.length + text2.length).fill(0);
+      if (text1 === '0' || text2 === '0') {
+         return '0';
+      }
 
-      for (let index1 = text1.length - 1; index1 > -1; index1--) {
-         const digit1 = text1[index1];
-         for (let index2 = text2.length - 1; index2 > -1; index2--) {
-            const digit2 = text2[index2];
-            num_list[(text1.length - index1 - 1) + (text2.length - index2 - 1)] += Number(digit1) * Number(digit2);
+      const numList = Array(text1.length + text2.length).fill(0);
+
+      for (let idx1 = text1.length - 1; idx1 > -1; idx1--) {
+         const digit1 = Number(text1[idx1]);
+
+         for (let idx2 = text2.length - 1; idx2 > -1; idx2--) {
+            const digit2 = Number(text2[idx2]);
+            numList[(text1.length - idx1 - 1) + (text2.length - idx2 - 1)] += digit1 * digit2;
          }
       }
-      
+
       let carry = 0;
-      for (let index = 0; index < num_list.length; index++) {
-         let num = num_list[index] + carry;
+
+      for (let idx = 0; idx < numList.length; idx++) {
+         let num = numList[idx] + carry;
          carry = Math.floor(num / 10);
          num %= 10;
-         num_list[index] = num;
+         numList[idx] = num;
       }
 
-      while (num_list[num_list.length - 1] === 0)
-         num_list.pop();
-      
-      return num_list.reverse().join('')
-   };
+      while (numList[numList.length - 1] === 0) {
+         numList.pop();
+      }
+
+      return numList.reverse().join('');
+   }
 }
 
 

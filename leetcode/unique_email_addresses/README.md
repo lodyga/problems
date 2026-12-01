@@ -1,33 +1,38 @@
 # Unique Email Addresses
 https://leetcode.com/problems/unique-email-addresses/
 
-<p>
-Every valid email consists of a local name and a domain name, separated by the '@' sign. Besides lowercase letters, the email may contain one or more '.' or '+'.
+<p>Every <strong>valid email</strong> consists of a <strong>local name</strong> and a <strong>domain name</strong>, separated by the <code>'@'</code> sign. Besides lowercase letters, the email may contain one or more <code>'.'</code> or <code>'+'</code>.</p>
 
-- For example, in "alice@leetcode.com", "alice" is the local name, and "leetcode.com" is the domain name.
+<ul>
+	<li>For example, in <code>"alice@leetcode.com"</code>, <code>"alice"</code> is the <strong>local name</strong>, and <code>"leetcode.com"</code> is the <strong>domain name</strong>.</li>
+</ul>
 
-If you add periods '.' between some characters in the local name part of an email address, mail sent there will be forwarded to the same address without dots in the local name. Note that this rule does not apply to domain names.
+<p>If you add periods <code>'.'</code> between some characters in the <strong>local name</strong> part of an email address, mail sent there will be forwarded to the same address without dots in the local name. Note that this rule <strong>does not apply</strong> to <strong>domain names</strong>.</p>
 
-- For example, "alice.z@leetcode.com" and "alicez@leetcode.com" forward to the same email address.
+<ul>
+	<li>For example, <code>"alice.z@leetcode.com"</code> and <code>"alicez@leetcode.com"</code> forward to the same email address.</li>
+</ul>
 
-If you add a plus '+' in the local name, everything after the first plus sign will be ignored. This allows certain emails to be filtered. Note that this rule does not apply to domain names.
+<p>If you add a plus <code>'+'</code> in the <strong>local name</strong>, everything after the first plus sign <strong>will be ignored</strong>. This allows certain emails to be filtered. Note that this rule <strong>does not apply</strong> to <strong>domain names</strong>.</p>
 
-- For example, "m.y+name@email.com" will be forwarded to "my@email.com".
+<ul>
+	<li>For example, <code>"m.y+name@email.com"</code> will be forwarded to <code>"my@email.com"</code>.</li>
+</ul>
 
-It is possible to use both of these rules at the same time.
+<p>It is possible to use both of these rules at the same time.</p>
 
-Given an array of strings emails where we send one email to each emails[i], return the number of different addresses that actually receive mails.
-</p>
+<p>Given an array of strings <code>emails</code> where we send one email to each <code>emails[i]</code>, return <em>the number of different addresses that actually receive mails</em>.</p>
 
-<pre>
-<b>Example 1:</b>
-Input: emails = ["test.email+alex@leetcode.com","test.e.mail+bob.cathy@leetcode.com","testemail+david@lee.tcode.com"]
-Output: 2
-Explanation: "testemail@leetcode.com" and "testemail@lee.tcode.com" actually receive mails.
-</pre>
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-<pre>
-<b>Example 2:</b>
-Input: emails = ["a@leetcode.com","b@leetcode.com","c@leetcode.com"]
-Output: 3
-</pre>
+<ul>
+	<li><code>1 &lt;= emails.length &lt;= 100</code></li>
+	<li><code>1 &lt;= emails[i].length &lt;= 100</code></li>
+	<li><code>emails[i]</code> consist of lowercase English letters, <code>'+'</code>, <code>'.'</code> and <code>'@'</code>.</li>
+	<li>Each <code>emails[i]</code> contains exactly one <code>'@'</code> character.</li>
+	<li>All local and domain names are non-empty.</li>
+	<li>Local names do not start with a <code>'+'</code> character.</li>
+	<li>Domain names end with the <code>".com"</code> suffix.</li>
+	<li>Domain names must contain at least one character before <code>".com"</code> suffix.</li>
+</ul>

@@ -1,31 +1,12 @@
 # Binary Tree Level Order Traversal
 https://leetcode.com/problems/binary-tree-level-order-traversal/
 
-<p>
-Given the root of a binary tree, return the level order traversal of its nodes' values. (i.e., from left to right, level by level).
-</p>
+<p>Given the <code>root</code> of a binary tree, return <em>the level order traversal of its nodes' values</em>. (i.e., from left to right, level by level).</p>
 
-<pre>
-<b>Example 1:</b>
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-  3___
- /    \
-9     _20
-     /   \
-    15    7
-
-Input: root = [3,9,20,null,null,15,7]
-Output: [[3],[9,20],[15,7]]
-</pre>
-
-<pre>
-<b>Example 2:</b>
-Input: root = [1]
-Output: [[1]]
-</pre>
-
-<pre>
-<b>Example 3:</b>
-Input: root = []
-Output: []
-</pre>
+<ul>
+	<li>The number of nodes in the tree is in the range <code>[0, 2000]</code>.</li>
+	<li><code>-1000 &lt;= Node.val &lt;= 1000</code></li>
+</ul>

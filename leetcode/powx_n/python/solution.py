@@ -6,13 +6,13 @@ class Solution:
         Tags:
             A: recursion
         """
-        if n == 0:
-            return 1
-        elif n == 1:
-            return x
-        elif n < 0:
+        if n < 0:
             return 1 / self.myPow(x, -n)
-        else:  # n > 1
+        elif n == 0:
+            return 1
+        # elif n == 1:
+        #     return x
+        else:  # (n > 0) - 1
             odd_part = x if n % 2 else 1
             base = self.myPow(x, n // 2)
             return base * base * odd_part

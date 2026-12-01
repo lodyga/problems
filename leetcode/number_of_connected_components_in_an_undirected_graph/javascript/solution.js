@@ -8,12 +8,12 @@ class DSU {
       this.components = n;
    }
 
-   find(node) {
-      while (node !== this.parent[node]) {
-         this.parent[node] = this.parent[this.parent[node]];
-         node = this.parent[node];
+   find(u) {
+      while (u !== this.parent[u]) {
+         this.parent[u] = this.parent[this.parent[u]];
+         u = this.parent[u];
       }
-      return node;
+      return u;
    }
 
    union(u, v) {

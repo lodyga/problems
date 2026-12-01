@@ -1,34 +1,19 @@
 # Reverse Prefix of Word
 https://leetcode.com/problems/reverse-prefix-of-word/
 
-<p>
-Given a 0-indexed string word and a character ch, reverse the segment of word that starts at index 0 and ends at the index of the first occurrence of ch (inclusive). If the character ch does not exist in word, do nothing.
+<p>Given a <strong>0-indexed</strong> string <code>word</code> and a character <code>ch</code>, <strong>reverse</strong> the segment of <code>word</code> that starts at index <code>0</code> and ends at the index of the <strong>first occurrence</strong> of <code>ch</code> (<strong>inclusive</strong>). If the character <code>ch</code> does not exist in <code>word</code>, do nothing.</p>
 
-- For example, if word = "abcdefd" and ch = "d", then you should reverse the segment that starts at 0 and ends at 3 (inclusive). The resulting string will be "dcbaefd".
+<ul>
+	<li>For example, if <code>word = "abcdefd"</code> and <code>ch = "d"</code>, then you should <strong>reverse</strong> the segment that starts at <code>0</code> and ends at <code>3</code> (<strong>inclusive</strong>). The resulting string will be <code>"<u>dcba</u>efd"</code>.</li>
+</ul>
 
-Return the resulting string.
-</p>
+<p>Return <em>the resulting string</em>.</p>
 
-<pre>
-<b>Example 1:</b>
-Input: word = "abcdefd", ch = "d"
-Output: "dcbaefd"
-Explanation: The first occurrence of "d" is at index 3. 
-Reverse the part of word from 0 to 3 (inclusive), the resulting string is "dcbaefd".
-</pre>
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-<pre>
-<b>Example 2:</b>
-Input: word = "xyxzxe", ch = "z"
-Output: "zxyxxe"
-Explanation: The first and only occurrence of "z" is at index 3.
-Reverse the part of word from 0 to 3 (inclusive), the resulting string is "zxyxxe".
-</pre>
-
-<pre>
-<b>Example 3:</b>
-Input: word = "abcd", ch = "z"
-Output: "abcd"
-Explanation: "z" does not exist in word.
-You should not do any reverse operation, the resulting string is "abcd".
-</pre>
+<ul>
+	<li><code>1 &lt;= word.length &lt;= 250</code></li>
+	<li><code>word</code> consists of lowercase English letters.</li>
+	<li><code>ch</code> is a lowercase English letter.</li>
+</ul>

@@ -1,49 +1,18 @@
 # Max Area of Island
 https://leetcode.com/problems/max-area-of-island/
 
-<p>
-You are given an m x n binary matrix grid. An island is a group of 1's (representing land) connected 4-directionally (horizontal or vertical.) You may assume all four edges of the grid are surrounded by water.
+<p>You are given an <code>m x n</code> binary matrix <code>grid</code>. An island is a group of <code>1</code>'s (representing land) connected <strong>4-directionally</strong> (horizontal or vertical.) You may assume all four edges of the grid are surrounded by water.</p>
 
-The area of an island is the number of cells with a value 1 in the island.
+<p>The <strong>area</strong> of an island is the number of cells with a value <code>1</code> in the island.</p>
 
-Return the maximum area of an island in grid. If there is no island, return 0.
-</p>
+<p>Return <em>the maximum <strong>area</strong> of an island in </em><code>grid</code>. If there is no island, return <code>0</code>.</p>
 
-<pre>
-<b>Example 1:</b>
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-┌───────────────────────────┐
-│ · · ■ · · · · ■ · · · · · │
-│ · · · · · · · ■ ■ ■ · · · │
-│ · ■ ■ · ■ · · · · · · · · │
-│ · ■ · · ■ ■ · · ■ · ■ · · │
-│ · ■ · · ■ ■ · · ■ ■ ■ · · │
-│ · · · · · · · · · · ■ · · │
-│ · · · · · · · ■ ■ ■ · · · │
-│ · · · · · · · ■ ■ · · · · │
-└───────────────────────────┘
-
-Input: grid = [
-   [0,0,1,0,0,0,0,1,0,0,0,0,0],
-   [0,0,0,0,0,0,0,1,1,1,0,0,0],
-   [0,1,1,0,1,0,0,0,0,0,0,0,0],
-   [0,1,0,0,1,1,0,0,1,0,1,0,0],
-   [0,1,0,0,1,1,0,0,1,1,1,0,0],
-   [0,0,0,0,0,0,0,0,0,0,1,0,0],
-   [0,0,0,0,0,0,0,1,1,1,0,0,0],
-   [0,0,0,0,0,0,0,1,1,0,0,0,0]
-]
-Output: 6
-Explanation: The answer is not 11, because the island must be connected 4-directionally.
-</pre>
-
-<pre>
-<b>Example 2:</b>
-
-┌─────────────────┐
-│ · · · · · · · · │
-└─────────────────┘
-
-Input: grid = [[0,0,0,0,0,0,0,0]]
-Output: 0
-</pre>
+<ul>
+	<li><code>m == grid.length</code></li>
+	<li><code>n == grid[i].length</code></li>
+	<li><code>1 &lt;= m, n &lt;= 50</code></li>
+	<li><code>grid[i][j]</code> is either <code>0</code> or <code>1</code>.</li>
+</ul>

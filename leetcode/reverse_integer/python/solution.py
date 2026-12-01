@@ -9,8 +9,8 @@ class Solution:
         Tags:
             A: iteration
         """
-        MIN = -2**31  # -2_147_483_648
-        MAX = 2**31 - 1  # 2_147_483_647
+        INT_MAX = 2**31 - 1  # 2_147_483_647
+        INT_MIN = -2**31  # -2_147_483_648
         res = 0
 
         while x:
@@ -18,13 +18,13 @@ class Solution:
             x = int(x / 10)
 
             if (
-                res > MAX // 10 or
-                res == MAX // 10 and digit > MAX % 10
+                res > INT_MAX // 10 or
+                res == INT_MAX // 10 and digit > INT_MAX % 10
             ):
                 return 0
             elif (
-                res < MIN // 10 or
-                res == MIN // 10 and digit < MIN % 10
+                res < INT_MIN // 10 or
+                res == INT_MIN // 10 and digit < INT_MIN % 10
             ):
                 return 0
 

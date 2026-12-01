@@ -10,34 +10,38 @@ class Solution {
     * @return {number}
     */
    numDistinct(text1, text2) {
-      // [(index1, index2): distinct subesquence counter]
-      const memo = Array.from({ length: text1.length }, () => Array(text2.length).fill(-1));
-
-      const dfs = (index1, index2) => {
-         if (index2 === text2.length)
-            return 1
-         else if (index1 === text1.length)
-            return 0
-         else if (memo[index1][index2] !== -1)
-            return memo[index1][index2]
-
-         const letter1 = text1[index1];
-         const letter2 = text2[index2];
+      const dfs = (idx1, idx2) => {
+         if (idx2 === text2.length) {
+            return 1;
+         }
+         else if (idx1 === text1.length) {
+            return 0;
+         }
+         else if (memo[idx1][idx2] !== -1) {
+            return memo[idx1][idx2];
+         }
 
          // Skip a letter.
-         let counter = dfs(index1 + 1, index2);
+         let counter = dfs(idx1 + 1, idx2);
 
-         // Take a letter.
-         if (letter1 === letter2)
-            counter += dfs(index1 + 1, index2 + 1)
+         if (text1[idx1] === text2[idx2]) {
+            // Take a letter.
+            counter += dfs(idx1 + 1, idx2 + 1);
+         }
 
-         memo[index1][index2] = counter;
-         return counter
+         memo[idx1][idx2] = counter;
+         return counter;
       };
 
-      return dfs(0, 0)
-   };
+      // [(idx1, idx2): distinct subsequence counter]
+      const memo = Array.from({ length: text1.length }, () => Array(text2.length).fill(-1));
 
+      return dfs(0, 0);
+   }
+}
+
+
+class Solution {
    /**
     * Time complexity: O(n2)
     * Auxiliary space complexity: O(n2)
@@ -53,19 +57,26 @@ class Solution {
       const COLS = text2.length;
       const cache = Array.from({ length: ROWS + 1 }, () => Array(COLS + 1).fill(0));
 
-      for (let row = 0; row < ROWS + 1; row++)
-         cache[row][COLS] = 1
+      for (let row = 0; row < ROWS + 1; row++) {
+         cache[row][COLS] = 1;
+      }
 
       for (let row = ROWS - 1; row > -1; row--) {
          for (let col = COLS - 1; col > -1; col--) {
             cache[row][col] = cache[row + 1][col];
-            if (text1[row] === text2[col])
+            
+            if (text1[row] === text2[col]) {
                cache[row][col] += cache[row + 1][col + 1];
+            }
          }
       }
-      return cache[0][0]
-   };
 
+      return cache[0][0];
+   }
+}
+
+
+class Solution {
    /**
     * Time complexity: O(n2)
     * Auxiliary space complexity: O(n)
@@ -88,13 +99,17 @@ class Solution {
 
          for (let col = COLS - 1; col > -1; col--) {
             cache[col] = nextCache[col];
-            if (text1[row] === text2[col])
+            
+            if (text1[row] === text2[col]) {
                cache[col] += nextCache[col + 1];
+            }
          }
+         
          nextCache = cache;
       }
-      return nextCache[0]
-   };
+
+      return nextCache[0];
+   }
 }
 
 

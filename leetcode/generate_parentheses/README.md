@@ -1,18 +1,11 @@
 # Generate Parentheses
 https://leetcode.com/problems/generate-parentheses/
 
-<p>
-Given n pairs of parentheses, write a function to generate all combinations of well-formed parentheses.
-</p>
+<p>Given <code>n</code> pairs of parentheses, write a function to <em>generate all combinations of well-formed parentheses</em>.</p>
 
-<pre>
-<b>Example 1:</b>
-Input: n = 3
-Output: ["((()))","(()())","(())()","()(())","()()()"]
-</pre>
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-<pre>
-<b>Example 2:</b>
-Input: n = 1
-Output: ["()"]
-</pre>
+<ul>
+	<li><code>1 &lt;= n &lt;= 8</code></li>
+</ul>

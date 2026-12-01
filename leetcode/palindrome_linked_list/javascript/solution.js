@@ -48,7 +48,7 @@ class Solution {
       let left = head;
 
       while (right) {
-         if (left.val != right.val) {
+         if (left.val !== right.val) {
             return false;
          }
 

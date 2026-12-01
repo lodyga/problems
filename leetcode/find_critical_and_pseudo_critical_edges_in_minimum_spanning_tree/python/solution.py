@@ -1,8 +1,8 @@
 class DSU:
-    def __init__(self, N: int) -> None:
-        self.size = [1] * N
-        self.parent = list(range(N))
-        self.components = N
+    def __init__(self, n: int) -> None:
+        self.size = [1] * n
+        self.parent = list(range(n))
+        self.components = n
 
     def find(self, u: int) -> int:
         while u != self.parent[u]:

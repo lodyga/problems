@@ -1,30 +1,22 @@
 # Valid Parentheses
 https://leetcode.com/problems/valid-parentheses/description/
 
-<p>
-Given a string s containing just the characters '(', ')', '{', '}', '[' and ']', determine if the input string is valid.
+<div>
+<p>Given a string <code>s</code> containing just the characters <code>'('</code>, <code>')'</code>, <code>'{'</code>, <code>'}'</code>, <code>'['</code> and <code>']'</code>, determine if the input string is valid.</p>
 
-An input string is valid if:
+<p>An input string is valid if:</p>
 
-Open brackets must be closed by the same type of brackets.
-Open brackets must be closed in the correct order.
-Every close bracket has a corresponding open bracket of the same type.
-</p>
+<ol>
+ <li>Open brackets must be closed by the same type of brackets.</li> <li>Open
+ brackets must be closed in the correct order.</li> <li>Every close bracket has
+ a corresponding open bracket of the same type.</li>
+</ol>
 
-<pre>
-<b>Example 1:</b>
-Input: s = "()"
-Output: true
-</pre>
 
-<pre>
-<b>Example 2:</b>
-Input: s = "()[]{}"
-Output: true
-</pre>
+<p>&nbsp;</p> <p><strong>Constraints:</strong></p>
 
-<pre>
-<b>Example 3:</b>
-Input: s = "(]"
-Output: false
-</pre>
+<ul>
+	<li><code>1 &lt;= s.length &lt;= 10<sup>4</sup></code></li>
+	<li><code>s</code> consists of parentheses only <code>'()[]{}'</code>.</li>
+</ul>
+</div>

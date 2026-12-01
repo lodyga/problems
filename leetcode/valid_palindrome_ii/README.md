@@ -1,25 +1,12 @@
 # Valid Palindrome II
 https://leetcode.com/problems/valid-palindrome-ii/
 
-<p>
-Given a string s, return true if the s can be palindrome after deleting at most one character from it.
-</p>
+<p>Given a string <code>s</code>, return <code>true</code> <em>if the </em><code>s</code><em> can be palindrome after deleting <strong>at most one</strong> character from it</em>.</p>
 
-<pre>
-<b>Example 1:</b>
-Input: s = "aba"
-Output: true
-</pre>
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-<pre>
-<b>Example 2:</b>
-Input: s = "abca"
-Output: true
-Explanation: You could delete the character 'c'.
-</pre>
-
-<pre>
-<b>Example 3:</b>
-Input: s = "abc"
-Output: false
-</pre>
+<ul>
+	<li><code>1 &lt;= s.length &lt;= 10<sup>5</sup></code></li>
+	<li><code>s</code> consists of lowercase English letters.</li>
+</ul>

@@ -1,26 +1,15 @@
 # Longest Increasing Subsequence
 https://leetcode.com/problems/longest-increasing-subsequence/
 
-<p>
-Given an integer array nums, return the length of the longest strictly increasing 
-subsequence
-</p>
+<p>Given an integer array <code>nums</code>, return <em>the length of the longest <strong>strictly increasing </strong></em><span data-keyword="subsequence-array" class=" cursor-pointer relative text-dark-blue-s text-sm"><button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="radix-_r_u_" data-state="closed" class=""><em><strong>subsequence</strong></em></button></span>.</p>
 
-<pre>
-<b>Example 1:</b>
-Input: nums = [10,9,2,5,3,7,101,18]
-Output: 4
-Explanation: The longest increasing subsequence is [2,3,7,101], therefore the length is 4.
-</pre>
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-<pre>
-<b>Example 2:</b>
-Input: nums = [0,1,0,3,2,3]
-Output: 4
-</pre>
+<ul>
+	<li><code>1 &lt;= nums.length &lt;= 2500</code></li>
+	<li><code>-10<sup>4</sup> &lt;= nums[i] &lt;= 10<sup>4</sup></code></li>
+</ul>
 
-<pre>
-<b>Example 3:</b>
-Input: nums = [7,7,7,7,7,7,7]
-Output: 1
-</pre>
+<p>&nbsp;</p>
+<p><b>Follow up:</b>&nbsp;Can you come up with an algorithm that runs in&nbsp;<code>O(n log(n))</code> time complexity?</p>

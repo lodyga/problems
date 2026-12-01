@@ -4,29 +4,31 @@ class Solution:
         Time complexity: O(n)
         Auxiliary space complexity: O(1)
         Tags:
-            DS: hash map
+            DS: list
             A: greedy
         """
-        last_indexes = {}
+        last_idxs = [0] * 26
 
-        for index, letter in enumerate(text):
-            last_indexes[letter] = index
+        for idx, letter in enumerate(text):
+            last_idxs[ord(letter) - ord('a')] = idx
 
-        part_lens = []
-        right = 0
-        part_len = 0
+        last_idx = 0
+        prev_idx = -1
+        res = []
 
-        for left, letter in enumerate(text):
-            right = max(right, last_indexes[letter])
-            part_len += 1
+        for idx, letter in enumerate(text):
+            last_idx = max(
+                last_idx,
+                last_idxs[ord(letter) - ord('a')]
+            )
 
-            if left == right:
-                part_lens.append(part_len)
-                part_len = 0
+            if idx == last_idx:
+                res.append(last_idx - prev_idx)
+                prev_idx = last_idx
 
-        return part_lens
+        return res
 
 
-print(Solution().partitionLabels("ababcc") == [4, 2])
 print(Solution().partitionLabels("ababcbacadefegdehijhklij") == [9, 7, 8])
 print(Solution().partitionLabels("eccbbbbdec") == [10])
+print(Solution().partitionLabels("ababcc") == [4, 2])

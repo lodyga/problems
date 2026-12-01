@@ -10,37 +10,37 @@ class Solution:
         """
         memo = [[-1] * len(pattern) for _ in range(len(text))]
 
-        def dfs(index1: int, index2: int) -> int:
-            if index2 == len(pattern):
-                return index1 == len(text)
-            elif index1 == len(text):
-                # capute all of trailing x* groups to match the empty string:
-                while index2 + 1 < len(pattern) and pattern[index2 + 1] == "*":
-                    index2 += 2
-                return index2 == len(pattern)
-            elif memo[index1][index2] != -1:
-                return memo[index1][index2]
+        def dfs(idx1: int, idx2: int) -> int:
+            if idx2 == len(pattern):
+                return idx1 == len(text)
+            elif idx1 == len(text):
+                # Capture all of trailing x* groups to match the empty string:
+                while idx2 + 1 < len(pattern) and pattern[idx2 + 1] == "*":
+                    idx2 += 2
+                return idx2 == len(pattern)
+            elif memo[idx1][idx2] != -1:
+                return memo[idx1][idx2]
 
-            letter = text[index1]
-            char = pattern[index2]
-            next_char = pattern[index2 + 1] \
-                if index2 + 1 < len(pattern) else ""
+            letter = text[idx1]
+            char = pattern[idx2]
+            next_char = pattern[idx2 + 1] \
+                if idx2 + 1 < len(pattern) else ""
 
             res = 0
             if next_char == "*":
-                # Skip current pattrn.
-                if dfs(index1, index2 + 2):
+                # Skip current pattern.
+                if dfs(idx1, idx2 + 2):
                     res = 1
                 # Match one letter.
                 elif char in (letter, "."):
-                    # use parrtern
-                    if dfs(index1 + 1, index2):
+                    # use pattern
+                    if dfs(idx1 + 1, idx2):
                         res = 1
 
             elif char in (letter, "."):
-                res = dfs(index1 + 1, index2 + 1)
+                res = dfs(idx1 + 1, idx2 + 1)
 
-            memo[index1][index2] = res
+            memo[idx1][idx2] = res
             return res
 
         return bool(dfs(0, 0))
@@ -91,45 +91,46 @@ class Solution:
         """
         memo = [[-1] * (len(pattern) + 1) for _ in range(len(text) + 1)]
 
-        def dfs(index1: int, index2: int) -> int:
-            if index2 == len(pattern):
-                return index1 == len(text)
-            elif memo[index1][index2] != -1:
-                return memo[index1][index2]
+        def dfs(idx1: int, idx2: int) -> int:
+            if idx2 == len(pattern):
+                return idx1 == len(text)
+            elif memo[idx1][idx2] != -1:
+                return memo[idx1][idx2]
 
-            is_letter_matched = index1 < len(text) and \
-                (pattern[index2] in (".", text[index1]))
-            # is_letter_matched = pattern[index2] == "."
-            # if index1 < len(text):
-            #     is_letter_matched |= pattern[index2] == text[index1]
-            is_star_next = index2 + 1 < len(pattern) and \
-                pattern[index2 + 1] == "*"
+            is_letter_matched = idx1 < len(text) and \
+                (pattern[idx2] in (".", text[idx1]))
+            # is_letter_matched = pattern[idx2] == "."
+            # if idx1 < len(text):
+            #     is_letter_matched |= pattern[idx2] == text[idx1]
+            is_star_next = idx2 + 1 < len(pattern) and \
+                pattern[idx2 + 1] == "*"
 
             res = 0
+            
             if is_star_next:
                 # Skip current pattrn.
-                if dfs(index1, index2 + 2):
+                if dfs(idx1, idx2 + 2):
                     res = 1
                 # if letter matched and use parrtern
-                elif is_letter_matched and dfs(index1 + 1, index2):
+                elif is_letter_matched and dfs(idx1 + 1, idx2):
                     res = 1
 
             elif is_letter_matched:
-                res = dfs(index1 + 1, index2 + 1)
+                res = dfs(idx1 + 1, idx2 + 1)
 
-            memo[index1][index2] = res
+            memo[idx1][idx2] = res
             return res
 
         return bool(dfs(0, 0))
 
 
-print(Solution().isMatch("a", "a") == True)
 print(Solution().isMatch("aa", "a") == False)
-print(Solution().isMatch("a", "aa") == False)
 print(Solution().isMatch("aa", "a*") == True)
+print(Solution().isMatch("ab", ".*") == True)
+print(Solution().isMatch("a", "a") == True)
+print(Solution().isMatch("a", "aa") == False)
 print(Solution().isMatch("ab", "a*") == False)
 print(Solution().isMatch("aaaaa", "a*") == True)
-print(Solution().isMatch("ab", ".*") == True)
 print(Solution().isMatch("b", "a*b") == True)
 print(Solution().isMatch("ab", "a*b") == True)
 print(Solution().isMatch("aab", "c*a*b") == True)

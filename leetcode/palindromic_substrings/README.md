@@ -1,24 +1,16 @@
 # Palindromic Substrings
 https://leetcode.com/problems/palindromic-substrings/
 
-<p>
-Given a string s, return the number of palindromic substrings in it.
+<p>Given a string <code>s</code>, return <em>the number of <strong>palindromic substrings</strong> in it</em>.</p>
 
-A string is a palindrome when it reads the same backward as forward.
+<p>A string is a <strong>palindrome</strong> when it reads the same backward as forward.</p>
 
-A substring is a contiguous sequence of characters within the string.
-</p>
+<p>A <strong>substring</strong> is a contiguous sequence of characters within the string.</p>
 
-<pre>
-<b>Example 1:</b>
-Input: s = "abc"
-Output: 3
-Explanation: Three palindromic strings: "a", "b", "c".
-</pre>
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-<pre>
-<b>Example 2:</b>
-Input: s = "aaa"
-Output: 6
-Explanation: Six palindromic strings: "a", "a", "a", "aa", "aa", "aaa".
-</pre>
+<ul>
+	<li><code>1 &lt;= s.length &lt;= 1000</code></li>
+	<li><code>s</code> consists of lowercase English letters.</li>
+</ul>

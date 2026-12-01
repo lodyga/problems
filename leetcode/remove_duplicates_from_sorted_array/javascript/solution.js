@@ -13,7 +13,8 @@ class Solution {
       for (let right = 0; right < nums.length; right++) {
          if (nums[left] === nums[right]) {
             continue;
-         } else {
+         } 
+         else {
             left++;
             nums[left] = nums[right];
          }

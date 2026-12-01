@@ -13,16 +13,16 @@ class Solution {
       let windowSum = 0;
       let left = 0;
       let res = 0;
-      const minSum = threshold * k;
+      const totalThreshold = threshold * k;
 
       for (let right = 0; right < nums.length; right++) {
          windowSum += nums[right];
 
-         if (right + 1 < k) {
-            continue
+         if (right < k - 1) {
+            continue;
          }
 
-         if (windowSum >= minSum) {
+         if (windowSum >= totalThreshold) {
             res++;
          }
 
@@ -30,7 +30,7 @@ class Solution {
          left++;
       }
 
-      return res
+      return res;
    }
 }
 
