@@ -1,30 +1,18 @@
 # Custom Sort String
 https://leetcode.com/problems/custom-sort-string/
 
-<p>
-You are given two strings order and s. All the characters of order are unique and were sorted in some custom order previously.
+<p>You are given two strings <code>order</code> and <code>s</code>. All the characters of <code>order</code> are <strong>unique</strong> and were sorted in some custom order previously.</p>
 
-Permute the characters of s so that they match the order that order was sorted. More specifically, if a character x occurs before a character y in order, then x should occur before y in the permuted string.
-</p>
+<p>Permute the characters of <code>s</code> so that they match the order that <code>order</code> was sorted. More specifically, if a character <code>x</code> occurs before a character <code>y</code> in <code>order</code>, then <code>x</code> should occur before <code>y</code> in the permuted string.</p>
 
-<pre>
-<b>Example 1:</b>
-Input: order = "cba", s = "abcd"
+<p>Return <em>any permutation of </em><code>s</code><em> that satisfies this property</em>.</p>
 
-Output: "cbad"
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-Explanation: "a", "b", "c" appear in order, so the order of "a", "b", "c" should be "c", "b", and "a".
-
-Since "d" does not appear in order, it can be at any position in the returned string. "dcba", "cdba", "cbda" are also valid outputs.
-</pre>
-
-<pre>
-<b>Example 2:</b>
-Input: order = "bcafg", s = "abcd"
-
-Output: "bcad"
-
-Explanation: The characters "b", "c", and "a" from order dictate the order for the characters in s. The character "d" in s does not appear in order, so its position is flexible.
-
-Following the order of appearance in order, "b", "c", and "a" from s should be arranged as "b", "c", "a". "d" can be placed at any position since it's not in order. The output "bcad" correctly follows this rule. Other arrangements like "dbca" or "bcda" would also be valid, as long as "b", "c", "a" maintain their order.
-</pre>
+<ul>
+	<li><code>1 &lt;= order.length &lt;= 26</code></li>
+	<li><code>1 &lt;= s.length &lt;= 200</code></li>
+	<li><code>order</code> and <code>s</code> consist of lowercase English letters.</li>
+	<li>All the characters of <code>order</code> are <strong>unique</strong>.</li>
+</ul>

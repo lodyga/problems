@@ -1,24 +1,20 @@
 # Repeated DNA Sequences
 https://leetcode.com/problems/repeated-dna-sequences/
 
-<p>
-The DNA sequence is composed of a series of nucleotides abbreviated as 'A', 'C', 'G', and 'T'.
+<p>The <strong>DNA sequence</strong> is composed of a series of nucleotides abbreviated as <code>'A'</code>, <code>'C'</code>, <code>'G'</code>, and <code>'T'</code>.</p>
 
-- For example, "ACGAATTCCG" is a DNA sequence.
+<ul>
+	<li>For example, <code>"ACGAATTCCG"</code> is a <strong>DNA sequence</strong>.</li>
+</ul>
 
-When studying DNA, it is useful to identify repeated sequences within the DNA.
+<p>When studying <strong>DNA</strong>, it is useful to identify repeated sequences within the DNA.</p>
 
-Given a string s that represents a DNA sequence, return all the 10-letter-long sequences (substrings) that occur more than once in a DNA molecule. You may return the answer in any order.
-</p>
+<p>Given a string <code>s</code> that represents a <strong>DNA sequence</strong>, return all the <strong><code>10</code>-letter-long</strong> sequences (substrings) that occur more than once in a DNA molecule. You may return the answer in <strong>any order</strong>.</p>
 
-<pre>
-<b>Example 1:</b>
-Input: s = "AAAAACCCCCAAAAACCCCCCAAAAAGGGTTT"
-Output: ["AAAAACCCCC","CCCCCAAAAA"]
-</pre>
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-<pre>
-<b>Example 2:</b>
-Input: s = "AAAAAAAAAAAAA"
-Output: ["AAAAAAAAAA"]
-</pre>
+<ul>
+	<li><code>1 &lt;= s.length &lt;= 10<sup>5</sup></code></li>
+	<li><code>s[i]</code> is either <code>'A'</code>, <code>'C'</code>, <code>'G'</code>, or <code>'T'</code>.</li>
+</ul>

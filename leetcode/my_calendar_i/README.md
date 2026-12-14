@@ -1,30 +1,23 @@
 # My Calendar I
 https://leetcode.com/problems/my-calendar-i/
 
-<p>
-You are implementing a program to use as your calendar. We can add a new event if adding the event will not cause a double booking.
+<p>You are implementing a program to use as your calendar. We can add a new event if adding the event will not cause a <strong>double booking</strong>.</p>
 
-A double booking happens when two events have some non-empty intersection (i.e., some moment is common to both events.).
+<p>A <strong>double booking</strong> happens when two events have some non-empty intersection (i.e., some moment is common to both events.).</p>
 
-The event can be represented as a pair of integers startTime and endTime that represents a booking on the half-open interval [startTime, endTime), the range of real numbers x such that startTime <= x < endTime.
+<p>The event can be represented as a pair of integers <code>startTime</code> and <code>endTime</code> that represents a booking on the half-open interval <code>[startTime, endTime)</code>, the range of real numbers <code>x</code> such that <code>startTime &lt;= x &lt; endTime</code>.</p>
 
-Implement the MyCalendar class:
+<p>Implement the <code>MyCalendar</code> class:</p>
 
-- MyCalendar() Initializes the calendar object.
-- boolean book(int startTime, int endTime) Returns true if the event can be added to the calendar successfully without causing a double booking. Otherwise, return false and do not add the event to the calendar.
-</p>
+<ul>
+	<li><code>MyCalendar()</code> Initializes the calendar object.</li>
+	<li><code>boolean book(int startTime, int endTime)</code> Returns <code>true</code> if the event can be added to the calendar successfully without causing a <strong>double booking</strong>. Otherwise, return <code>false</code> and do not add the event to the calendar.</li>
+</ul>
 
-<pre>
-<b>Example 1:</b>
-Input
-["MyCalendar", "book", "book", "book"]
-[[], [10, 20], [15, 25], [20, 30]]
-Output
-[null, true, false, true]
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-Explanation
-MyCalendar myCalendar = new MyCalendar();
-myCalendar.book(10, 20); // return True
-myCalendar.book(15, 25); // return False, It can not be booked because time 15 is already booked by another event.
-myCalendar.book(20, 30); // return True, The event can be booked, as the first event takes every time less than 20, but not including 20.
-</pre>
+<ul>
+	<li><code>0 &lt;= start &lt; end &lt;= 10<sup>9</sup></code></li>
+	<li>At most <code>1000</code> calls will be made to <code>book</code>.</li>
+</ul>

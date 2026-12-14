@@ -38,6 +38,7 @@ class Solution:
 
         def is_iso(text1, text2):
             letter_map = {}
+
             for letter1, letter2 in zip(text1, text2):
                 if letter1 in letter_map:
                     if letter_map[letter1] != letter2:

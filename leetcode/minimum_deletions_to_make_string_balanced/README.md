@@ -1,26 +1,16 @@
 # Minimum Deletions to Make String Balanced
 https://leetcode.com/problems/minimum-deletions-to-make-string-balanced/
 
-<p>
-You are given a string s consisting only of characters 'a' and 'b'​​​​.
+<p>You are given a string <code>s</code> consisting only of characters <code>'a'</code> and <code>'b'</code>​​​​.</p>
 
-You can delete any number of characters in s to make s balanced. s is balanced if there is no pair of indices (i,j) such that i < j and s[i] = 'b' and s[j]= 'a'.
+<p>You can delete any number of characters in <code>s</code> to make <code>s</code> <strong>balanced</strong>. <code>s</code> is <strong>balanced</strong> if there is no pair of indices <code>(i,j)</code> such that <code>i &lt; j</code> and <code>s[i] = 'b'</code> and <code>s[j]= 'a'</code>.</p>
 
-Return the minimum number of deletions needed to make s balanced.
-</p>
+<p>Return <em>the <strong>minimum</strong> number of deletions needed to make </em><code>s</code><em> <strong>balanced</strong></em>.</p>
 
-<pre>
-<b>Example 1:</b>
-Input: s = "aababbab"
-Output: 2
-Explanation: You can either:
-Delete the characters at 0-indexed positions 2 and 6 ("aababbab" -> "aaabbb"), or
-Delete the characters at 0-indexed positions 3 and 6 ("aababbab" -> "aabbbb").
-</pre>
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-<pre>
-<b>Example 2:</b>
-Input: s = "bbaaaaabb"
-Output: 2
-Explanation: The only solution is to delete the first two characters.
-</pre>
+<ul>
+	<li><code>1 &lt;= s.length &lt;= 10<sup>5</sup></code></li>
+	<li><code>s[i]</code> is&nbsp;<code>'a'</code> or <code>'b'</code>​​.</li>
+</ul>

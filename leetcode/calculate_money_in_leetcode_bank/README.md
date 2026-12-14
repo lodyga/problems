@@ -1,31 +1,15 @@
 # Calculate Money in Leetcode Bank
 https://leetcode.com/problems/calculate-money-in-leetcode-bank/
 
-<p>
-Hercy wants to save money for his first car. He puts money in the Leetcode bank every day.
+<p>Hercy wants to save money for his first car. He puts money in the Leetcode&nbsp;bank <strong>every day</strong>.</p>
 
-He starts by putting in $1 on Monday, the first day. Every day from Tuesday to Sunday, he will put in $1 more than the day before. On every subsequent Monday, he will put in $1 more than the previous Monday.
+<p>He starts by putting in <code>$1</code> on Monday, the first day. Every day from Tuesday to Sunday, he will put in <code>$1</code> more than the day before. On every subsequent Monday, he will put in <code>$1</code> more than the <strong>previous Monday</strong>.<span style="display: none;"> </span></p>
 
-Given n, return the total amount of money he will have in the Leetcode bank at the end of the nth day.
-</p>
+<p>Given <code>n</code>, return <em>the total amount of money he will have in the Leetcode bank at the end of the </em><code>n<sup>th</sup></code><em> day.</em></p>
 
-<pre>
-<b>Example 1:</b>
-Input: n = 4
-Output: 10
-Explanation: After the 4th day, the total is 1 + 2 + 3 + 4 = 10.
-</pre>
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-<pre>
-<b>Example 2:</b>
-Input: n = 10
-Output: 37
-Explanation: After the 10th day, the total is (1 + 2 + 3 + 4 + 5 + 6 + 7) + (2 + 3 + 4) = 37. Notice that on the 2nd Monday, Hercy only puts in $2.
-</pre>
-
-<pre>
-<b>Example 3:</b>
-Input: n = 20
-Output: 96
-Explanation: After the 20th day, the total is (1 + 2 + 3 + 4 + 5 + 6 + 7) + (2 + 3 + 4 + 5 + 6 + 7 + 8) + (3 + 4 + 5 + 6 + 7 + 8) = 96.
-</pre>
+<ul>
+	<li><code>1 &lt;= n &lt;= 1000</code></li>
+</ul>

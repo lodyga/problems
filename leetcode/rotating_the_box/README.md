@@ -1,51 +1,26 @@
 # Rotating the Box
 https://leetcode.com/problems/rotating-the-box/
 
-<p>
-You are given an m x n matrix of characters boxGrid representing a side-view of a box. Each cell of the box is one of the following:
+<p>You are given an <code>m x n</code> matrix of characters <code>boxGrid</code> representing a side-view of a box. Each cell of the box is one of the following:</p>
 
-A stone '#'
-A stationary obstacle '*'
-Empty '.'
-The box is rotated 90 degrees clockwise, causing some of the stones to fall due to gravity. Each stone falls down until it lands on an obstacle, another stone, or the bottom of the box. Gravity does not affect the obstacles' positions, and the inertia from the box's rotation does not affect the stones' horizontal positions.
+<ul>
+	<li>A stone <code>'#'</code></li>
+	<li>A stationary obstacle <code>'*'</code></li>
+	<li>Empty <code>'.'</code></li>
+</ul>
 
-It is guaranteed that each stone in boxGrid rests on an obstacle, another stone, or the bottom of the box.
+<p>The box is rotated <strong>90 degrees clockwise</strong>, causing some of the stones to fall due to gravity. Each stone falls down until it lands on an obstacle, another stone, or the bottom of the box. Gravity <strong>does not</strong> affect the obstacles' positions, and the inertia from the box's rotation <strong>does not </strong>affect the stones' horizontal positions.</p>
 
-Return an n x m matrix representing the box after the rotation described above.
-</p>
+<p>It is <strong>guaranteed</strong> that each stone in <code>boxGrid</code> rests on an obstacle, another stone, or the bottom of the box.</p>
 
-<pre>
-<b>Example 1:</b>
-Input:
-boxGrid = [["#",".","#"]]
-Output: [["."],
-         ["#"],
-         ["#"]]
-</pre>
+<p>Return <em>an </em><code>n x m</code><em> matrix representing the box after the rotation described above</em>.</p>
 
-<pre>
-<b>Example 2:</b>
-Input:
-boxGrid = [["#",".","*","."],
-           ["#","#","*","."]]
-Output:
-        [["#","."],
-         ["#","#"],
-         ["*","*"],
-         [".","."]]
-</pre>
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-<pre>
-<b>Example 3:</b>
-Input:
-boxGrid = [["#","#","*",".","*","."],
-          ["#","#","#","*",".","."],
-          ["#","#","#",".","#","."]]
-Output:
-        [[".","#","#"],
-         [".","#","#"],
-         ["#","#","*"],
-         ["#","*","."],
-         ["#",".","*"],
-         ["#",".","."]]
-</pre>
+<ul>
+	<li><code>m == boxGrid.length</code></li>
+	<li><code>n == boxGrid[i].length</code></li>
+	<li><code>1 &lt;= m, n &lt;= 500</code></li>
+	<li><code>boxGrid[i][j]</code> is either <code>'#'</code>, <code>'*'</code>, or <code>'.'</code>.</li>
+</ul>

@@ -51,8 +51,8 @@ class Solution:
         return res
 
 
-print(Solution().numOfSubarrays([3]) == 1)
 print(Solution().numOfSubarrays([1, 3, 5]) == 4)
 print(Solution().numOfSubarrays([2, 4, 6]) == 0)
-print(Solution().numOfSubarrays([1, 2, 3, 4]) == 6)
 print(Solution().numOfSubarrays([1, 2, 3, 4, 5, 6, 7]) == 16)
+print(Solution().numOfSubarrays([3]) == 1)
+print(Solution().numOfSubarrays([1, 2, 3, 4]) == 6)

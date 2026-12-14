@@ -1,32 +1,45 @@
 # Path With Minimum Effort
 https://leetcode.com/problems/path-with-minimum-effort/
 
-<p>
-You are a hiker preparing for an upcoming hike. You are given heights, a 2D array of size rows x columns, where heights[row][col] represents the height of cell (row, col). You are situated in the top-left cell, (0, 0), and you hope to travel to the bottom-right cell, (rows-1, columns-1) (i.e., 0-indexed). You can move up, down, left, or right, and you wish to find a route that requires the minimum effort.
+<p>You are a hiker preparing for an upcoming hike. You are given <code>heights</code>, a 2D array of size <code>rows x columns</code>, where <code>heights[row][col]</code> represents the height of cell <code>(row, col)</code>. You are situated in the top-left cell, <code>(0, 0)</code>, and you hope to travel to the bottom-right cell, <code>(rows-1, columns-1)</code> (i.e.,&nbsp;<strong>0-indexed</strong>). You can move <strong>up</strong>, <strong>down</strong>, <strong>left</strong>, or <strong>right</strong>, and you wish to find a route that requires the minimum <strong>effort</strong>.</p>
 
-A route's effort is the maximum absolute difference in heights between two consecutive cells of the route.
+<p>A route's <strong>effort</strong> is the <strong>maximum absolute difference</strong><strong> </strong>in heights between two consecutive cells of the route.</p>
 
-Return the minimum effort required to travel from the top-left cell to the bottom-right cell.
-</p>
- 
-<pre>
-<b>Example 1:</b>
-Input: heights = [[1,2,2],[3,8,2],[5,3,5]]
-Output: 2
-Explanation: The route of [1,3,5,3,5] has a maximum absolute difference of 2 in consecutive cells.
+<p>Return <em>the minimum <strong>effort</strong> required to travel from the top-left cell to the bottom-right cell.</em></p>
+
+<p>&nbsp;</p>
+<p><span class="float-right -my-0.5 ml-2 inline-flex select-none items-center" data-example-lang-controls=""><span role="group" class="inline-flex h-6 items-center rounded-sd-md bg-sd-muted p-0.5" data-example-lang-toggle=""><button type="button" aria-pressed="true" class="h-5 max-w-[10rem] truncate whitespace-nowrap rounded-sd-sm border px-2 text-xs font-normal leading-none border-sd-border bg-sd-background text-sd-foreground">Original</button><button type="button" aria-pressed="false" class="h-5 max-w-[10rem] truncate whitespace-nowrap rounded-sd-sm border px-2 text-xs font-normal leading-none border-transparent text-sd-muted-foreground hover:text-sd-foreground">JavaScript</button></span></span><strong class="example">Example 1:</strong></p>
+
+<p><img alt="" style="width: 300px; height: 300px;" src="https://assets.leetcode.com/uploads/2020/10/04/ex1.png"></p>
+
+<pre><strong>Input:</strong> heights = [[1,2,2],[3,8,2],[5,3,5]]
+<strong>Output:</strong> 2
+<strong>Explanation:</strong> The route of [1,3,5,3,5] has a maximum absolute difference of 2 in consecutive cells.
 This is better than the route of [1,2,2,2,5], where the maximum absolute difference is 3.
 </pre>
 
-<pre>
-<b>Example 2:</b>
-Input: heights = [[1,2,3],[3,8,4],[5,3,5]]
-Output: 1
-Explanation: The route of [1,2,3,4,5] has a maximum absolute difference of 1 in consecutive cells, which is better than route [1,3,5,3,5].
+<p><strong class="example">Example 2:</strong></p>
+
+<p><img alt="" style="width: 300px; height: 300px;" src="https://assets.leetcode.com/uploads/2020/10/04/ex2.png"></p>
+
+<pre><strong>Input:</strong> heights = [[1,2,3],[3,8,4],[5,3,5]]
+<strong>Output:</strong> 1
+<strong>Explanation:</strong> The route of [1,2,3,4,5] has a maximum absolute difference of 1 in consecutive cells, which is better than route [1,3,5,3,5].
 </pre>
 
-<pre>
-<b>Example 3:</b>
-Input: heights = [[1,2,1,1,1],[1,2,1,2,1],[1,2,1,2,1],[1,2,1,2,1],[1,1,1,2,1]]
-Output: 0
-Explanation: This route does not require any effort.
+<p><strong class="example">Example 3:</strong></p>
+<img alt="" style="width: 300px; height: 300px;" src="https://assets.leetcode.com/uploads/2020/10/04/ex3.png">
+<pre><strong>Input:</strong> heights = [[1,2,1,1,1],[1,2,1,2,1],[1,2,1,2,1],[1,2,1,2,1],[1,1,1,2,1]]
+<strong>Output:</strong> 0
+<strong>Explanation:</strong> This route does not require any effort.
 </pre>
+
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
+
+<ul>
+	<li><code>rows == heights.length</code></li>
+	<li><code>columns == heights[i].length</code></li>
+	<li><code>1 &lt;= rows, columns &lt;= 100</code></li>
+	<li><code>1 &lt;= heights[i][j] &lt;= 10<sup>6</sup></code></li>
+</ul>

@@ -89,11 +89,11 @@ class Solution:
 
 
 print(Solution().calculate("1+1") == 2)
-print(Solution().calculate("13+31") == 44)
 print(Solution().calculate("6-4/2") == 4)
+print(Solution().calculate("2*(5+5*2)/3+(6/2+8)") == 21)
+print(Solution().calculate("13+31") == 44)
 print(Solution().calculate("6/4+2") == 3)
 print(Solution().calculate("(6-4)/2") == 1)
-print(Solution().calculate("2*(5+5*2)/3+(6/2+8)") == 21)
 print(Solution().calculate("2*((5+5)/2)+3") == 13)
 print(Solution().calculate("2*(3+(4*5))") == 46)
 print(Solution().calculate("(1+(4+5+2)-3)+(6+8)") == 23)

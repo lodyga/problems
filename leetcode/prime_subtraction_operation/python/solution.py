@@ -40,8 +40,8 @@ class Solution:
         return True
 
 
-print(Solution().primeSubOperation([6, 8, 11, 12]) == True)
 print(Solution().primeSubOperation([4, 9, 6, 10]) == True)
+print(Solution().primeSubOperation([6, 8, 11, 12]) == True)
 print(Solution().primeSubOperation([5, 8, 3]) == False)
 print(Solution().primeSubOperation([2, 2]) == False)
 print(Solution().primeSubOperation([8, 19, 3, 4, 9]) == True)

@@ -48,6 +48,6 @@ class Solution:
 
 
 print(Solution().shortestPathBinaryMatrix([[0, 1], [1, 0]]) == 2)
-print(Solution().shortestPathBinaryMatrix([[0, 0, 0], [1, 1, 0], [1, 1, 1]]) == -1)
 print(Solution().shortestPathBinaryMatrix([[0, 0, 0], [1, 1, 0], [1, 1, 0]]) == 4)
 print(Solution().shortestPathBinaryMatrix([[1, 0, 0], [1, 1, 0], [1, 1, 0]]) == -1)
+print(Solution().shortestPathBinaryMatrix([[0, 0, 0], [1, 1, 0], [1, 1, 1]]) == -1)

@@ -1,33 +1,22 @@
 # Keep Multiplying Found Values by Two
 https://leetcode.com/problems/keep-multiplying-found-values-by-two/
 
-<p>
-You are given an array of integers nums. You are also given an integer original which is the first number that needs to be searched for in nums.
+<p>You are given an array of integers <code>nums</code>. You are also given an integer <code>original</code> which is the first number that needs to be searched for in <code>nums</code>.</p>
 
-You then do the following steps:
+<p>You then do the following steps:</p>
 
-- If original is found in nums, multiply it by two (i.e., set original = 2 * original).
-- Otherwise, stop the process.
-- Repeat this process with the new number as long as you keep finding the number.
+<ol>
+	<li>If <code>original</code> is found in <code>nums</code>, <strong>multiply</strong> it by two (i.e., set <code>original = 2 * original</code>).</li>
+	<li>Otherwise, <strong>stop</strong> the process.</li>
+	<li><strong>Repeat</strong> this process with the new number as long as you keep finding the number.</li>
+</ol>
 
-Return the final value of original.
-</p>
+<p>Return <em>the <strong>final</strong> value of </em><code>original</code>.</p>
 
-<pre>
-<b>Example 1:</b>
-Input: nums = [5,3,6,1,12], original = 3
-Output: 24
-Explanation: 
-- 3 is found in nums. 3 is multiplied by 2 to obtain 6.
-- 6 is found in nums. 6 is multiplied by 2 to obtain 12.
-- 12 is found in nums. 12 is multiplied by 2 to obtain 24.
-- 24 is not found in nums. Thus, 24 is returned.
-</pre>
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-<pre>
-<b>Example 2:</b>
-Input: nums = [2,7,9], original = 4
-Output: 4
-Explanation:
-- 4 is not found in nums. Thus, 4 is returned.
-</pre>
+<ul>
+	<li><code>1 &lt;= nums.length &lt;= 1000</code></li>
+	<li><code>1 &lt;= nums[i], original &lt;= 1000</code></li>
+</ul>

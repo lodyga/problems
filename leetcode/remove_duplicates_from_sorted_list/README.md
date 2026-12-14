@@ -1,20 +1,13 @@
 # Remove Duplicates from Sorted List
 https://leetcode.com/problems/remove-duplicates-from-sorted-list/
 
-<p>
-Given the head of a sorted linked list, delete all duplicates such that each element appears only once. Return the linked list sorted as well.
-</p>
+<p>Given the <code>head</code> of a sorted linked list, <em>delete all duplicates such that each element appears only once</em>. Return <em>the linked list <strong>sorted</strong> as well</em>.</p>
 
-<pre>
-<b>Example 1:</b>
-Input: head = [1,1,2]
-1 &rarr; 1 &rarr; 2
-Output: [1,2]
-</pre>
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-<pre>
-<b>Example 2:</b>
-Input: head = [1,1,2,3,3]
-1 &rarr; 1 &rarr; 2 &rarr; 3 &rarr; 3
-Output: [1,2,3]
-</pre>
+<ul>
+	<li>The number of nodes in the list is in the range <code>[0, 300]</code>.</li>
+	<li><code>-100 &lt;= Node.val &lt;= 100</code></li>
+	<li>The list is guaranteed to be <strong>sorted</strong> in ascending order.</li>
+</ul>

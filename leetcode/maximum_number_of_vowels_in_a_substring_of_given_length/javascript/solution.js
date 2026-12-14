@@ -10,7 +10,7 @@ class Solution {
     * @return {number}
     */
    maxVowels(text, k) {
-      const VOWELS = 'aeiou';
+      const VOWELS = "aeiou";
       let vowelWindow = 0;
       let res = 0;
 
@@ -30,6 +30,6 @@ class Solution {
 
 
 const maxVowels = new Solution().maxVowels;
-console.log(new Solution().maxVowels('abciiidef', 3) === 3)
-console.log(new Solution().maxVowels('aeiou', 2) === 2)
-console.log(new Solution().maxVowels('leetcode', 3) === 2)
+console.log(new Solution().maxVowels("abciiidef", 3) === 3)
+console.log(new Solution().maxVowels("aeiou", 2) === 2)
+console.log(new Solution().maxVowels("leetcode", 3) === 2)

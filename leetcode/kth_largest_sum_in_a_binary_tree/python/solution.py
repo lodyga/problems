@@ -46,6 +46,6 @@ class Solution:
         return min_heap[0] if len(min_heap) == k else -1
 
 
-print(Solution().kthLargestLevelSum(build_tree([1, 2, None, 3]), 1) == 3)
 print(Solution().kthLargestLevelSum(build_tree([5, 8, 9, 2, 1, 3, 7, 4, 6]), 2) == 13)
+print(Solution().kthLargestLevelSum(build_tree([1, 2, None, 3]), 1) == 3)
 print(Solution().kthLargestLevelSum(build_tree([5, 8, 9, 2, 1, 3, 7]), 4) == -1)

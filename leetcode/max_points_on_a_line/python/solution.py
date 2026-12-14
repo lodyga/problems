@@ -43,7 +43,7 @@ class Solution:
 
 print(Solution().maxPoints([[1, 1], [2, 2], [3, 3]]) == 3)
 print(Solution().maxPoints([[1, 1], [3, 2], [5, 3], [4, 1], [2, 3], [1, 4]]) == 4)
+print(Solution().maxPoints([[4, 5], [4, -1], [4, 0]]) == 3)
 print(Solution().maxPoints([[0, 0]]) == 1)
 print(Solution().maxPoints([[1, 0], [0, 0]]) == 2)
 print(Solution().maxPoints([[0, 0], [1, -1], [1, 1]]) == 2)
-print(Solution().maxPoints([[4, 5], [4, -1], [4, 0]]) == 3)

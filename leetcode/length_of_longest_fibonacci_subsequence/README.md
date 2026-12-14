@@ -1,27 +1,21 @@
 # Length of Longest Fibonacci Subsequence
 https://leetcode.com/problems/length-of-longest-fibonacci-subsequence/
 
-<p>
-A sequence x1, x2, ..., xn is Fibonacci-like if:
+<p>A sequence <code>x<sub>1</sub>, x<sub>2</sub>, ..., x<sub>n</sub></code> is <em>Fibonacci-like</em> if:</p>
 
-- n >= 3
-- xi + xi+1 == xi+2 for all i + 2 <= n
+<ul>
+	<li><code>n &gt;= 3</code></li>
+	<li><code>x<sub>i</sub> + x<sub>i+1</sub> == x<sub>i+2</sub></code> for all <code>i + 2 &lt;= n</code></li>
+</ul>
 
-Given a strictly increasing array arr of positive integers forming a sequence, return the length of the longest Fibonacci-like subsequence of arr. If one does not exist, return 0.
+<p>Given a <b>strictly increasing</b> array <code>arr</code> of positive integers forming a sequence, return <em>the <strong>length</strong> of the longest Fibonacci-like subsequence of</em> <code>arr</code>. If one does not exist, return <code>0</code>.</p>
 
-A subsequence is derived from another sequence arr by deleting any number of elements (including none) from arr, without changing the order of the remaining elements. For example, [3, 5, 8] is a subsequence of [3, 4, 5, 6, 7, 8].
-</p>
+<p>A <strong>subsequence</strong> is derived from another sequence <code>arr</code> by deleting any number of elements (including none) from <code>arr</code>, without changing the order of the remaining elements. For example, <code>[3, 5, 8]</code> is a subsequence of <code>[3, 4, 5, 6, 7, 8]</code>.</p>
 
-<pre>
-<b>Example 1:</b>
-Input: arr = [1,2,3,4,5,6,7,8]
-Output: 5
-Explanation: The longest subsequence that is fibonacci-like: [1,2,3,5,8].
-</pre>
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-<pre>
-<b>Example 2:</b>
-Input: arr = [1,3,7,11,12,14,18]
-Output: 3
-Explanation: The longest subsequence that is fibonacci-like: [1,11,12], [3,11,14] or [7,11,18].
-</pre>
+<ul>
+	<li><code>3 &lt;= arr.length &lt;= 1000</code></li>
+	<li><code>1 &lt;= arr[i] &lt; arr[i + 1] &lt;= 10<sup>9</sup></code></li>
+</ul>

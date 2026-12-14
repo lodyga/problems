@@ -1,26 +1,16 @@
 # Find All Duplicates in an Array
 https://leetcode.com/problems/find-all-duplicates-in-an-array/
 
-<p>
-Given an integer array nums of length n where all the integers of nums are in the range [1, n] and each integer appears at most twice, return an array of all the integers that appears twice.
+<p>Given an integer array <code>nums</code> of length <code>n</code> where all the integers of <code>nums</code> are in the range <code>[1, n]</code> and each integer appears <strong>at most</strong> <strong>twice</strong>, return <em>an array of all the integers that appears <strong>twice</strong></em>.</p>
 
-You must write an algorithm that runs in O(n) time and uses only constant auxiliary space, excluding the space needed to store the output
-</p>
+<p>You must write an algorithm that runs in <code>O(n)</code> time and uses only <em>constant</em> auxiliary space, excluding the space needed to store the output</p>
 
-<pre>
-<b>Example 1:</b>
-Input: nums = [4,3,2,7,8,2,3,1]
-Output: [2,3]
-</pre>
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-<pre>
-<b>Example 2:</b>
-Input: nums = [1,1,2]
-Output: [1]
-</pre>
-
-<pre>
-<b>Example 3:</b>
-Input: nums = [1]
-Output: []
-</pre>
+<ul>
+	<li><code>n == nums.length</code></li>
+	<li><code>1 &lt;= n &lt;= 10<sup>5</sup></code></li>
+	<li><code>1 &lt;= nums[i] &lt;= n</code></li>
+	<li>Each element in <code>nums</code> appears <strong>once</strong> or <strong>twice</strong>.</li>
+</ul>

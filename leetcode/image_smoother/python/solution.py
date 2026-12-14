@@ -67,5 +67,5 @@ class Solution:
         return img
 
 
-print(Solution().imageSmoother([[100, 200, 100], [200, 50, 200], [100, 200, 100]]))
+print(Solution().imageSmoother([[1, 1, 1], [1, 0, 1], [1, 1, 1]]) == [[0, 0, 0], [0, 0, 0], [0, 0, 0]])
 print(Solution().imageSmoother([[100, 200, 100], [200, 50, 200], [100, 200, 100]]) == [[137, 141, 137], [141, 138, 141], [137, 141, 137]])

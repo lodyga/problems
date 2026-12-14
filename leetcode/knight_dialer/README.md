@@ -1,37 +1,21 @@
 # Knight Dialer
 https://leetcode.com/problems/knight-dialer/
 
-<p>
-The chess knight has a unique movement, it may move two squares vertically and one square horizontally, or two squares horizontally and one square vertically (with both forming the shape of an L). The possible movements of chess knight are shown in this diagram:
+<p>The chess knight has a <strong>unique movement</strong>,&nbsp;it may move two squares vertically and one square horizontally, or two squares horizontally and one square vertically (with both forming the shape of an <strong>L</strong>). The possible movements of chess knight are shown in this diagram:</p>
 
-A chess knight can move as indicated in the chess diagram below:
+<p>A chess knight can move as indicated in the chess diagram below:</p>
+<img alt="" style="width: 402px; height: 402px;" src="https://assets.leetcode.com/uploads/2020/08/18/chess.jpg">
+<p>We have a chess knight and a phone pad as shown below, the knight <strong>can only stand on a numeric cell</strong>&nbsp;(i.e. blue cell).</p>
+<img alt="" style="width: 242px; height: 322px;" src="https://assets.leetcode.com/uploads/2020/08/18/phone.jpg">
+<p>Given an integer <code>n</code>, return how many distinct phone numbers of length <code>n</code> we can dial.</p>
 
-We have a chess knight and a phone pad as shown below, the knight can only stand on a numeric cell (i.e. blue cell).
+<p>You are allowed to place the knight <strong>on any numeric cell</strong> initially and then you should perform <code>n - 1</code> jumps to dial a number of length <code>n</code>. All jumps should be <strong>valid</strong> knight jumps.</p>
 
-Given an integer n, return how many distinct phone numbers of length n we can dial.
+<p>As the answer may be very large, <strong>return the answer modulo</strong> <code>10<sup>9</sup> + 7</code>.</p>
 
-You are allowed to place the knight on any numeric cell initially and then you should perform n - 1 jumps to dial a number of length n. All jumps should be valid knight jumps.
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-As the answer may be very large, return the answer modulo 109 + 7.
-</p>
-
-<pre>
-<b>Example 1:</b>
-Input: n = 1
-Output: 10
-Explanation: We need to dial a number of length 1, so placing the knight over any numeric cell of the 10 cells is sufficient.
-</pre>
-
-<pre>
-<b>Example 2:</b>
-Input: n = 2
-Output: 20
-Explanation: All the valid number we can dial are [04, 06, 16, 18, 27, 29, 34, 38, 40, 43, 49, 60, 61, 67, 72, 76, 81, 83, 92, 94]
-</pre>
-
-<pre>
-<b>Example 3:</b>
-Input: n = 3131
-Output: 136006598
-Explanation: Please take care of the mod.
-</pre>
+<ul>
+	<li><code>1 &lt;= n &lt;= 5000</code></li>
+</ul>

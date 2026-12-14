@@ -87,6 +87,6 @@ class Solution:
         return res
 
 
-print(Solution().sumSubarrayMins([5, 4, 3]) == 22)
 print(Solution().sumSubarrayMins([3, 1, 2, 4]) == 17)
 print(Solution().sumSubarrayMins([11, 81, 94, 43, 3]) == 444)
+print(Solution().sumSubarrayMins([5, 4, 3]) == 22)

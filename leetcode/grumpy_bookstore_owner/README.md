@@ -1,34 +1,22 @@
 # Grumpy Bookstore Owner
 https://leetcode.com/problems/grumpy-bookstore-owner/
 
-<p>
-There is a bookstore owner that has a store open for n minutes. You are given an integer array customers of length n where customers[i] is the number of the customers that enter the store at the start of the ith minute and all those customers leave after the end of that minute.
+<p>There is a bookstore owner that has a store open for <code>n</code> minutes. You are given an integer array <code>customers</code> of length <code>n</code> where <code>customers[i]</code> is the number of the customers that enter the store at the start of the <code>i<sup>th</sup></code> minute and all those customers leave after the end of that minute.</p>
 
-During certain minutes, the bookstore owner is grumpy. You are given a binary array grumpy where grumpy[i] is 1 if the bookstore owner is grumpy during the ith minute, and is 0 otherwise.
+<p>During certain minutes, the bookstore owner is grumpy. You are given a binary array grumpy where <code>grumpy[i]</code> is <code>1</code> if the bookstore owner is grumpy during the <code>i<sup>th</sup></code> minute, and is <code>0</code> otherwise.</p>
 
-When the bookstore owner is grumpy, the customers entering during that minute are not satisfied. Otherwise, they are satisfied.
+<p>When the bookstore owner is grumpy, the customers entering during that minute are not <strong>satisfied</strong>. Otherwise, they are satisfied.</p>
 
-The bookstore owner knows a secret technique to remain not grumpy for minutes consecutive minutes, but this technique can only be used once.
+<p>The bookstore owner knows a secret technique to remain <strong>not grumpy</strong> for <code>minutes</code> consecutive minutes, but this technique can only be used <strong>once</strong>.</p>
 
-Return the maximum number of customers that can be satisfied throughout the day.
-</p>
+<p>Return the <strong>maximum</strong> number of customers that can be <em>satisfied</em> throughout the day.</p>
 
-<pre>
-<b>Example 1:</b>
-Input: customers = [1,0,1,2,1,1,7,5], grumpy = [0,1,0,1,0,1,0,1], minutes = 3
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-Output: 16
-
-Explanation:
-
-The bookstore owner keeps themselves not grumpy for the last 3 minutes.
-
-The maximum number of customers that can be satisfied = 1 + 1 + 1 + 1 + 7 + 5 = 16.
-</pre>
-
-<pre>
-<b>Example 2:</b>
-Input: customers = [1], grumpy = [0], minutes = 1
-
-Output: 1
-</pre>
+<ul>
+	<li><code>n == customers.length == grumpy.length</code></li>
+	<li><code>1 &lt;= minutes &lt;= n &lt;= 2 * 10<sup>4</sup></code></li>
+	<li><code>0 &lt;= customers[i] &lt;= 1000</code></li>
+	<li><code>grumpy[i]</code> is either <code>0</code> or <code>1</code>.</li>
+</ul>

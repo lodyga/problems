@@ -1,36 +1,23 @@
 # The k-th Lexicographical String of All Happy Strings of Length n
 https://leetcode.com/problems/the-k-th-lexicographical-string-of-all-happy-strings-of-length-n/
 
-<p>
-A happy string is a string that:
+<p>A <strong>happy string</strong> is a string that:</p>
 
-- consists only of letters of the set ['a', 'b', 'c'].
-- s[i] != s[i + 1] for all values of i from 1 to s.length - 1 (string is 1-indexed).
+<ul>
+	<li>consists only of letters of the set <code>['a', 'b', 'c']</code>.</li>
+	<li><code>s[i] != s[i + 1]</code> for all values of <code>i</code> from <code>1</code> to <code>s.length - 1</code> (string is 1-indexed).</li>
+</ul>
 
-For example, strings "abc", "ac", "b" and "abcbabcbcb" are all happy strings and strings "aa", "baa" and "ababbc" are not happy strings.
+<p>For example, strings <strong>"abc", "ac", "b"</strong> and <strong>"abcbabcbcb"</strong> are all happy strings and strings <strong>"aa", "baa"</strong> and <strong>"ababbc"</strong> are not happy strings.</p>
 
-Given two integers n and k, consider a list of all happy strings of length n sorted in lexicographical order.
+<p>Given two integers <code>n</code> and <code>k</code>, consider a list of all happy strings of length <code>n</code> sorted in lexicographical order.</p>
 
-Return the kth string of this list or return an empty string if there are less than k happy strings of length n.
-</p>
+<p>Return <em>the kth string</em> of this list or return an <strong>empty string</strong> if there are less than <code>k</code> happy strings of length <code>n</code>.</p>
 
-<pre>
-<b>Example 1:</b>
-Input: n = 1, k = 3
-Output: "c"
-Explanation: The list ["a", "b", "c"] contains all happy strings of length 1. The third string is "c".
-</pre>
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-<pre>
-<b>Example 2:</b>
-Input: n = 1, k = 4
-Output: ""
-Explanation: There are only 3 happy strings of length 1.
-</pre>
-
-<pre>
-<b>Example 3:</b>
-Input: n = 3, k = 9
-Output: "cab"
-Explanation: There are 12 different happy string of length 3 ["aba", "abc", "aca", "acb", "bab", "bac", "bca", "bcb", "cab", "cac", "cba", "cbc"]. You will find the 9th string = "cab"
-</pre>
+<ul>
+	<li><code>1 &lt;= n &lt;= 10</code></li>
+	<li><code>1 &lt;= k &lt;= 100</code></li>
+</ul>

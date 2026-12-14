@@ -1,53 +1,18 @@
 # Maximum Width of Binary Tree
 https://leetcode.com/problems/maximum-width-of-binary-tree/
 
-<p>
-Given the root of a binary tree, return the maximum width of the given tree.
+<p>Given the <code>root</code> of a binary tree, return <em>the <strong>maximum width</strong> of the given tree</em>.</p>
 
-The maximum width of a tree is the maximum width among all levels.
+<p>The <strong>maximum width</strong> of a tree is the maximum <strong>width</strong> among all levels.</p>
 
-The width of one level is defined as the length between the end-nodes (the leftmost and rightmost non-null nodes), where the null nodes between the end-nodes that would be present in a complete binary tree extending down to that level are also counted into the length calculation.
+<p>The <strong>width</strong> of one level is defined as the length between the end-nodes (the leftmost and rightmost non-null nodes), where the null nodes between the end-nodes that would be present in a complete binary tree extending down to that level are also counted into the length calculation.</p>
 
-It is guaranteed that the answer will in the range of a 32-bit signed integer.
-</p>
+<p>It is <strong>guaranteed</strong> that the answer will in the range of a <strong>32-bit</strong> signed integer.</p>
 
-<pre>
-<b>Example 1:</b>
-Input: root = [1,3,2,5,3,null,9]
-    __1
-   /   \
-  3     2
- / \     \
-5   3     9
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-Output: 4
-Explanation: The maximum width exists in the third level with length 4 (5,3,null,9).
-</pre>
-
-<pre>
-<b>Example 2:</b>
-Input: root = [1,3,2,5,null,null,9,6,null,7]
-      1
-     / \
-    3   2__
-   /       \
-  5         9
- /         /
-6         7
-
-Output: 7
-Explanation: The maximum width exists in the fourth level with length 7 (6,null,null,null,null,null,7).
-</pre>
-
-<pre>
-<b>Example 3:</b>
-Input: root = [1,3,2,5]
-    1
-   / \
-  3   2
- /
-5
-
-Output: 2
-Explanation: The maximum width exists in the second level with length 2 (3,2).
-</pre>
+<ul>
+	<li>The number of nodes in the tree is in the range <code>[1, 3000]</code>.</li>
+	<li><code>-100 &lt;= Node.val &lt;= 100</code></li>
+</ul>

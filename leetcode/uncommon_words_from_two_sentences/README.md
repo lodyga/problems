@@ -1,28 +1,18 @@
 # Uncommon Words from Two Sentences
 https://leetcode.com/problems/uncommon-words-from-two-sentences/
 
-<p>
-A sentence is a string of single-space separated words where each word consists only of lowercase letters.
+<p>A <strong>sentence</strong> is a string of single-space separated words where each word consists only of lowercase letters.</p>
 
-A word is uncommon if it appears exactly once in one of the sentences, and does not appear in the other sentence.
+<p>A word is <strong>uncommon</strong> if it appears exactly once in one of the sentences, and <strong>does not appear</strong> in the other sentence.</p>
 
-Given two sentences s1 and s2, return a list of all the uncommon words. You may return the answer in any order.
-</p>
+<p>Given two <strong>sentences</strong> <code>s1</code> and <code>s2</code>, return <em>a list of all the <strong>uncommon words</strong></em>. You may return the answer in <strong>any order</strong>.</p>
 
-<pre>
-<b>Example 1:</b>
-Input: s1 = "this apple is sweet", s2 = "this apple is sour"
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-Output: ["sweet","sour"]
-
-Explanation:
-
-The word "sweet" appears only in s1, while the word "sour" appears only in s2.
-</pre>
-
-<pre>
-<b>Example 2:</b>
-Input: s1 = "apple apple", s2 = "banana"
-
-Output: ["banana"]
-</pre>
+<ul>
+	<li><code>1 &lt;= s1.length, s2.length &lt;= 200</code></li>
+	<li><code>s1</code> and <code>s2</code> consist of lowercase English letters and spaces.</li>
+	<li><code>s1</code> and <code>s2</code> do not have leading or trailing spaces.</li>
+	<li>All the words in <code>s1</code> and <code>s2</code> are separated by a single space.</li>
+</ul>

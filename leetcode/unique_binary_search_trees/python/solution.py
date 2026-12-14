@@ -52,7 +52,7 @@ class Solution:
         return cache[n]
 
 
+print(Solution().numTrees(3) == 5)
 print(Solution().numTrees(1) == 1)
 print(Solution().numTrees(2) == 2)
-print(Solution().numTrees(3) == 5)
 print(Solution().numTrees(19) == 1767263190)

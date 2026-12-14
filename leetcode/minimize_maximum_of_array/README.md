@@ -1,36 +1,23 @@
 # Minimize Maximum of Array
 https://leetcode.com/problems/minimize-maximum-of-array/
 
-<p>
-You are given a 0-indexed array nums comprising of n non-negative integers.
+<p>You are given a <strong>0-indexed</strong> array <code>nums</code> comprising of <code>n</code> non-negative integers.</p>
 
-In one operation, you must:
+<p>In one operation, you must:</p>
 
-- Choose an integer i such that 1 <= i < n and nums[i] > 0.
-- Decrease nums[i] by 1.
-- Increase nums[i - 1] by 1.
+<ul>
+	<li>Choose an integer <code>i</code> such that <code>1 &lt;= i &lt; n</code> and <code>nums[i] &gt; 0</code>.</li>
+	<li>Decrease <code>nums[i]</code> by 1.</li>
+	<li>Increase <code>nums[i - 1]</code> by 1.</li>
+</ul>
 
-Return the minimum possible value of the maximum integer of nums after performing any number of operations.
-</p>
+<p>Return<em> the <strong>minimum</strong> possible value of the <strong>maximum</strong> integer of </em><code>nums</code><em> after performing <strong>any</strong> number of operations</em>.</p>
 
-<pre>
-<b>Example 1:</b>
-Input: nums = [3,7,1,6]
-Output: 5
-Explanation:
-One set of optimal operations is as follows:
-1. Choose i = 1, and nums becomes [4,6,1,6].
-2. Choose i = 3, and nums becomes [4,6,2,5].
-3. Choose i = 1, and nums becomes [5,5,2,5].
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-The maximum integer of nums is 5. It can be shown that the maximum number cannot be less than 5.
-Therefore, we return 5.
-</pre>
-
-<pre>
-<b>Example 1:</b>
-Input: nums = [10,1]
-Output: 10
-Explanation:
-It is optimal to leave nums as is, and since 10 is the maximum value, we return 10.
-</pre>
+<ul>
+	<li><code>n == nums.length</code></li>
+	<li><code>2 &lt;= n &lt;= 10<sup>5</sup></code></li>
+	<li><code>0 &lt;= nums[i] &lt;= 10<sup>9</sup></code></li>
+</ul>

@@ -86,8 +86,8 @@ class Solution:
         return dfs(n)
 
 
-print(Solution().minDays(61455274) == 29)
 print(Solution().minDays(10) == 4)
 print(Solution().minDays(6) == 3)
 print(Solution().minDays(429) == 12)
 print(Solution().minDays(820592) == 22)
+print(Solution().minDays(61455274) == 29)

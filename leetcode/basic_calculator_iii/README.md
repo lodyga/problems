@@ -1,30 +1,17 @@
 # Basic Calculator III
 https://leetcode.doocs.org/en/lc/772/?h=basic+calculator+iii
 
-<p>
-Implement a basic calculator to evaluate a simple expression string.
 
-The expression string contains only non-negative integers, '+', '-', '*', '/' operators, and open '(' and closing parentheses ')'. The integer division should truncate toward zero.
+<p>Implement a <mark data-md-highlight="">basic calculator</mark> to evaluate a simple expression string.</p>
 
-You may assume that the given expression is always valid. All intermediate results will be in the range of [-231, 231 - 1].
+<p>The expression string contains only non-negative integers, <code>'+'</code>, <code>'-'</code>, <code>'*'</code>, <code>'/'</code> operators, and open <code>'('</code> and closing parentheses <code>')'</code>. The integer division should <strong>truncate toward zero</strong>.</p>
 
-Note: You are not allowed to use any built-in function which evaluates strings as mathematical expressions, such as eval().
-</p>
+<p>You may assume that the given expression is always valid. All intermediate results will be in the range of <code>[-2<sup>31</sup>, 2<sup>31</sup> - 1]</code>.</p>
 
-<pre>
-<b>Example 1:</b>
-Input: s = "1+1"
-Output: 2
-</pre>
+<p><strong>Note:</strong> You are not allowed to use any built-in function which evaluates strings as mathematical expressions, such as <code>eval()</code>.</p>
 
-<pre>
-<b>Example 2:</b>
-Input: s = "6-4/2"
-Output: 4
-</pre>
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-<pre>
-<b>Example 3:</b>
-Input: s = "2*(5+5*2)/3+(6/2+8)"
-Output: 21
-</pre>
+ <li><code>1 &lt;= s &lt;= 10<sup>4</sup></code></li> <li><code>s</code> consists of digits, <code>'+'</code>, <code>'-'</code>, <code>'*'</code>, <code>'/'</code>, <code>'('</code>,&nbsp;and&nbsp;<code>')'</code>.</li> <li><code>s</code> is a <strong>valid</strong> expression.</li> 
+ 

@@ -1,36 +1,30 @@
 # Next Permutation
 https://leetcode.com/problems/next-permutation/
 
-<p>
-A permutation of an array of integers is an arrangement of its members into a sequence or linear order.
+<p>A <strong>permutation</strong> of an array of integers is an arrangement of its members into a sequence or linear order.</p>
 
-- For example, for arr = [1,2,3], the following are all the permutations of arr: [1,2,3], [1,3,2], [2, 1, 3], [2, 3, 1], [3,1,2], [3,2,1].
+<ul>
+	<li>For example, for <code>arr = [1, 2, 3]</code>, the following are all the permutations of <code>arr</code>: <code>[1, 2, 3], [1, 3, 2], [2, 1, 3], [2, 3, 1], [3, 1, 2], [3, 2, 1]</code>.</li>
+</ul>
 
-The next permutation of an array of integers is the next lexicographically greater permutation of its integer. More formally, if all the permutations of the array are sorted in one container according to their lexicographical order, then the next permutation of that array is the permutation that follows it in the sorted container. If such arrangement is not possible, the array must be rearranged as the lowest possible order (i.e., sorted in ascending order).
+<p>The <strong>next permutation</strong> of an array of integers is the next lexicographically greater permutation of its integer. More formally, if all the permutations of the array are sorted in one container according to their lexicographical order, then the <strong>next permutation</strong> of that array is the permutation that follows it in the sorted container. If such arrangement is not possible, the array must be rearranged as the lowest possible order (i.e., sorted in ascending order).</p>
 
-- For example, the next permutation of arr = [1,2,3] is [1,3,2].
-- Similarly, the next permutation of arr = [2,3,1] is [3,1,2].
-- While the next permutation of arr = [3,2,1] is [1,2,3] because [3,2,1] does not have a lexicographical larger rearrangement.
+<p>Examples:</p>
 
-Given an array of integers nums, find the next permutation of nums.
+<ul>
+	<li>The next permutation of <code>arr = [1, 2, 3]</code> is <code>[1, 3, 2]</code>.</li>
+	<li>The next permutation of <code>arr = [2, 3, 1]</code> is <code>[3, 1, 2]</code>.</li>
+	<li>The next permutation of <code>arr = [3, 2, 1]</code> is <code>[1, 2, 3]</code> because <code>[3, 2, 1]</code> does not have a lexicographical larger rearrangement.</li>
+</ul>
 
-The replacement must be in place and use only constant extra memory.
-</p>
+<p>Given an array of integers <code>nums</code>, <em>find the next permutation of</em> <code>nums</code>.</p>
 
-<pre>
-<b>Example 1:</b>
-Input: nums = [1,2,3]
-Output: [1,3,2]
-</pre>
+<p>The replacement must be <strong><a href="http://en.wikipedia.org/wiki/In-place_algorithm" target="_blank">in place</a></strong> and use only constant extra memory.</p>
 
-<pre>
-<b>Example 2:</b>
-Input: nums = [3,2,1]
-Output: [1,2,3]
-</pre>
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-<pre>
-<b>Example 3:</b>
-Input: nums = [1,1,5]
-Output: [1,5,1]
-</pre>
+<ul>
+	<li><code>1 &lt;= nums.length &lt;= 100</code></li>
+	<li><code>0 &lt;= nums[i] &lt;= 100</code></li>
+</ul>

@@ -1,34 +1,26 @@
 # Minimum Add to Make Parentheses Valid
 https://leetcode.com/problems/minimum-add-to-make-parentheses-valid/
 
-<p>
-A parentheses string is valid if and only if:
+<p>A parentheses string is valid if and only if:</p>
 
-- It is the empty string,
-- It can be written as AB (A concatenated with B), where A and B are valid strings, or
-- It can be written as (A), where A is a valid string.
+<ul>
+	<li>It is the empty string,</li>
+	<li>It can be written as <code>AB</code> (<code>A</code> concatenated with <code>B</code>), where <code>A</code> and <code>B</code> are valid strings, or</li>
+	<li>It can be written as <code>(A)</code>, where <code>A</code> is a valid string.</li>
+</ul>
 
-You are given a parentheses string s. In one move, you can insert a parenthesis at any position of the string.
+<p>You are given a parentheses string <code>s</code>. In one move, you can insert a parenthesis at any position of the string.</p>
 
-- For example, if s = "()))", you can insert an opening parenthesis to be "(()))" or a closing parenthesis to be "())))".
+<ul>
+	<li>For example, if <code>s = "()))"</code>, you can insert an opening parenthesis to be <code>"(<strong>(</strong>)))"</code> or a closing parenthesis to be <code>"())<strong>)</strong>)"</code>.</li>
+</ul>
 
-Return the minimum number of moves required to make s valid.
-</p>
+<p>Return <em>the minimum number of moves required to make </em><code>s</code><em> valid</em>.</p>
 
-<pre>
-<b>Example 1:</b>
-Input: s = "())"
-Output: 1
-</pre>
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-<pre>
-<b>Example 2:</b>
-Input: s = "((("
-Output: 3
-</pre>
-
-<pre>
-<b>Example 3:</b>
-Input: s = "()))(("
-Output: 4
-</pre>
+<ul>
+	<li><code>1 &lt;= s.length &lt;= 1000</code></li>
+	<li><code>s[i]</code> is either <code>'('</code> or <code>')'</code>.</li>
+</ul>

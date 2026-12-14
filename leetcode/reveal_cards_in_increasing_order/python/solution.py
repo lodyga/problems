@@ -56,6 +56,6 @@ class Solution:
         return res
 
 
-print(Solution().deckRevealedIncreasing([1, 2, 3, 4, 5]) == [1, 5, 2, 4, 3])
 print(Solution().deckRevealedIncreasing([17, 13, 11, 2, 3, 5, 7]) == [2, 13, 3, 11, 5, 17, 7])
 print(Solution().deckRevealedIncreasing([1, 1000]) == [1, 1000])
+print(Solution().deckRevealedIncreasing([1, 2, 3, 4, 5]) == [1, 5, 2, 4, 3])

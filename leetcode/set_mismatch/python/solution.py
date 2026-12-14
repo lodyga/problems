@@ -78,7 +78,6 @@ class Solution:
         return [duplicate, missing]
 
 
-print(Solution().findErrorNums([1, 2, 2, 4]))
 print(Solution().findErrorNums([1, 2, 2, 4]) == [2, 3])
 print(Solution().findErrorNums([1, 1]) == [1, 2])
 print(Solution().findErrorNums([2, 2]) == [2, 1])

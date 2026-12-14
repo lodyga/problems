@@ -1,28 +1,34 @@
 # Check if Number is a Sum of Powers of Three
 https://leetcode.com/problems/check-if-number-is-a-sum-of-powers-of-three/
 
-<p>
-Given an integer n, return true if it is possible to represent n as the sum of distinct powers of three. Otherwise, return false.
+<p>Given an integer <code>n</code>, return <code>true</code> <em>if it is possible to represent </em><code>n</code><em> as the sum of distinct powers of three.</em> Otherwise, return <code>false</code>.</p>
 
-An integer y is a power of three if there exists an integer x such that y == 3x.
-</p>
+<p>An integer <code>y</code> is a power of three if there exists an integer <code>x</code> such that <code>y == 3<sup>x</sup></code>.</p>
 
-<pre>
-<b>Example 1:</b>
-Input: n = 12
-Output: true
-Explanation: 12 = 31 + 32
+<p>&nbsp;</p>
+<p><span class="float-right -my-0.5 ml-2 inline-flex select-none items-center" data-example-lang-controls=""><span role="group" class="inline-flex h-6 items-center rounded-sd-md bg-sd-muted p-0.5" data-example-lang-toggle=""><button type="button" aria-pressed="true" class="h-5 max-w-[10rem] truncate whitespace-nowrap rounded-sd-sm border px-2 text-xs font-normal leading-none border-sd-border bg-sd-background text-sd-foreground">Original</button><button type="button" aria-pressed="false" class="h-5 max-w-[10rem] truncate whitespace-nowrap rounded-sd-sm border px-2 text-xs font-normal leading-none border-transparent text-sd-muted-foreground hover:text-sd-foreground">JavaScript</button></span></span><strong class="example">Example 1:</strong></p>
+
+<pre><strong>Input:</strong> n = 12
+<strong>Output:</strong> true
+<strong>Explanation:</strong> 12 = 3<sup>1</sup> + 3<sup>2</sup>
 </pre>
 
-<pre>
-<b>Example 2:</b>
-Input: n = 91
-Output: true
-Explanation: 91 = 30 + 32 + 34
+<p><strong class="example">Example 2:</strong></p>
+
+<pre><strong>Input:</strong> n = 91
+<strong>Output:</strong> true
+<strong>Explanation:</strong> 91 = 3<sup>0</sup> + 3<sup>2</sup> + 3<sup>4</sup>
 </pre>
 
-<pre>
-<b>Example 3:</b>
-Input: n = 21
-Output: false
+<p><strong class="example">Example 3:</strong></p>
+
+<pre><strong>Input:</strong> n = 21
+<strong>Output:</strong> false
 </pre>
+
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
+
+<ul>
+	<li><code>1 &lt;= n &lt;= 10<sup>7</sup></code></li>
+</ul>

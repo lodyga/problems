@@ -1,33 +1,14 @@
 # Find Minimum Operations to Make All Elements Divisible by Three
 https://leetcode.com/problems/find-minimum-operations-to-make-all-elements-divisible-by-three/
 
-<p>
-You are given an integer array nums. In one operation, you can add or subtract 1 from any element of nums.
+<p>You are given an integer array <code>nums</code>. In one operation, you can add or subtract 1 from <strong>any</strong> element of <code>nums</code>.</p>
 
-Return the minimum number of operations to make all elements of nums divisible by 3.
-</p>
+<p>Return the <strong>minimum</strong> number of operations to make all elements of <code>nums</code> divisible by 3.</p>
 
-<pre>
-<b>Example 1:</b>
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-Input: nums = [1,2,3,4]
-
-Output: 3
-
-Explanation:
-
-All array elements can be made divisible by 3 using 3 operations:
-
-    Subtract 1 from 1.
-    Add 1 to 2.
-    Subtract 1 from 4.
-
-</pre>
-
-<pre>
-<b>Example 2:</b>
-
-Input: nums = [3,6,9]
-
-Output: 0
-</pre>
+<ul>
+	<li><code>1 &lt;= nums.length &lt;= 50</code></li>
+	<li><code>1 &lt;= nums[i] &lt;= 50</code></li>
+</ul>

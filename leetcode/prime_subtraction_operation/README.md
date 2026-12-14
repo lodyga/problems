@@ -1,37 +1,23 @@
 # Prime Subtraction Operation
 https://leetcode.com/problems/prime-subtraction-operation/
 
-<p>
-You are given a 0-indexed integer array nums of length n.
+<p>You are given a <strong>0-indexed</strong> integer array <code>nums</code> of length <code>n</code>.</p>
 
-You can perform the following operation as many times as you want:
+<p>You can perform the following operation as many times as you want:</p>
 
-- Pick an index i that you haven’t picked before, and pick a prime p strictly less than nums[i], then subtract p from nums[i].
+<ul>
+	<li>Pick an index <code>i</code> that you haven’t picked before, and pick a prime <code>p</code> <strong>strictly less than</strong> <code>nums[i]</code>, then subtract <code>p</code> from <code>nums[i]</code>.</li>
+</ul>
 
-Return true if you can make nums a strictly increasing array using the above operation and false otherwise.
+<p>Return <em>true if you can make <code>nums</code> a strictly increasing array using the above operation and false otherwise.</em></p>
 
-A strictly increasing array is an array whose each element is strictly greater than its preceding element.
-<p>
+<p>A <strong>strictly increasing array</strong> is an array whose each element is strictly greater than its preceding element.</p>
 
-<pre>
-<b>Example 1:</b>
-Input: nums = [4,9,6,10]
-Output: true
-Explanation: In the first operation: Pick i = 0 and p = 3, and then subtract 3 from nums[0], so that nums becomes [1,9,6,10].
-In the second operation: i = 1, p = 7, subtract 7 from nums[1], so nums becomes equal to [1,2,6,10].
-After the second operation, nums is sorted in strictly increasing order, so the answer is true.
-</pre>
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-<pre>
-<b>Example 2:</b>
-Input: nums = [6,8,11,12]
-Output: true
-Explanation: Initially nums is sorted in strictly increasing order, so we don't need to make any operations.
-</pre>
-
-<pre>
-<b>Example 3:</b>
-Input: nums = [5,8,3]
-Output: false
-Explanation: It can be proven that there is no way to perform operations to make nums sorted in strictly increasing order, so the answer is false.
-</pre>
+<ul>
+	<li><code>1 &lt;= nums.length &lt;= 1000</code></li>
+	<li><code>1 &lt;= nums[i] &lt;= 1000</code></li>
+	<li><code><font face="monospace">nums.length == n</font></code></li>
+</ul>

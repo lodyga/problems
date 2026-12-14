@@ -1,80 +1,15 @@
 # All Possible Full Binary Trees
 https://leetcode.com/problems/all-possible-full-binary-trees/
 
-<p>
-Given an integer n, return a list of all possible full binary trees with n nodes. Each node of each tree in the answer must have Node.val == 0.
+<p>Given an integer <code>n</code>, return <em>a list of all possible <strong>full binary trees</strong> with</em> <code>n</code> <em>nodes</em>. Each node of each tree in the answer must have <code>Node.val == 0</code>.</p>
 
-Each element of the answer is the root node of one possible tree. You may return the final list of trees in any order.
+<p>Each element of the answer is the root node of one possible tree. You may return the final list of trees in <strong>any order</strong>.</p>
 
-A full binary tree is a binary tree where each node has exactly 0 or 2 children.
-</p>
+<p>A <strong>full binary tree</strong> is a binary tree where each node has exactly <code>0</code> or <code>2</code> children.</p>
 
-<pre>
-<b>Example 1:</b>
-Input: n = 7
-Output: [[0,0,0,null,null,0,0,null,null,0,0],[0,0,0,null,null,0,0,0,0],[0,0,0,0,0,0,0],[0,0,0,0,0,null,null,null,null,0,0],[0,0,0,0,0,null,null,0,0]]
-</pre>
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-<table>
-  <tr>
-    <td>
-        <pre>
-  0__
- /   \
-0     0__
-     /   \
-    0     0
-         / \
-        0   0
-        </pre>
-    </td>
-    <td>
-        <pre>
-  0______
- /       \
-0       __0
-       /   \
-      0     0
-     / \
-    0   0
-        </pre>
-    </td>
-    <td>
-        <pre>
-    __0__
-   /     \
-  0       0
- / \     / \
-0   0   0   0
-        </pre>
-    </td>
-    <td>
-        <pre>
-    ______0
-   /       \
-  0__       0
- /   \
-0     0
-     / \
-    0   0
-        </pre>
-    </td>
-    <td>
-        <pre>
-        __0
-       /   \
-    __0     0
-   /   \
-  0     0
- / \
-0   0
-        </pre>
-    </td>
-  </tr>
-</table>
-
-<pre>
-<b>Example 2:</b>
-Input: n = 3
-Output: [[0,0,0]]
-</pre>
+<ul>
+	<li><code>1 &lt;= n &lt;= 20</code></li>
+</ul>

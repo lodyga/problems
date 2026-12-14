@@ -106,7 +106,7 @@ class Solution:
 
 
 print(Solution().findPaths(2, 2, 0, 0, 0) == 0)
+print(Solution().findPaths(1, 3, 3, 0, 1) == 12)
 print(Solution().findPaths(2, 2, 1, 0, 0) == 2)
 print(Solution().findPaths(2, 2, 2, 0, 0) == 6)
-print(Solution().findPaths(1, 3, 3, 0, 1) == 12)
 print(Solution().findPaths(8, 7, 16, 1, 5) == 102984580)

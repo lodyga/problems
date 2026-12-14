@@ -16,10 +16,12 @@ class Solution {
          const coinCount = parseInt((1 + mid) * mid / 2);
 
          if (n === coinCount) {
-            return mid
-         } else if (n < coinCount) {
+            return mid;
+         } 
+         else if (n < coinCount) {
             right = mid - 1;
-         } else {
+         } 
+         else {
             left = mid + 1;
          }
       }

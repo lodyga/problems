@@ -1,29 +1,17 @@
 # Regions Cut By Slashes
 https://leetcode.com/problems/regions-cut-by-slashes/
 
-<p>
-An n x n grid is composed of 1 x 1 squares where each 1 x 1 square consists of a '/', '\', or blank space ' '. These characters divide the square into contiguous regions.
+<p>An <code>n x n</code> grid is composed of <code>1 x 1</code> squares where each <code>1 x 1</code> square consists of a <code>'/'</code>, <code>'\'</code>, or blank space <code>' '</code>. These characters divide the square into contiguous regions.</p>
 
-Given the grid grid represented as a string array, return the number of regions.
+<p>Given the grid <code>grid</code> represented as a string array, return <em>the number of regions</em>.</p>
 
-Note that backslash characters are escaped, so a '\' is represented as '\\'.
-</p>
+<p>Note that backslash characters are escaped, so a <code>'\'</code> is represented as <code>'\\'</code>.</p>
 
-<pre>
-<b>Example 1:</b>
-Input: grid = [" /","/ "]
-Output: 2
-</pre>
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-<pre>
-<b>Example 2:</b>
-Input: grid = [" /","/ "]
-Output: 2
-</pre>
-
-<pre>
-<b>Example 3:</b>
-Input: grid = ["/\\","\\/"]
-Output: 5
-Explanation: Recall that because \ characters are escaped, "\\/" refers to \/, and "/\\" refers to /\.
-</pre>
+<ul>
+	<li><code>n == grid.length == grid[i].length</code></li>
+	<li><code>1 &lt;= n &lt;= 30</code></li>
+	<li><code>grid[i][j]</code> is either <code>'/'</code>, <code>'\'</code>, or <code>' '</code>.</li>
+</ul>

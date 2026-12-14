@@ -1,37 +1,18 @@
 # Find the Kth Largest Integer in the Array
 https://leetcode.com/problems/find-the-kth-largest-integer-in-the-array/
 
-<p>
-You are given an array of strings nums and an integer k. Each string in nums represents an integer without leading zeros.
+<p>You are given an array of strings <code>nums</code> and an integer <code>k</code>. Each string in <code>nums</code> represents an integer without leading zeros.</p>
 
-Return the string that represents the kth largest integer in nums.
+<p>Return <em>the string that represents the </em><code>k<sup>th</sup></code><em><strong> largest integer</strong> in </em><code>nums</code>.</p>
 
-Note: Duplicate numbers should be counted distinctly. For example, if nums is ["1","2","2"], "2" is the first largest integer, "2" is the second-largest integer, and "1" is the third-largest integer.
-</p>
+<p><strong>Note</strong>: Duplicate numbers should be counted distinctly. For example, if <code>nums</code> is <code>["1","2","2"]</code>, <code>"2"</code> is the first largest integer, <code>"2"</code> is the second-largest integer, and <code>"1"</code> is the third-largest integer.</p>
 
-<pre>
-<b>Example 1:</b>
-Input: nums = ["3","6","7","10"], k = 4
-Output: "3"
-Explanation:
-The numbers in nums sorted in non-decreasing order are ["3","6","7","10"].
-The 4th largest integer in nums is "3".
-</pre>
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-<pre>
-<b>Example 2:</b>
-Input: nums = ["2","21","12","1"], k = 3
-Output: "2"
-Explanation:
-The numbers in nums sorted in non-decreasing order are ["1","2","12","21"].
-The 3rd largest integer in nums is "2".
-</pre>
-
-<pre>
-<b>Example 3:</b>
-Input: nums = ["0","0"], k = 2
-Output: "0"
-Explanation:
-The numbers in nums sorted in non-decreasing order are ["0","0"].
-The 2nd largest integer in nums is "0".
-</pre>
+<ul>
+	<li><code>1 &lt;= k &lt;= nums.length &lt;= 10<sup>4</sup></code></li>
+	<li><code>1 &lt;= nums[i].length &lt;= 100</code></li>
+	<li><code>nums[i]</code> consists of only digits.</li>
+	<li><code>nums[i]</code> will not have any leading zeros.</li>
+</ul>

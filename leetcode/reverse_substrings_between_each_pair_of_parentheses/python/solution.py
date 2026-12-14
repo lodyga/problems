@@ -125,11 +125,11 @@ class Solution:
         return "".join(left_part + right_part[::-1])
 
 
-print(Solution().reverseParentheses("yfgnxf") == "yfgnxf")
-print(Solution().reverseParentheses("x(ab)z") == "xbaz")
 print(Solution().reverseParentheses("(abcd)") == "dcba")
 print(Solution().reverseParentheses("(u(love)i)") == "iloveu")
 print(Solution().reverseParentheses("(ed(et(oc))el)") == "leetcode")
+print(Solution().reverseParentheses("yfgnxf") == "yfgnxf")
+print(Solution().reverseParentheses("x(ab)z") == "xbaz")
 print(Solution().reverseParentheses("a(bcdefghijkl(mno)p)q") == "apmnolkjihgfedcbq")
 print(Solution().reverseParentheses("ta()usw((((a))))") == "tauswa")
 print(Solution().reverseParentheses("s()uteawj((eg))") == "suteawjeg")

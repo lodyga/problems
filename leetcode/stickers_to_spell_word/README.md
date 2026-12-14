@@ -1,30 +1,21 @@
 # Stickers to Spell Word
 https://leetcode.com/problems/stickers-to-spell-word/
 
-<p>
-We are given n different types of stickers. Each sticker has a lowercase English word on it.
+<p>We are given <code>n</code> different types of <code>stickers</code>. Each sticker has a lowercase English word on it.</p>
 
-You would like to spell out the given string target by cutting individual letters from your collection of stickers and rearranging them. You can use each sticker more than once if you want, and you have infinite quantities of each sticker.
+<p>You would like to spell out the given string <code>target</code> by cutting individual letters from your collection of stickers and rearranging them. You can use each sticker more than once if you want, and you have infinite quantities of each sticker.</p>
 
-Return the minimum number of stickers that you need to spell out target. If the task is impossible, return -1.
+<p>Return <em>the minimum number of stickers that you need to spell out </em><code>target</code>. If the task is impossible, return <code>-1</code>.</p>
 
-Note: In all test cases, all words were chosen randomly from the 1000 most common US English words, and target was chosen as a concatenation of two random words.
-</p>
+<p><strong>Note:</strong> In all test cases, all words were chosen randomly from the <code>1000</code> most common US English words, and <code>target</code> was chosen as a concatenation of two random words.</p>
 
-<pre>
-<b>Example 1:</b>
-Input: stickers = ["with","example","science"], target = "thehat"
-Output: 3
-Explanation:
-We can use 2 "with" stickers, and 1 "example" sticker.
-After cutting and rearrange the letters of those stickers, we can form the target "thehat".
-Also, this is the minimum number of stickers necessary to form the target string.
-</pre>
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-<pre>
-<b>Example 2:</b>
-Input: stickers = ["notice","possible"], target = "basicbasic"
-Output: -1
-Explanation:
-We cannot form the target "basicbasic" from cutting letters from the given stickers.
-</pre>
+<ul>
+	<li><code>n == stickers.length</code></li>
+	<li><code>1 &lt;= n &lt;= 50</code></li>
+	<li><code>1 &lt;= stickers[i].length &lt;= 10</code></li>
+	<li><code>1 &lt;= target.length &lt;= 15</code></li>
+	<li><code>stickers[i]</code> and <code>target</code> consist of lowercase English letters.</li>
+</ul>

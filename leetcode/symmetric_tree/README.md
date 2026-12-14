@@ -1,30 +1,15 @@
 # Symmetric Tree
 https://leetcode.com/problems/symmetric-tree/
 
-<p>
-Given the root of a binary tree, check whether it is a mirror of itself (i.e., symmetric around its center).
-</p>
+<p>Given the <code>root</code> of a binary tree, <em>check whether it is a mirror of itself</em> (i.e., symmetric around its center).</p>
 
-<pre>
-<b>Example 1:</b>
-Input: root = [1,2,2,3,4,4,3]
-    __1__
-   /     \
-  2       2
- / \     / \
-3   4   4   3
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-Output: true
-</pre>
+<ul>
+	<li>The number of nodes in the tree is in the range <code>[1, 1000]</code>.</li>
+	<li><code>-100 &lt;= Node.val &lt;= 100</code></li>
+</ul>
 
-<pre>
-<b>Example 2:</b>
-Input: root = [1,2,2,null,3,null,3]
-  __1
- /   \
-2     2
- \     \
-  3     3e
-
-Output: false
-</pre>
+<p>&nbsp;</p>
+<strong>Follow up:</strong> Could you solve it both recursively and iteratively?

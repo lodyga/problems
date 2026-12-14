@@ -95,7 +95,7 @@ class Solution:
 
 
 print(Solution().minDifference([5, 3, 2, 4]) == 0)
-print(Solution().minDifference([3, 100, 20]) == 0)
 print(Solution().minDifference([1, 5, 0, 10, 14]) == 1)
+print(Solution().minDifference([3, 100, 20]) == 0)
 print(Solution().minDifference([90, 35, 67, 53, 61]) == 6)
 print(Solution().minDifference([6, 6, 0, 1, 1, 4, 6]) == 2)

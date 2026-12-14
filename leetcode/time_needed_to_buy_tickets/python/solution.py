@@ -45,6 +45,6 @@ class Solution:
         return res
 
 
-print(Solution().timeRequiredToBuy([2, 2], 0) == 3)
 print(Solution().timeRequiredToBuy([2, 3, 2], 2) == 6)
 print(Solution().timeRequiredToBuy([5, 1, 1, 1], 0) == 8)
+print(Solution().timeRequiredToBuy([2, 2], 0) == 3)

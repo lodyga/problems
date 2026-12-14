@@ -1,37 +1,29 @@
 # Push Dominoes
 https://leetcode.com/problems/push-dominoes/
 
-<p>
-There are n dominoes in a line, and we place each domino vertically upright. In the beginning, we simultaneously push some of the dominoes either to the left or to the right.
+<p>There are <code>n</code> dominoes in a line, and we place each domino vertically upright. In the beginning, we simultaneously push some of the dominoes either to the left or to the right.</p>
 
-After each second, each domino that is falling to the left pushes the adjacent domino on the left. Similarly, the dominoes falling to the right push their adjacent dominoes standing on the right.
+<p>After each second, each domino that is falling to the left pushes the adjacent domino on the left. Similarly, the dominoes falling to the right push their adjacent dominoes standing on the right.</p>
 
-When a vertical domino has dominoes falling on it from both sides, it stays still due to the balance of the forces.
+<p>When a vertical domino has dominoes falling on it from both sides, it stays still due to the balance of the forces.</p>
 
-For the purposes of this question, we will consider that a falling domino expends no additional force to a falling or already fallen domino.
+<p>For the purposes of this question, we will consider that a falling domino expends no additional force to a falling or already fallen domino.</p>
 
-You are given a string dominoes representing the initial state where:
+<p>You are given a string <code>dominoes</code> representing the initial state where:</p>
 
-- dominoes[i] = 'L', if the ith domino has been pushed to the left,
-- dominoes[i] = 'R', if the ith domino has been pushed to the right, and
-- dominoes[i] = '.', if the ith domino has not been pushed.
+<ul>
+	<li><code>dominoes[i] = 'L'</code>, if the <code>i<sup>th</sup></code> domino has been pushed to the left,</li>
+	<li><code>dominoes[i] = 'R'</code>, if the <code>i<sup>th</sup></code> domino has been pushed to the right, and</li>
+	<li><code>dominoes[i] = '.'</code>, if the <code>i<sup>th</sup></code> domino has not been pushed.</li>
+</ul>
 
-Return a string representing the final state.
-</p>
+<p>Return <em>a string representing the final state</em>.</p>
 
-<pre>
-<b>Example 1:</b>
-Input: dominoes = "RR.L"
-Output: "RR.L"
-Explanation: The first domino expends no additional force on the second domino.
-</pre>
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-<pre>
-<b>Example 2:</b>
-Input: dominoes = ".L.R...LR..L.."
-Output: "LL.RR.LLRRLL.."
-</pre>
-
-<pre>
-<b>Example 3:</b>
-</pre>
+<ul>
+	<li><code>n == dominoes.length</code></li>
+	<li><code>1 &lt;= n &lt;= 10<sup>5</sup></code></li>
+	<li><code>dominoes[i]</code> is either <code>'L'</code>, <code>'R'</code>, or <code>'.'</code>.</li>
+</ul>

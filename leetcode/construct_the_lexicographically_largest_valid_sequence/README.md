@@ -1,29 +1,23 @@
 # Construct the Lexicographically Largest Valid Sequence
 https://leetcode.com/problems/construct-the-lexicographically-largest-valid-sequence/
 
-<p>
-Given an integer n, find a sequence with elements in the range [1, n] that satisfies all of the following:
+<p>Given an integer <code>n</code>, find a sequence with elements in the range <code>[1, n]</code> that satisfies all of the following:</p>
 
-- The integer 1 occurs once in the sequence.
-- Each integer between 2 and n occurs twice in the sequence.
-- For every integer i between 2 and n, the distance between the two occurrences of i is exactly i.
+<ul>
+	<li>The integer <code>1</code> occurs once in the sequence.</li>
+	<li>Each integer between <code>2</code> and <code>n</code> occurs twice in the sequence.</li>
+	<li>For every integer <code>i</code> between <code>2</code> and <code>n</code>, the <strong>distance</strong> between the two occurrences of <code>i</code> is exactly <code>i</code>.</li>
+</ul>
 
-The distance between two numbers on the sequence, a[i] and a[j], is the absolute difference of their indices, |j - i|.
+<p>The <strong>distance</strong> between two numbers on the sequence, <code>a[i]</code> and <code>a[j]</code>, is the absolute difference of their indices, <code>|j - i|</code>.</p>
 
-Return the lexicographically largest sequence. It is guaranteed that under the given constraints, there is always a solution.
+<p>Return <em>the <strong>lexicographically largest</strong> sequence</em><em>. It is guaranteed that under the given constraints, there is always a solution. </em></p>
 
-A sequence a is lexicographically larger than a sequence b (of the same length) if in the first position where a and b differ, sequence a has a number greater than the corresponding number in b. For example, [0,1,9,0] is lexicographically larger than [0,1,5,6] because the first position they differ is at the third number, and 9 is greater than 5.
-</p>
+<p>A sequence <code>a</code> is lexicographically larger than a sequence <code>b</code> (of the same length) if in the first position where <code>a</code> and <code>b</code> differ, sequence <code>a</code> has a number greater than the corresponding number in <code>b</code>. For example, <code>[0,1,9,0]</code> is lexicographically larger than <code>[0,1,5,6]</code> because the first position they differ is at the third number, and <code>9</code> is greater than <code>5</code>.</p>
 
-<pre>
-<b>Example 1:</b>
-Input: n = 3
-Output: [3,1,2,3,2]
-Explanation: [2,3,2,1,3] is also a valid sequence, but [3,1,2,3,2] is the lexicographically largest valid sequence.
-</pre>
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-<pre>
-<b>Example 2:</b>
-Input: n = 5
-Output: [5,3,1,4,3,5,2,4,2]
-</pre>
+<ul>
+	<li><code>1 &lt;= n &lt;= 20</code></li>
+</ul>

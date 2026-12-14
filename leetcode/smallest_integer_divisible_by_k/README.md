@@ -1,31 +1,15 @@
 # Smallest Integer Divisible by K
 https://leetcode.com/problems/smallest-integer-divisible-by-k/
 
-<p>
-Given a positive integer k, you need to find the length of the smallest positive integer n such that n is divisible by k, and n only contains the digit 1.
+<p>Given a positive integer <code>k</code>, you need to find the <strong>length</strong> of the <strong>smallest</strong> positive integer <code>n</code> such that <code>n</code> is divisible by <code>k</code>, and <code>n</code> only contains the digit <code>1</code>.</p>
 
-Return the length of n. If there is no such n, return -1.
+<p>Return <em>the <strong>length</strong> of </em><code>n</code>. If there is no such <code>n</code>, return -1.</p>
 
-Note: n may not fit in a 64-bit signed integer.
-</p>
+<p><strong>Note:</strong> <code>n</code> may not fit in a 64-bit signed integer.</p>
 
-<pre>
-<b>Example 1:</b>
-Input: k = 1
-Output: 1
-Explanation: The smallest answer is n = 1, which has length 1.
-</pre>
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-<pre>
-<b>Example 2:</b>
-Input: k = 2
-Output: -1
-Explanation: There is no such positive integer n divisible by 2.
-</pre>
-
-<pre>
-<b>Example 3:</b>
-Input: k = 3
-Output: 3
-Explanation: The smallest answer is n = 111, which has length 3.
-</pre>
+<ul>
+	<li><code>1 &lt;= k &lt;= 10<sup>5</sup></code></li>
+</ul>

@@ -65,7 +65,7 @@ class Solution:
         return max(prev_max_num - min_num, max_num - prev_min_num)
 
 
-print(Solution().maxDistance([[-10, -8, -8, -6, -4, 4], [-4, -3]]) == 8)
 print(Solution().maxDistance([[1, 2, 3], [4, 5], [1, 2, 3]]) == 4)
 print(Solution().maxDistance([[1], [1]]) == 0)
+print(Solution().maxDistance([[-10, -8, -8, -6, -4, 4], [-4, -3]]) == 8)
 print(Solution().maxDistance([[1, 4], [0, 5]]) == 4)

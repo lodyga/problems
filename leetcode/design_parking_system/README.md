@@ -1,27 +1,20 @@
 # Design Parking System
 https://leetcode.com/problems/design-parking-system/
 
-<p>
-Design a parking system for a parking lot. The parking lot has three kinds of parking spaces: big, medium, and small, with a fixed number of slots for each size.
+<p>Design a parking system for a parking lot. The parking lot has three kinds of parking spaces: big, medium, and small, with a fixed number of slots for each size.</p>
 
-Implement the ParkingSystem class:
+<p>Implement the <code>ParkingSystem</code> class:</p>
 
-- ParkingSystem(int big, int medium, int small) Initializes object of the ParkingSystem class. The number of slots for each parking space are given as part of the constructor.
-- bool addCar(int carType) Checks whether there is a parking space of carType for the car that wants to get into the parking lot. carType can be of three kinds: big, medium, or small, which are represented by 1, 2, and 3 respectively. A car can only park in a parking space of its carType. If there is no space available, return false, else park the car in that size space and return true.
-</p>
+<ul>
+	<li><code>ParkingSystem(int big, int medium, int small)</code> Initializes object of the <code>ParkingSystem</code> class. The number of slots for each parking space are given as part of the constructor.</li>
+	<li><code>bool addCar(int carType)</code> Checks whether there is a parking space of <code>carType</code> for the car that wants to get into the parking lot. <code>carType</code> can be of three kinds: big, medium, or small, which are represented by <code>1</code>, <code>2</code>, and <code>3</code> respectively. <strong>A car can only park in a parking space of its </strong><code>carType</code>. If there is no space available, return <code>false</code>, else park the car in that size space and return <code>true</code>.</li>
+</ul>
 
-<pre>
-<b>Example 1:</b>
-Input
-["ParkingSystem", "addCar", "addCar", "addCar", "addCar"]
-[[1, 1, 0], [1], [2], [3], [1]]
-Output
-[null, true, true, false, false]
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-Explanation
-ParkingSystem parkingSystem = new ParkingSystem(1, 1, 0);
-parkingSystem.addCar(1); // return true because there is 1 available slot for a big car
-parkingSystem.addCar(2); // return true because there is 1 available slot for a medium car
-parkingSystem.addCar(3); // return false because there is no available slot for a small car
-parkingSystem.addCar(1); // return false because there is no available slot for a big car. It is already occupied.
-</pre>
+<ul>
+	<li><code>0 &lt;= big, medium, small &lt;= 1000</code></li>
+	<li><code>carType</code> is <code>1</code>, <code>2</code>, or <code>3</code></li>
+	<li>At most <code>1000</code> calls will be made to <code>addCar</code></li>
+</ul>

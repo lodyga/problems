@@ -1,35 +1,17 @@
 # Isomorphic Strings
 https://leetcode.com/problems/isomorphic-strings/
 
-<p>
-Given two strings s and t, determine if they are isomorphic.
+<p>Given two strings <code>s</code> and <code>t</code>, <em>determine if they are isomorphic</em>.</p>
 
-Two strings s and t are isomorphic if the characters in s can be replaced to get t.
+<p>Two strings <code>s</code> and <code>t</code> are isomorphic if the characters in <code>s</code> can be replaced to get <code>t</code>.</p>
 
-All occurrences of a character must be replaced with another character while preserving the order of characters. No two characters may map to the same character, but a character may map to itself.
-<p>
+<p>All occurrences of a character must be replaced with another character while preserving the order of characters. No two characters may map to the same character, but a character may map to itself.</p>
 
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-<pre>
-<b>Example 1:</b>
-Input: s = "egg", t = "add"
-Output: true
-Explanation:
-The strings s and t can be made identical by:
-Mapping 'e' to 'a'.
-Mapping 'g' to 'd'.
-</pre>
-
-<pre>
-<b>Example 2:</b>
-Input: s = "foo", t = "bar"
-Output: false
-Explanation:
-The strings s and t can not be made identical as 'o' needs to be mapped to both 'a' and 'r'.
-</pre>
-
-<pre>
-<b>Example 3:</b>
-Input: s = "paper", t = "title"
-Output: true
-</pre>
+<ul>
+	<li><code>1 &lt;= s.length &lt;= 5 * 10<sup>4</sup></code></li>
+	<li><code>t.length == s.length</code></li>
+	<li><code>s</code> and <code>t</code> consist of any valid ascii character.</li>
+</ul>

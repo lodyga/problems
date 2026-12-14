@@ -144,14 +144,14 @@ class Solution:
         return res
 
 
+print(Solution().minFlipsMonoIncr("00110") == 1)
+print(Solution().minFlipsMonoIncr("010110") == 2)
+print(Solution().minFlipsMonoIncr("00011000") == 2)
 print(Solution().minFlipsMonoIncr("00") == 0)
 print(Solution().minFlipsMonoIncr("11") == 0)
 print(Solution().minFlipsMonoIncr("01") == 0)
 print(Solution().minFlipsMonoIncr("10") == 1)
 print(Solution().minFlipsMonoIncr("010") == 1)
 print(Solution().minFlipsMonoIncr("101") == 1)
-print(Solution().minFlipsMonoIncr("00110") == 1)
-print(Solution().minFlipsMonoIncr("010110") == 2)
-print(Solution().minFlipsMonoIncr("00011000") == 2)
 print(Solution().minFlipsMonoIncr("0101100011") == 3)
 print(Solution().minFlipsMonoIncr("10011111110010111011") == 5)

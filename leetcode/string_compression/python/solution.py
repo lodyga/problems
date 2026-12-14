@@ -30,11 +30,10 @@ class Solution:
             counter = 1
 
         chars.pop()
-        return chars
+        # return chars
         return left - 1
 
 
-print(Solution().compress(["a", "a", "b", "b", "c", "c", "c"]))
 print(Solution().compress(["a", "a", "b", "b", "c", "c", "c"]) == ["a", "2", "b", "2", "c", "3", "c"])
 print(Solution().compress(["a"]) == ["a"])
 print(Solution().compress(["a", "b", "b", "b", "b", "b", "b", "b", "b", "b", "b", "b", "b"]) == ["a", "b", "1", "2", "b", "b", "b", "b", "b", "b", "b", "b", "b"])

@@ -1,31 +1,16 @@
 # Flip String to Monotone Increasing
 https://leetcode.com/problems/flip-string-to-monotone-increasing/
 
-<p>
-A binary string is monotone increasing if it consists of some number of 0's (possibly none), followed by some number of 1's (also possibly none).
+<p>A binary string is monotone increasing if it consists of some number of <code>0</code>'s (possibly none), followed by some number of <code>1</code>'s (also possibly none).</p>
 
-You are given a binary string s. You can flip s[i] changing it from 0 to 1 or from 1 to 0.
+<p>You are given a binary string <code>s</code>. You can flip <code>s[i]</code> changing it from <code>0</code> to <code>1</code> or from <code>1</code> to <code>0</code>.</p>
 
-Return the minimum number of flips to make s monotone increasing.
-</p>
+<p>Return <em>the minimum number of flips to make </em><code>s</code><em> monotone increasing</em>.</p>
 
-<pre>
-<b>Example 1:</b>
-Input: s = "00110"
-Output: 1
-Explanation: We flip the last digit to get 00111.
-</pre>
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-<pre>
-<b>Example 2:</b>
-Input: s = "010110"
-Output: 2
-Explanation: We flip to get 011111, or alternatively 000111.
-</pre>
-
-<pre>
-<b>Example 3:</b>
-Input: s = "00011000"
-Output: 2
-Explanation: We flip to get 00000000.
-</pre>
+<ul>
+	<li><code>1 &lt;= s.length &lt;= 10<sup>5</sup></code></li>
+	<li><code>s[i]</code> is either <code>'0'</code> or <code>'1'</code>.</li>
+</ul>

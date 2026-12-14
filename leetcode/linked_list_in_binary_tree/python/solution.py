@@ -61,9 +61,9 @@ class Solution:
         )
 
 
-print(Solution().isSubPath(build_linked_list([1, 2]), build_tree([1, 2, 3])) == True)
-print(Solution().isSubPath(build_linked_list([2, 3]), build_tree([1, 2, 4, 3])) == True)
 print(Solution().isSubPath(build_linked_list([4, 2, 8]), build_tree([1, 4, 4, None, 2, 2, None, 1, None, 6, 8, None, None, None, None, 1, 3])) == True)
 print(Solution().isSubPath(build_linked_list([1, 4, 2, 6]), build_tree([1, 4, 4, None, 2, 2, None, 1, None, 6, 8, None, None, None, None, 1, 3])) == True)
 print(Solution().isSubPath(build_linked_list([1, 4, 2, 6, 8]), build_tree([1, 4, 4, None, 2, 2, None, 1, None, 6, 8, None, None, None, None, 1, 3])) == False)
+print(Solution().isSubPath(build_linked_list([1, 2]), build_tree([1, 2, 3])) == True)
+print(Solution().isSubPath(build_linked_list([2, 3]), build_tree([1, 2, 4, 3])) == True)
 print(Solution().isSubPath(build_linked_list([4, 2]), build_tree([4, 4, 4, 1, None, None, None, 2])) == False)

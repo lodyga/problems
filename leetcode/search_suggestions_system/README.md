@@ -1,26 +1,21 @@
 # Search Suggestions System
 https://leetcode.com/problems/search-suggestions-system/
 
-<p>
-You are given an array of strings products and a string searchWord.
+<p>You are given an array of strings <code>products</code> and a string <code>searchWord</code>.</p>
 
-Design a system that suggests at most three product names from products after each character of searchWord is typed. Suggested products should have common prefix with searchWord. If there are more than three products with a common prefix return the three lexicographically minimums products.
+<p>Design a system that suggests at most three product names from <code>products</code> after each character of <code>searchWord</code> is typed. Suggested products should have common prefix with <code>searchWord</code>. If there are more than three products with a common prefix return the three lexicographically minimums products.</p>
 
-Return a list of lists of the suggested products after each character of searchWord is typed.
-</p>
+<p>Return <em>a list of lists of the suggested products after each character of </em><code>searchWord</code><em> is typed</em>.</p>
 
-<pre>
-<b>Example 1:</b>
-Input: products = ["mobile","mouse","moneypot","monitor","mousepad"], searchWord = "mouse"
-Output: [["mobile","moneypot","monitor"],["mobile","moneypot","monitor"],["mouse","mousepad"],["mouse","mousepad"],["mouse","mousepad"]]
-Explanation: products sorted lexicographically = ["mobile","moneypot","monitor","mouse","mousepad"].
-After typing m and mo all products match and we show user ["mobile","moneypot","monitor"].
-After typing mou, mous and mouse the system suggests ["mouse","mousepad"].
-</pre>
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-<pre>
-<b>Example 2:</b>
-Input: products = ["havana"], searchWord = "havana"
-Output: [["havana"],["havana"],["havana"],["havana"],["havana"],["havana"]]
-Explanation: The only word "havana" will be always suggested while typing the search word.
-</pre>
+<ul>
+	<li><code>1 &lt;= products.length &lt;= 1000</code></li>
+	<li><code>1 &lt;= products[i].length &lt;= 3000</code></li>
+	<li><code>1 &lt;= sum(products[i].length) &lt;= 2 * 10<sup>4</sup></code></li>
+	<li>All the strings of <code>products</code> are <strong>unique</strong>.</li>
+	<li><code>products[i]</code> consists of lowercase English letters.</li>
+	<li><code>1 &lt;= searchWord.length &lt;= 1000</code></li>
+	<li><code>searchWord</code> consists of lowercase English letters.</li>
+</ul>

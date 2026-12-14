@@ -51,9 +51,9 @@ class Solution:
 
 
 print(Solution().countPrimes(10) == 4)
-print(Solution().countPrimes(20) == 8)
 print(Solution().countPrimes(0) == 0)
 print(Solution().countPrimes(1) == 0)
+print(Solution().countPrimes(20) == 8)
 print(Solution().countPrimes(2) == 0)
 print(Solution().countPrimes(3) == 1)
 print(Solution().countPrimes(19) == 7)

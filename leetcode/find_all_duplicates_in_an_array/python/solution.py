@@ -61,7 +61,6 @@ class Solution:
         return res
 
 
-print(sorted(Solution().findDuplicates([4, 3, 2, 7, 8, 2, 3, 1])) , sorted([2, 3]))
 print(sorted(Solution().findDuplicates([4, 3, 2, 7, 8, 2, 3, 1])) == sorted([2, 3]))
 print(sorted(Solution().findDuplicates([1, 1, 2])) == sorted([1]))
 print(sorted(Solution().findDuplicates([1])) == sorted([]))

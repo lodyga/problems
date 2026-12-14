@@ -99,14 +99,14 @@ class Solution:
         return " ".join(w for w in res[::-1] if w != "")
 
 
+print(Solution().numberToWords(123) == "One Hundred Twenty Three")
+print(Solution().numberToWords(12_345) == "Twelve Thousand Three Hundred Forty Five")
+print(Solution().numberToWords(1_234_567) == "One Million Two Hundred Thirty Four Thousand Five Hundred Sixty Seven")
 print(Solution().numberToWords(0) == "Zero")
 print(Solution().numberToWords(10) == "Ten")
 print(Solution().numberToWords(20) == "Twenty")
 print(Solution().numberToWords(21) == "Twenty One")
 print(Solution().numberToWords(111) == "One Hundred Eleven")
-print(Solution().numberToWords(123) == "One Hundred Twenty Three")
-print(Solution().numberToWords(12_345) == "Twelve Thousand Three Hundred Forty Five")
-print(Solution().numberToWords(1_234_567) == "One Million Two Hundred Thirty Four Thousand Five Hundred Sixty Seven")
 print(Solution().numberToWords(1_234_567_891) == "One Billion Two Hundred Thirty Four Million Five Hundred Sixty Seven Thousand Eight Hundred Ninety One")
 print(Solution().numberToWords(100) == "One Hundred")
 print(Solution().numberToWords(1000) == "One Thousand")

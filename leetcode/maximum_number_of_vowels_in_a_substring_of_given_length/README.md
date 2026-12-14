@@ -1,29 +1,15 @@
 # Maximum Number of Vowels in a Substring of Given Length
 https://leetcode.com/problems/maximum-number-of-vowels-in-a-substring-of-given-length/
 
-<p>
-Given a string s and an integer k, return the maximum number of vowel letters in any substring of s with length k.
+<p>Given a string <code>s</code> and an integer <code>k</code>, return <em>the maximum number of vowel letters in any substring of </em><code>s</code><em> with length </em><code>k</code>.</p>
 
-Vowel letters in English are 'a', 'e', 'i', 'o', and 'u'.
-</p>
+<p><strong>Vowel letters</strong> in English are <code>'a'</code>, <code>'e'</code>, <code>'i'</code>, <code>'o'</code>, and <code>'u'</code>.</p>
 
-<pre>
-<b>Example 1:</b>
-Input: s = "abciiidef", k = 3
-Output: 3
-Explanation: The substring "iii" contains 3 vowel letters.
-</pre>
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-<pre>
-<b>Example 2:</b>
-Input: s = "aeiou", k = 2
-Output: 2
-Explanation: Any substring of length 2 contains 2 vowels.
-</pre>
-
-<pre>
-<b>Example 3:</b>
-Input: s = "leetcode", k = 3
-Output: 2
-Explanation: "lee", "eet" and "ode" contain 2 vowels.
-</pre>
+<ul>
+	<li><code>1 &lt;= s.length &lt;= 10<sup>5</sup></code></li>
+	<li><code>s</code> consists of lowercase English letters.</li>
+	<li><code>1 &lt;= k &lt;= s.length</code></li>
+</ul>

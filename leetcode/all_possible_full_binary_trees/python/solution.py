@@ -43,6 +43,6 @@ class Solution:
         return backtrack(n)
 
 
-print([get_tree_values(root) for root in Solution().allPossibleFBT(1)] == [[0]])
-print([get_tree_values(root) for root in Solution().allPossibleFBT(3)] == [[0, 0, 0]])
 print([get_tree_values(root) for root in Solution().allPossibleFBT(7)] == [[0, 0, 0, None, None, 0, 0, None, None, 0, 0], [0, 0, 0, None, None, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, None, None, None, None, 0, 0], [0, 0, 0, 0, 0, None, None, 0, 0]])
+print([get_tree_values(root) for root in Solution().allPossibleFBT(3)] == [[0, 0, 0]])
+print([get_tree_values(root) for root in Solution().allPossibleFBT(1)] == [[0]])

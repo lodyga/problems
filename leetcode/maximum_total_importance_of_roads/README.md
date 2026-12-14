@@ -1,35 +1,50 @@
 # Maximum Total Importance of Roads
 https://leetcode.com/problems/maximum-total-importance-of-roads/
 
-You are given an integer n denoting the number of cities in a country. The cities are numbered from 0 to n - 1.
+<p>You are given an integer <code>n</code> denoting the number of cities in a country. The cities are numbered from <code>0</code> to <code>n - 1</code>.</p>
 
-You are also given a 2D integer array roads where roads[i] = [ai, bi] denotes that there exists a bidirectional road connecting cities ai and bi.
+<p>You are also given a 2D integer array <code>roads</code> where <code>roads[i] = [a<sub>i</sub>, b<sub>i</sub>]</code> denotes that there exists a <strong>bidirectional</strong> road connecting cities <code>a<sub>i</sub></code> and <code>b<sub>i</sub></code>.</p>
 
-You need to assign each city with an integer value from 1 to n, where each value can only be used once. The importance of a road is then defined as the sum of the values of the two cities it connects.
+<p>You need to assign each city with an integer value from <code>1</code> to <code>n</code>, where each value can only be used <strong>once</strong>. The <strong>importance</strong> of a road is then defined as the <strong>sum</strong> of the values of the two cities it connects.</p>
 
-Return the maximum total importance of all roads possible after assigning the values optimally.
+<p>Return <em>the <strong>maximum total importance</strong> of all roads possible after assigning the values optimally.</em></p>
 
-
-<b>Example 1:</b>\
-Input: n = 5, roads = [[0,1],[1,2],[2,3],[0,2],[1,3],[2,4]]\
-Output: 43\
-Explanation: The figure above shows the country and the assigned values of [2,4,5,3,1].
+<p>&nbsp;</p>
+<p><span class="float-right -my-0.5 ml-2 inline-flex select-none items-center" data-example-lang-controls=""><span role="group" class="inline-flex h-6 items-center rounded-sd-md bg-sd-muted p-0.5" data-example-lang-toggle=""><button type="button" aria-pressed="true" class="h-5 max-w-[10rem] truncate whitespace-nowrap rounded-sd-sm border px-2 text-xs font-normal leading-none border-sd-border bg-sd-background text-sd-foreground">Original</button><button type="button" aria-pressed="false" class="h-5 max-w-[10rem] truncate whitespace-nowrap rounded-sd-sm border px-2 text-xs font-normal leading-none border-transparent text-sd-muted-foreground hover:text-sd-foreground">C++</button></span></span><strong class="example">Example 1:</strong></p>
+<img alt="" style="width: 290px; height: 215px;" src="https://assets.leetcode.com/uploads/2022/04/07/ex1drawio.png">
+<pre><strong>Input:</strong> n = 5, roads = [[0,1],[1,2],[2,3],[0,2],[1,3],[2,4]]
+<strong>Output:</strong> 43
+<strong>Explanation:</strong> The figure above shows the country and the assigned values of [2,4,5,3,1].
 - The road (0,1) has an importance of 2 + 4 = 6.
 - The road (1,2) has an importance of 4 + 5 = 9.
 - The road (2,3) has an importance of 5 + 3 = 8.
 - The road (0,2) has an importance of 2 + 5 = 7.
 - The road (1,3) has an importance of 4 + 3 = 7.
 - The road (2,4) has an importance of 5 + 1 = 6.
-
 The total importance of all roads is 6 + 9 + 8 + 7 + 7 + 6 = 43.
 It can be shown that we cannot obtain a greater total importance than 43.
+</pre>
 
-<b>Example 2:</b>\
-Input: n = 5, roads = [[0,3],[2,4],[1,3]]\
-Output: 20\
-Explanation: The figure above shows the country and the assigned values of [4,3,2,5,1].
+<p><strong class="example">Example 2:</strong></p>
+<img alt="" style="width: 281px; height: 151px;" src="https://assets.leetcode.com/uploads/2022/04/07/ex2drawio.png">
+<pre><strong>Input:</strong> n = 5, roads = [[0,3],[2,4],[1,3]]
+<strong>Output:</strong> 20
+<strong>Explanation:</strong> The figure above shows the country and the assigned values of [4,3,2,5,1].
 - The road (0,3) has an importance of 4 + 5 = 9.
 - The road (2,4) has an importance of 2 + 1 = 3.
 - The road (1,3) has an importance of 3 + 5 = 8.
 The total importance of all roads is 9 + 3 + 8 = 20.
 It can be shown that we cannot obtain a greater total importance than 20.
+</pre>
+
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
+
+<ul>
+	<li><code>2 &lt;= n &lt;= 5 * 10<sup>4</sup></code></li>
+	<li><code>1 &lt;= roads.length &lt;= 5 * 10<sup>4</sup></code></li>
+	<li><code>roads[i].length == 2</code></li>
+	<li><code>0 &lt;= a<sub>i</sub>, b<sub>i</sub> &lt;= n - 1</code></li>
+	<li><code>a<sub>i</sub> != b<sub>i</sub></code></li>
+	<li>There are no duplicate roads.</li>
+</ul>

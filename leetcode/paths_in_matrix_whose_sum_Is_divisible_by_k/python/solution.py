@@ -71,5 +71,5 @@ class Solution:
 
 print(Solution().numberOfPaths([[5, 2, 4], [3, 0, 5], [0, 7, 2]], 3) == 2)
 print(Solution().numberOfPaths([[0, 0]], 5) == 1)
-print(Solution().numberOfPaths([[0]], 1) == 1)
 print(Solution().numberOfPaths([[7, 3, 4, 9], [2, 3, 6, 2], [2, 3, 7, 0]], 1) == 10)
+print(Solution().numberOfPaths([[0]], 1) == 1)

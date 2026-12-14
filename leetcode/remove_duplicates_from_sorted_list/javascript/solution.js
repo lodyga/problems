@@ -28,7 +28,8 @@ class Solution {
       while (node && node.next) {
          if (node.next.val === node.val) {
             node.next = node.next.next;
-         } else {
+         }
+         else {
             node = node.next;
          }
       }

@@ -45,9 +45,9 @@ class Solution:
         return counter
 
 
-print(Solution().countPairs(build_tree([1]), 1) == 0)
-print(Solution().countPairs(build_tree([1, 2, 3]), 2) == 1)
-print(Solution().countPairs(build_tree([1, 2]), 1) == 0)
 print(Solution().countPairs(build_tree([1, 2, 3, None, 4]), 3) == 1)
 print(Solution().countPairs(build_tree([1, 2, 3, 4, 5, 6, 7]), 3) == 2)
 print(Solution().countPairs(build_tree([7, 1, 4, 6, None, 5, 3, None, None, None, None, None, 2]), 3) == 1)
+print(Solution().countPairs(build_tree([1]), 1) == 0)
+print(Solution().countPairs(build_tree([1, 2, 3]), 2) == 1)
+print(Solution().countPairs(build_tree([1, 2]), 1) == 0)

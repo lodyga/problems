@@ -1,35 +1,24 @@
 # Word Subsets
 https://leetcode.com/problems/word-subsets/
 
-<p>
-You are given two string arrays words1 and words2.
+<p>You are given two string arrays <code>words1</code> and <code>words2</code>.</p>
 
-A string b is a subset of string a if every letter in b occurs in a including multiplicity.
+<p>A string <code>b</code> is a <strong>subset</strong> of string <code>a</code> if every letter in <code>b</code> occurs in <code>a</code> including multiplicity.</p>
 
-- For example, "wrr" is a subset of "warrior" but is not a subset of "world".
+<ul>
+	<li>For example, <code>"wrr"</code> is a subset of <code>"warrior"</code> but is not a subset of <code>"world"</code>.</li>
+</ul>
 
-A string a from words1 is universal if for every string b in words2, b is a subset of a.
+<p>A string <code>a</code> from <code>words1</code> is <strong>universal</strong> if for every string <code>b</code> in <code>words2</code>, <code>b</code> is a subset of <code>a</code>.</p>
 
-Return an array of all the universal strings in words1. You may return the answer in any order.
-</p>
+<p>Return an array of all the <strong>universal</strong> strings in <code>words1</code>. You may return the answer in <strong>any order</strong>.</p>
 
-<pre>
-<b>Example 1:</b>
-Input: words1 = ["amazon","apple","facebook","google","leetcode"], words2 = ["e","o"]
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-Output: ["facebook","google","leetcode"]
-</pre>
-
-<pre>
-<b>Example 2:</b>
-Input: words1 = ["amazon","apple","facebook","google","leetcode"], words2 = ["lc","eo"]
-
-Output: ["leetcode"]
-</pre>
-
-<pre>
-<b>Example 3:</b>
-Input: words1 = ["acaac","cccbb","aacbb","caacc","bcbbb"], words2 = ["c","cc","b"]
-
-Output: ["cccbb"]
-</pre>
+<ul>
+	<li><code>1 &lt;= words1.length, words2.length &lt;= 10<sup>4</sup></code></li>
+	<li><code>1 &lt;= words1[i].length, words2[i].length &lt;= 10</code></li>
+	<li><code>words1[i]</code> and <code>words2[i]</code> consist only of lowercase English letters.</li>
+	<li>All the strings of <code>words1</code> are <strong>unique</strong>.</li>
+</ul>

@@ -71,8 +71,8 @@ class Solution:
         return False
 
 
+print(Solution().checkSubarraySum([23, 2, 4, 6, 7], 6) == True)
 print(Solution().checkSubarraySum([23, 2, 6, 4, 7], 6) == True)
 print(Solution().checkSubarraySum([23, 2, 6, 4, 7], 13) == False)
 print(Solution().checkSubarraySum([0], 1) == False)
-print(Solution().checkSubarraySum([23, 2, 4, 6, 6], 7) == True)
 print(Solution().checkSubarraySum([24], 6) == False)

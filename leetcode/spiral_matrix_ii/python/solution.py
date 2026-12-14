@@ -1,5 +1,5 @@
 class Solution:
-    def generateMatrix(self, N: int) -> list[list[int]]:
+    def generateMatrix(self, n: int) -> list[list[int]]:
         """
         Time complexity: O(n2)
         Auxiliary space complexity: O(1)
@@ -47,5 +47,5 @@ class Solution:
 
 
 print(Solution().generateMatrix(3) == [[1, 2, 3], [8, 9, 4], [7, 6, 5]])
-print(Solution().generateMatrix(4) == [[1, 2, 3, 4], [12, 13, 14, 5], [11, 16, 15, 6], [10, 9, 8, 7]])
 print(Solution().generateMatrix(1) == [[1]])
+print(Solution().generateMatrix(4) == [[1, 2, 3, 4], [12, 13, 14, 5], [11, 16, 15, 6], [10, 9, 8, 7]])

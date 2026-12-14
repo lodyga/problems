@@ -1,59 +1,20 @@
 # Minimum Number of Pushes to Type Word II
 https://leetcode.com/problems/minimum-number-of-pushes-to-type-word-ii/
 
-<p>
-You are given a string word containing lowercase English letters.
+<p>You are given a string <code>word</code> containing lowercase English letters.</p>
 
-Telephone keypads have keys mapped with distinct collections of lowercase English letters, which can be used to form words by pushing them. For example, the key 2 is mapped with ["a","b","c"], we need to push the key one time to type "a", two times to type "b", and three times to type "c" .
+<p>Telephone keypads have keys mapped with <strong>distinct</strong> collections of lowercase English letters, which can be used to form words by pushing them. For example, the key <code>2</code> is mapped with <code>["a","b","c"]</code>, we need to push the key one time to type <code>"a"</code>, two times to type <code>"b"</code>, and three times to type <code>"c"</code> <em>.</em></p>
 
-It is allowed to remap the keys numbered 2 to 9 to distinct collections of letters. The keys can be remapped to any amount of letters, but each letter must be mapped to exactly one key. You need to find the minimum number of times the keys will be pushed to type the string word.
+<p>It is allowed to remap the keys numbered <code>2</code> to <code>9</code> to <strong>distinct</strong> collections of letters. The keys can be remapped to <strong>any</strong> amount of letters, but each letter <strong>must</strong> be mapped to <strong>exactly</strong> one key. You need to find the <strong>minimum</strong> number of times the keys will be pushed to type the string <code>word</code>.</p>
 
-Return the minimum number of pushes needed to type word after remapping the keys.
+<p>Return <em>the <strong>minimum</strong> number of pushes needed to type </em><code>word</code> <em>after remapping the keys</em>.</p>
 
-An example mapping of letters to keys on a telephone keypad is given below. Note that 1, *, #, and 0 do not map to any letters.
-</p>
+<p>An example mapping of letters to keys on a telephone keypad is given below. Note that <code>1</code>, <code>*</code>, <code>#</code>, and <code>0</code> do <strong>not</strong> map to any letters.</p>
 
-<pre>
-<b>Example 1:</b>
-Input: word = "abcde"
-Output: 5
-Explanation: The remapped keypad given in the image provides the minimum cost.
-"a" -> one push on key 2
-"b" -> one push on key 3
-"c" -> one push on key 4
-"d" -> one push on key 5
-"e" -> one push on key 6
-Total cost is 1 + 1 + 1 + 1 + 1 = 5.
-It can be shown that no other mapping can provide a lower cost.
-</pre>
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-<pre>
-<b>Example 2:</b>
-Input: word = "xyzxyzxyzxyz"
-Output: 12
-Explanation: The remapped keypad given in the image provides the minimum cost.
-"x" -> one push on key 2
-"y" -> one push on key 3
-"z" -> one push on key 4
-Total cost is 1 * 4 + 1 * 4 + 1 * 4 = 12
-It can be shown that no other mapping can provide a lower cost.
-Note that the key 9 is not mapped to any letter: it is not necessary to map letters to every key, but to map all the letters.
-</pre>
-
-<pre>
-<b>Example 3:</b>
-Input: word = "aabbccddeeffgghhiiiiii"
-Output: 24
-Explanation: The remapped keypad given in the image provides the minimum cost.
-"a" -> one push on key 2
-"b" -> one push on key 3
-"c" -> one push on key 4
-"d" -> one push on key 5
-"e" -> one push on key 6
-"f" -> one push on key 7
-"g" -> one push on key 8
-"h" -> two pushes on key 9
-"i" -> one push on key 9
-Total cost is 1 * 2 + 1 * 2 + 1 * 2 + 1 * 2 + 1 * 2 + 1 * 2 + 1 * 2 + 2 * 2 + 6 * 1 = 24.
-It can be shown that no other mapping can provide a lower cost.
-</pre>
+<ul>
+	<li><code>1 &lt;= word.length &lt;= 10<sup>5</sup></code></li>
+	<li><code>word</code> consists of lowercase English letters.</li>
+</ul>

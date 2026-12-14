@@ -1,24 +1,17 @@
 # Maximum Candies Allocated to K Children
 https://leetcode.com/problems/maximum-candies-allocated-to-k-children/
 
-<p>
-You are given a 0-indexed integer array candies. Each element in the array denotes a pile of candies of size candies[i]. You can divide each pile into any number of sub piles, but you cannot merge two piles together.
+<p>You are given a <strong>0-indexed</strong> integer array <code>candies</code>. Each element in the array denotes a pile of candies of size <code>candies[i]</code>. You can divide each pile into any number of <strong>sub piles</strong>, but you <strong>cannot</strong> merge two piles together.</p>
 
-You are also given an integer k. You should allocate piles of candies to k children such that each child gets the same number of candies. Each child can be allocated candies from only one pile of candies and some piles of candies may go unused.
+<p>You are also given an integer <code>k</code>. You should allocate piles of candies to <code>k</code> children such that each child gets the <strong>same</strong> number of candies. Each child can be allocated candies from <strong>only one</strong> pile of candies and some piles of candies may go unused.</p>
 
-Return the maximum number of candies each child can get.
-</p>
+<p>Return <em>the <strong>maximum number of candies</strong> each child can get.</em></p>
 
-<pre>
-<b>Example 1:</b>
-Input: candies = [5,8,6], k = 3
-Output: 5
-Explanation: We can divide candies[1] into 2 piles of size 5 and 3, and candies[2] into 2 piles of size 5 and 1. We now have five piles of candies of sizes 5, 5, 3, 5, and 1. We can allocate the 3 piles of size 5 to 3 children. It can be proven that each child cannot receive more than 5 candies.
-</pre>
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-<pre>
-<b>Example 2:</b>
-Input: candies = [2,5], k = 11
-Output: 0
-Explanation: There are 11 children but only 7 candies in total, so it is impossible to ensure each child receives at least one candy. Thus, each child gets no candy and the answer is 0.
-</pre>
+<ul>
+	<li><code>1 &lt;= candies.length &lt;= 10<sup>5</sup></code></li>
+	<li><code>1 &lt;= candies[i] &lt;= 10<sup>7</sup></code></li>
+	<li><code>1 &lt;= k &lt;= 10<sup>12</sup></code></li>
+</ul>

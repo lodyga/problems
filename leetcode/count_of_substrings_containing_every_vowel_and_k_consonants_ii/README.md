@@ -1,46 +1,15 @@
 # Count of Substrings Containing Every Vowel and K Consonants II
 https://leetcode.com/problems/count-of-substrings-containing-every-vowel-and-k-consonants-ii/
 
-<p>
-You are given a string word and a non-negative integer k.
+<p>You are given a string <code>word</code> and a <strong>non-negative</strong> integer <code>k</code>.</p>
 
-Return the total number of of word that contain every vowel ('a', 'e', 'i', 'o', and 'u') at least once and exactly k consonants.
-</p>
+<p>Return the total number of <span data-keyword="substring-nonempty" class=" cursor-pointer relative text-dark-blue-s text-sm"><button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="radix-_r_u_" data-state="closed" class="">substrings</button></span> of <code>word</code> that contain every vowel (<code>'a'</code>, <code>'e'</code>, <code>'i'</code>, <code>'o'</code>, and <code>'u'</code>) <strong>at least</strong> once and <strong>exactly</strong> <code>k</code> consonants.</p>
 
-<pre>
-<b>Example 1:</b>
-Input: word = "aeioqq", k = 1
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-Output: 0
-
-Explanation:
-
-There is no substring with every vowel.
-</pre>
-
-<pre>
-<b>Example 2:</b>
-Input: word = "aeiou", k = 0
-
-Output: 1
-
-Explanation:
-
-The only substring with every vowel and zero consonants is word[0..4], which is "aeiou".
-</pre>
-
-<pre>
-<b>Example 3:</b>
-Input: word = "ieaouqqieaouqq", k = 1
-
-Output: 3
-
-Explanation:
-
-The substrings with every vowel and one consonant are:
-
-    word[0..5], which is "ieaouq".
-    word[6..11], which is "qieaou".
-    word[7..12], which is "ieaouq".
-
-</pre>
+<ul>
+	<li><code>5 &lt;= word.length &lt;= 2 * 10<sup>5</sup></code></li>
+	<li><code>word</code> consists only of lowercase English letters.</li>
+	<li><code>0 &lt;= k &lt;= word.length - 5</code></li>
+</ul>

@@ -1,24 +1,14 @@
 # Maximal Square
 https://leetcode.com/problems/maximal-square/
 
-<p>
-Given an m x n binary matrix filled with 0's and 1's, find the largest square containing only 1's and return its area.
-</p>
+<p>Given an <code>m x n</code> binary <code>matrix</code> filled with <code>0</code>'s and <code>1</code>'s, <em>find the largest square containing only</em> <code>1</code>'s <em>and return its area</em>.</p>
 
-<pre>
-<b>Example 1:</b>
-Input: matrix = [["1","0","1","0","0"],["1","0","1","1","1"],["1","1","1","1","1"],["1","0","0","1","0"]]
-Output: 4
-</pre>
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-<pre>
-<b>Example 2:</b>
-Input: matrix = [["0","1"],["1","0"]]
-Output: 1
-</pre>
-
-<pre>
-<b>Example 3:</b>
-Input: matrix = [["0"]]
-Output: 0
-</pre>
+<ul>
+	<li><code>m == matrix.length</code></li>
+	<li><code>n == matrix[i].length</code></li>
+	<li><code>1 &lt;= m, n &lt;= 300</code></li>
+	<li><code>matrix[i][j]</code> is <code>'0'</code> or <code>'1'</code>.</li>
+</ul>

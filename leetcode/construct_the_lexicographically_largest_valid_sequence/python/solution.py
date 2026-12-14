@@ -53,10 +53,10 @@ class Solution:
         return res
 
 
+print(Solution().constructDistancedSequence(3) == [3, 1, 2, 3, 2])
+print(Solution().constructDistancedSequence(5) == [5, 3, 1, 4, 3, 5, 2, 4, 2])
 print(Solution().constructDistancedSequence(1) == [1])
 print(Solution().constructDistancedSequence(2) == [2, 1, 2])
 print(Solution().constructDistancedSequence(4) == [4, 2, 3, 2, 4, 3, 1])
 print(Solution().constructDistancedSequence(6) == [6, 4, 2, 5, 2, 4, 6, 3, 5, 1, 3])
-print(Solution().constructDistancedSequence(3) == [3, 1, 2, 3, 2])
-print(Solution().constructDistancedSequence(5) == [5, 3, 1, 4, 3, 5, 2, 4, 2])
 print(Solution().constructDistancedSequence(7) == [7, 5, 3, 6, 4, 3, 5, 7, 4, 6, 2, 1, 2])

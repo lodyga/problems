@@ -7,24 +7,23 @@ class Solution:
             DS: list
             A: backtracking
         """
-        N = len(text)
-        sentence = []
-        sentences = []
-
-        def backtrack(index):
-            if index == N:
-                return sentences.append(" ".join(sentence))
-            elif index > N:
+        def backtrack(idx: int) -> None:
+            if idx == n:
+                res.append(" ".join(sentence))
                 return
 
             for word in words:
-                if word == text[index: index + len(word)]:
+                if word == text[idx: idx + len(word)]:
                     sentence.append(word)
-                    backtrack(index + len(word))
+                    backtrack(idx + len(word))
                     sentence.pop()
 
+        n = len(text)
+        sentence = []
+        res = []
+
         backtrack(0)
-        return sentences
+        return res
 
 
 class Solution:
@@ -36,27 +35,25 @@ class Solution:
             DS: list
             A: backtracking
         """
-        N = len(text)
-        sentence = []
-        sentences = []
-        word_set = set(words)
+        def backtrack(start: int) -> None:
+            if start == n:
+                return res.append(" ".join(sentence))
 
-        def backtrack(start):
-            if start == N:
-                return sentences.append(" ".join(sentence))
-            elif start > N:
-                return
-
-            for end in range(start + 1, N + 1):
+            for end in range(start + 1, n + 1):
                 word = text[start: end]
-                
+
                 if word in word_set:
                     sentence.append(word)
                     backtrack(end)
                     sentence.pop()
 
+        n = len(text)
+        sentence = []
+        res = []
+        word_set = set(words)
+
         backtrack(0)
-        return sentences
+        return res
 
 
 class Solution:
@@ -68,39 +65,37 @@ class Solution:
             DS: list
             A: backtracking with memo
         """
-        N = len(text)
-        # sentence = []
-        word_set = set(words)
-        # sentences starting at index
-        memo = [-1] * N
-        memo.append([""])
-
-        def backtrack(start):
-            if start > N:
-                return
+        def backtrack(start: int) -> list[str]:
+            if start == n:
+                return [""]
             elif memo[start] != -1:
                 return memo[start]
 
-            sentences = []
-            for end in range(start + 1, N + 1):
+            res = []
+
+            for end in range(start + 1, n + 1):
                 word = text[start: end]
-                
+
                 if word not in word_set:
                     continue
-                
-                string = backtrack(end)
-                
-                if not string:
-                    continue
-                for substr in string:
+
+                strs = backtrack(end)
+
+                for substr in strs:
                     sentence = word
                     if substr:
                         sentence += " " + substr
-                    sentences.append(sentence)
-            
-            memo[start] = sentences
-            return sentences
-        
+                    res.append(sentence)
+
+            memo[start] = res
+            return res
+
+        n = len(text)
+        word_set = set(words)
+        # res starting at index
+        memo = [-1] * n
+        computed = [false] * n
+
         return backtrack(0)
 
 
@@ -121,7 +116,7 @@ class Trie:
                 node.letters[letter] = TrieNode()
             node = node.letters[letter]
         node.is_word = True
-    
+
     def has(self, word) -> bool:
         node = self.root
         for letter in word:
@@ -141,7 +136,7 @@ class Solution:
         """
         words = set(word_list)
         sentence = []
-        sentences = []
+        res = []
         word_length = 0
 
         word_trie = Trie()
@@ -149,22 +144,25 @@ class Solution:
             word_trie.add(word)
             word_length = max(word_length, len(word))
 
-        def dfs(index):
-            if index == len(text):
-                sentences.append(" ".join(sentence))
+        def dfs(idx):
+            if idx == len(text):
+                res.append(" ".join(sentence))
                 return
 
-            for right in range(index, min(len(text), index + word_length)):
-                word = text[index: right + 1]
+            for right in range(idx, min(len(text), idx + word_length)):
+                word = text[idx: right + 1]
                 if word_trie.has(word):
                     sentence.append(word)
-                    dfs(index + len(word))
+                    dfs(idx + len(word))
                     sentence.pop()
 
         dfs(0)
-        return sentences
+        return res
 
 
-print(sorted(Solution().wordBreak("catsanddog", ["cat", "cats", "and", "sand", "dog"])) == sorted(["cats and dog", "cat sand dog"]))
-print(sorted(Solution().wordBreak("pineapplepenapple", ["apple", "pen", "applepen", "pine", "pineapple"])) == sorted(["pine apple pen apple", "pineapple pen apple", "pine applepen apple"]))
-print(sorted(Solution().wordBreak("catsandog", ["cats", "dog", "sand", "and", "cat"])) == sorted([]))
+print(sorted(Solution().wordBreak("catsanddog", [
+      "cat", "cats", "and", "sand", "dog"])) == sorted(["cats and dog", "cat sand dog"]))
+print(sorted(Solution().wordBreak("pineapplepenapple", ["apple", "pen", "applepen", "pine", "pineapple"])) == sorted(
+    ["pine apple pen apple", "pineapple pen apple", "pine applepen apple"]))
+print(sorted(Solution().wordBreak("catsandog", [
+      "cats", "dog", "sand", "and", "cat"])) == sorted([]))

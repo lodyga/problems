@@ -1,31 +1,16 @@
 # Minimum Changes To Make Alternating Binary String
 https://leetcode.com/problems/minimum-changes-to-make-alternating-binary-string/
 
-<p>
-You are given a string s consisting only of the characters '0' and '1'. In one operation, you can change any '0' to '1' or vice versa.
+<p>You are given a string <code>s</code> consisting only of the characters <code>'0'</code> and <code>'1'</code>. In one operation, you can change any <code>'0'</code> to <code>'1'</code> or vice versa.</p>
 
-The string is called alternating if no two adjacent characters are equal. For example, the string "010" is alternating, while the string "0100" is not.
+<p>The string is called alternating if no two adjacent characters are equal. For example, the string <code>"010"</code> is alternating, while the string <code>"0100"</code> is not.</p>
 
-Return the minimum number of operations needed to make s alternating.
-</p>
+<p>Return <em>the <strong>minimum</strong> number of operations needed to make</em> <code>s</code> <em>alternating</em>.</p>
 
-<pre>
-<b>Example 1:</b>
-Input: s = "0100"
-Output: 1
-Explanation: If you change the last character to '1', s will be "0101", which is alternating.
-</pre>
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-<pre>
-<b>Example 2:</b>
-Input: s = "10"
-Output: 0
-Explanation: s is already alternating.
-</pre>
-
-<pre>
-<b>Example 3:</b>
-Input: s = "1111"
-Output: 2
-Explanation: You need two operations to reach "0101" or "1010".
-</pre>
+<ul>
+	<li><code>1 &lt;= s.length &lt;= 10<sup>4</sup></code></li>
+	<li><code>s[i]</code> is either <code>'0'</code> or <code>'1'</code>.</li>
+</ul>

@@ -1,37 +1,21 @@
 # Minimum Number of Days to Eat N Oranges
 https://leetcode.com/problems/minimum-number-of-days-to-eat-n-oranges/
 
-<p>
-There are n oranges in the kitchen and you decided to eat some of these oranges every day as follows:
+<p>There are <code>n</code> oranges in the kitchen and you decided to eat some of these oranges every day as follows:</p>
 
-- Eat one orange.
-- If the number of remaining oranges n is divisible by 2 then you can eat n / 2 oranges.
-- If the number of remaining oranges n is divisible by 3 then you can eat 2 * (n / 3) oranges.
+<ul>
+	<li>Eat one orange.</li>
+	<li>If the number of remaining oranges <code>n</code> is divisible by <code>2</code> then you can eat <code>n / 2</code> oranges.</li>
+	<li>If the number of remaining oranges <code>n</code> is divisible by <code>3</code> then you can eat <code>2 * (n / 3)</code> oranges.</li>
+</ul>
 
-You can only choose one of the actions per day.
+<p>You can only choose one of the actions per day.</p>
 
-Given the integer n, return the minimum number of days to eat n oranges.
-</p>
+<p>Given the integer <code>n</code>, return <em>the minimum number of days to eat</em> <code>n</code> <em>oranges</em>.</p>
 
-<pre>
-<b>Example 1:</b>
-Input: n = 10
-Output: 4
-Explanation: You have 10 oranges.
-Day 1: Eat 1 orange,  10 - 1 = 9.  
-Day 2: Eat 6 oranges, 9 - 2*(9/3) = 9 - 6 = 3. (Since 9 is divisible by 3)
-Day 3: Eat 2 oranges, 3 - 2*(3/3) = 3 - 2 = 1. 
-Day 4: Eat the last orange  1 - 1  = 0.
-You need at least 4 days to eat the 10 oranges.
-</pre>
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-<pre>
-<b>Example 2:</b>
-Input: n = 6
-Output: 3
-Explanation: You have 6 oranges.
-Day 1: Eat 3 oranges, 6 - 6/2 = 6 - 3 = 3. (Since 6 is divisible by 2).
-Day 2: Eat 2 oranges, 3 - 2*(3/3) = 3 - 2 = 1. (Since 3 is divisible by 3)
-Day 3: Eat the last orange  1 - 1  = 0.
-You need at least 3 days to eat the 6 oranges.
-</pre>
+<ul>
+	<li><code>1 &lt;= n &lt;= 2 * 10<sup>9</sup></code></li>
+</ul>

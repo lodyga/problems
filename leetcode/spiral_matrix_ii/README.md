@@ -1,18 +1,11 @@
 # Spiral Matrix II
 https://leetcode.com/problems/spiral-matrix-ii/
 
-<p>
-Given a positive integer n, generate an n x n matrix filled with elements from 1 to n2 in spiral order.
-</p>
+<p>Given a positive integer <code>n</code>, generate an <code>n x n</code> <code>matrix</code> filled with elements from <code>1</code> to <code>n<sup>2</sup></code> in spiral order.</p>
 
-<pre>
-<b>Example 1:</b>
-Input: n = 3
-Output: [[1,2,3],[8,9,4],[7,6,5]]
-</pre>
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-<pre>
-<b>Example 1:</b>
-Input: n = 1
-Output: [[1]]
-</pre>
+<ul>
+	<li><code>1 &lt;= n &lt;= 20</code></li>
+</ul>

@@ -1,27 +1,15 @@
 # Shuffle the Array
 https://leetcode.com/problems/shuffle-the-array/
 
-<p>
-Given the array nums consisting of 2n elements in the form [x1,x2,...,xn,y1,y2,...,yn].
+<p>Given the array <code>nums</code> consisting of <code>2n</code> elements in the form <code>[x<sub>1</sub>,x<sub>2</sub>,...,x<sub>n</sub>,y<sub>1</sub>,y<sub>2</sub>,...,y<sub>n</sub>]</code>.</p>
 
-Return the array in the form [x1,y1,x2,y2,...,xn,yn].
-</p>
+<p><em>Return the array in the form</em> <code>[x<sub>1</sub>,y<sub>1</sub>,x<sub>2</sub>,y<sub>2</sub>,...,x<sub>n</sub>,y<sub>n</sub>]</code>.</p>
 
-<pre>
-<b>Example 1:</b>
-Input: nums = [2,5,1,3,4,7], n = 3
-Output: [2,3,5,4,1,7] 
-Explanation: Since x1=2, x2=5, x3=1, y1=3, y2=4, y3=7 then the answer is [2,3,5,4,1,7].
-</pre>
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-<pre>
-<b>Example 2:</b>
-Input: nums = [1,2,3,4,4,3,2,1], n = 4
-Output: [1,4,2,3,3,2,4,1]
-</pre>
-
-<pre>
-<b>Example 3:</b>
-Input: nums = [1,1,2,2], n = 2
-Output: [1,2,1,2]
-</pre>
+<ul>
+	<li><code>1 &lt;= n &lt;= 500</code></li>
+	<li><code>nums.length == 2n</code></li>
+	<li><code>1 &lt;= nums[i] &lt;= 10^3</code></li>
+</ul>

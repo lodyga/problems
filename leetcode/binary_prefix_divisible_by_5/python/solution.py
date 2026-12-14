@@ -37,8 +37,8 @@ class Solution:
         return res
 
 
-print(Solution().prefixesDivBy5([1, 0, 1]) == [False, False, True])
 print(Solution().prefixesDivBy5([0, 1, 1]) == [True, False, False])
 print(Solution().prefixesDivBy5([1, 1, 1]) == [False, False, False])
+print(Solution().prefixesDivBy5([1, 0, 1]) == [False, False, True])
 print(Solution().prefixesDivBy5([0, 1, 1, 1, 1, 1]) == [True, False, False, False, True, False])
 print(Solution().prefixesDivBy5([1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 1, 0, 1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 0, 1, 1, 1, 1, 0, 1, 1, 0, 1, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, 0, 1, 1, 0, 0, 1, 1, 1]) == [False, False, True, True, True, True, True, True, True, True, True, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, True, True, False, False, False, True, True, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, True, True, True, False, False, False])

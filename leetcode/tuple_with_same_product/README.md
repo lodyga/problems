@@ -1,26 +1,13 @@
 # Tuple with Same Product
 https://leetcode.com/problems/tuple-with-same-product/
 
-<p>
-Given an array nums of distinct positive integers, return the number of tuples (a, b, c, d) such that a * b = c * d where a, b, c, and d are elements of nums, and a != b != c != d.
-</p>
+<p>Given an array <code>nums</code> of <strong>distinct</strong> positive integers, return <em>the number of tuples </em><code>(a, b, c, d)</code><em> such that </em><code>a * b = c * d</code><em> where </em><code>a</code><em>, </em><code>b</code><em>, </em><code>c</code><em>, and </em><code>d</code><em> are elements of </em><code>nums</code><em>, and </em><code>a != b != c != d</code><em>.</em></p>
 
-<pre>
-<b>Example 1:</b>
-Input: nums = [2,3,4,6]
-Output: 8
-Explanation: There are 8 valid tuples:
-(2,6,3,4) , (2,6,4,3) , (6,2,3,4) , (6,2,4,3)
-(3,4,2,6) , (4,3,2,6) , (3,4,6,2) , (4,3,6,2)
-</pre>
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-<pre>
-<b>Example 2:</b>
-Input: nums = [1,2,4,5,10]
-Output: 16
-Explanation: There are 16 valid tuples:
-(1,10,2,5) , (1,10,5,2) , (10,1,2,5) , (10,1,5,2)
-(2,5,1,10) , (2,5,10,1) , (5,2,1,10) , (5,2,10,1)
-(2,10,4,5) , (2,10,5,4) , (10,2,4,5) , (10,2,5,4)
-(4,5,2,10) , (4,5,10,2) , (5,4,2,10) , (5,4,10,2)
-</pre>
+<ul>
+	<li><code>1 &lt;= nums.length &lt;= 1000</code></li>
+	<li><code>1 &lt;= nums[i] &lt;= 10<sup>4</sup></code></li>
+	<li>All elements in <code>nums</code> are <strong>distinct</strong>.</li>
+</ul>

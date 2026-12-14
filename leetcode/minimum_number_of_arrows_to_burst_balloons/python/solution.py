@@ -33,7 +33,7 @@ class Solution:
         res = 1
         prev_end = points[0][1]
 
-d        for (start, end) in points:
+        for (start, end) in points:
             if start <= prev_end:
                 continue
 

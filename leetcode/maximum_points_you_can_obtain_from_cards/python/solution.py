@@ -32,7 +32,7 @@ class Solution:
         return num_sum - min_window
 
 
-print(Solution().maxScore([1, 2], 2) == 3)
 print(Solution().maxScore([1, 2, 3, 4, 5, 6, 1], 3) == 12)
 print(Solution().maxScore([2, 2, 2], 2) == 4)
 print(Solution().maxScore([9, 7, 7, 9, 7, 7, 9], 7) == 55)
+print(Solution().maxScore([1, 2], 2) == 3)

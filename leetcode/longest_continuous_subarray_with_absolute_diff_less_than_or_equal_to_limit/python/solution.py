@@ -40,8 +40,8 @@ class Solution:
 
 
 print(Solution().longestSubarray([8, 2, 4, 7], 4) == 2)
-print(Solution().longestSubarray([1, 5, 6, 7, 8, 10, 6, 5, 6], 4) == 5)
 print(Solution().longestSubarray([10, 1, 2, 4, 7, 2], 5) == 4)
 print(Solution().longestSubarray([4, 2, 2, 2, 4, 4, 2, 2], 0) == 3)
+print(Solution().longestSubarray([1, 5, 6, 7, 8, 10, 6, 5, 6], 4) == 5)
 print(Solution().longestSubarray([4, 10, 2, 6, 1], 10) == 5)
 print(Solution().longestSubarray([1, 8, 6, 10], 8) == 3)

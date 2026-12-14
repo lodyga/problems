@@ -1,22 +1,13 @@
 # Arranging Coins
 https://leetcode.com/problems/arranging-coins/
 
-<p>
-You have n coins and you want to build a staircase with these coins. The staircase consists of k rows where the ith row has exactly i coins. The last row of the staircase may be incomplete.
+<p>You have <code>n</code> coins and you want to build a staircase with these coins. The staircase consists of <code>k</code> rows where the <code>i<sup>th</sup></code> row has exactly <code>i</code> coins. The last row of the staircase <strong>may be</strong> incomplete.</p>
 
-Given the integer n, return the number of complete rows of the staircase you will build.
-</p>
+<p>Given the integer <code>n</code>, return <em>the number of <strong>complete rows</strong> of the staircase you will build</em>.</p>
 
-<pre>
-<b>Example 1:</b>
-Input: n = 5
-Output: 2
-Explanation: Because the 3rd row is incomplete, we return 2.
-</pre>
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-<pre>
-<b>Example 2:</b>
-Input: n = 8
-Output: 3
-Explanation: Because the 4th row is incomplete, we return 3.
-</pre>
+<ul>
+	<li><code>1 &lt;= n &lt;= 2<sup>31</sup> - 1</code></li>
+</ul>

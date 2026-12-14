@@ -50,9 +50,9 @@ class Solution:
 
 print(Solution().champagneTower(1, 1, 1) == 0)
 print(Solution().champagneTower(2, 1, 1) == 0.5)
+print(Solution().champagneTower(100000009, 33, 17) == 1)
 print(Solution().champagneTower(4, 2, 0) == 0.25)
 print(Solution().champagneTower(4, 2, 1) == 0.5)
-print(Solution().champagneTower(100000009, 33, 17) == 1)
 print(Solution().champagneTower(0, 0, 0) == 0)
 print(Solution().champagneTower(25, 6, 1) == 0.18750)
 

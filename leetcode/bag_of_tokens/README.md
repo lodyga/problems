@@ -1,48 +1,21 @@
 # Bag of Tokens
 https://leetcode.com/problems/bag-of-tokens/
 
-<p>
-You start with an initial power of power, an initial score of 0, and a bag of tokens given as an integer array tokens, where each tokens[i] denotes the value of tokeni.
+<p>You start with an initial <strong>power</strong> of <code>power</code>, an initial <strong>score</strong> of <code>0</code>, and a bag of tokens given as an integer array <code>tokens</code>, where each&nbsp;<code>tokens[i]</code> denotes the value of token<em><sub>i</sub></em>.</p>
 
-Your goal is to maximize the total score by strategically playing these tokens. In one move, you can play an unplayed token in one of the two ways (but not both for the same token):
+<p>Your goal is to <strong>maximize</strong> the total <strong>score</strong> by strategically playing these tokens. In one move, you can play an <strong>unplayed</strong> token in one of the two ways (but not both for the same token):</p>
 
-- Face-up: If your current power is at least tokens[i], you may play tokeni, losing tokens[i] power and gaining 1 score.
-- Face-down: If your current score is at least 1, you may play tokeni, gaining tokens[i] power and losing 1 score.
+<ul>
+	<li><strong>Face-up</strong>: If your current power is <strong>at least</strong> <code>tokens[i]</code>, you may play token<em><sub>i</sub></em>, losing <code>tokens[i]</code> power and gaining <code>1</code> score.</li>
+	<li><strong>Face-down</strong>: If your current score is <strong>at least</strong> <code>1</code>, you may play token<em><sub>i</sub></em>, gaining <code>tokens[i]</code> power and losing <code>1</code> score.</li>
+</ul>
 
-Return the maximum possible score you can achieve after playing any number of tokens.
-</p>
+<p>Return <em>the <strong>maximum</strong> possible score you can achieve after playing <strong>any</strong> number of tokens</em>.</p>
 
-<pre>
-<b>Example 1:</b>
-Input: tokens = [100], power = 50
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-Output: 0
-
-Explanation: Since your score is 0 initially, you cannot play the token face-down. You also cannot play it face-up since your power (50) is less than tokens[0] (100).
-</pre>
-
-<pre>
-<b>Example 2:</b>
-Input: tokens = [200,100], power = 150
-
-Output: 1
-
-Explanation: Play token1 (100) face-up, reducing your power to 50 and increasing your score to 1.
-
-There is no need to play token0, since you cannot play it face-up to add to your score. The maximum score achievable is 1.
-</pre>
-
-<pre>
-<b>Example 3:</b>
-Input: tokens = [100,200,300,400], power = 200
-
-Output: 2
-
-Explanation: Play the tokens in this order to get a score of 2:
-
-Play token0 (100) face-up, reducing power to 100 and increasing score to 1.
-Play token3 (400) face-down, increasing power to 500 and reducing score to 0.
-Play token1 (200) face-up, reducing power to 300 and increasing score to 1.
-Play token2 (300) face-up, reducing power to 0 and increasing score to 2.
-The maximum score achievable is 2.
-</pre>
+<ul>
+	<li><code>0 &lt;= tokens.length &lt;= 1000</code></li>
+	<li><code>0 &lt;= tokens[i], power &lt; 10<sup>4</sup></code></li>
+</ul>

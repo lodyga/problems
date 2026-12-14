@@ -1,23 +1,16 @@
 # Best Sightseeing Pair
 https://leetcode.com/problems/best-sightseeing-pair/
 
-<p>
-You are given an integer array values where values[i] represents the value of the ith sightseeing spot. Two sightseeing spots i and j have a distance j - i between them.
+<p>You are given an integer array <code>values</code> where values[i] represents the value of the <code>i<sup>th</sup></code> sightseeing spot. Two sightseeing spots <code>i</code> and <code>j</code> have a <strong>distance</strong> <code>j - i</code> between them.</p>
 
-The score of a pair (i < j) of sightseeing spots is values[i] + values[j] + i - j: the sum of the values of the sightseeing spots, minus the distance between them.
+<p>The score of a pair (<code>i &lt; j</code>) of sightseeing spots is <code>values[i] + values[j] + i - j</code>: the sum of the values of the sightseeing spots, minus the distance between them.</p>
 
-Return the maximum score of a pair of sightseeing spots.
-</p>
+<p>Return <em>the maximum score of a pair of sightseeing spots</em>.</p>
 
-<pre>
-<b>Example 1:</b>
-Input: values = [8,1,5,2,6]
-Output: 11
-Explanation: i = 0, j = 2, values[i] + values[j] + i - j = 8 + 5 + 0 - 2 = 11
-</pre>
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-<pre>
-<b>Example 2:</b>
-Input: values = [1,2]
-Output: 2
-</pre>
+<ul>
+	<li><code>2 &lt;= values.length &lt;= 5 * 10<sup>4</sup></code></li>
+	<li><code>1 &lt;= values[i] &lt;= 1000</code></li>
+</ul>

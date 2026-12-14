@@ -1,20 +1,9 @@
 # Largest Unique Number
 https://leetcode.doocs.org/en/lc/1133/
 
-<p>
-Given an integer array nums, return the largest integer that only occurs once. If no integer occurs once, return -1.
-</p>
+<p>Given an integer array <code>nums</code>, return <em>the largest integer that only occurs once</em>. If no integer occurs once, return <code>-1</code>.</p>
 
-<pre>
-<b>Example 1:</b>
-Input: nums = [5,7,3,9,4,9,8,3,1]
-Output: 8
-Explanation: The maximum integer in the array is 9 but it is repeated. The number 8 occurs only once, so it is the answer.
-</pre>
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-<pre>
-<b>Example 2:</b>
-Input: nums = [9,9,8,8]
-Output: -1
-Explanation: There is no number that occurs only once.
-</pre>
+<ul> <li><code>1 &lt;= nums.length &lt;= 2000</code></li> <li><code>0 &lt;= nums[i] &lt;= 1000</code></li> </ul>

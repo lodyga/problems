@@ -22,8 +22,8 @@ class Solution:
         return swaps
 
 
-print(Solution().minSwaps("[]") == 0)
 print(Solution().minSwaps("][][") == 1)
 print(Solution().minSwaps("]]][[[") == 2)
+print(Solution().minSwaps("[]") == 0)
 print(Solution().minSwaps("][[]][][[][]") == 1)
 print(Solution().minSwaps("[[[]]]][][]][[]]][[[") == 2)

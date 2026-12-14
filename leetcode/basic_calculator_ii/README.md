@@ -1,30 +1,21 @@
 # Basic Calculator II
 https://leetcode.com/problems/basic-calculator-ii/description/
 
-<p>
-Given a string s which represents an expression, evaluate this expression and return its value. 
+<p>Given a string <code>s</code> which represents an expression, <em>evaluate this expression and return its value</em>.&nbsp;</p>
 
-The integer division should truncate toward zero.
+<p>The integer division should truncate toward zero.</p>
 
-You may assume that the given expression is always valid. All intermediate results will be in the range of [-231, 231 - 1].
+<p>You may assume that the given expression is always valid. All intermediate results will be in the range of <code>[-2<sup>31</sup>, 2<sup>31</sup> - 1]</code>.</p>
 
-Note: You are not allowed to use any built-in function which evaluates strings as mathematical expressions, such as eval().
-</p>
+<p><strong>Note:</strong> You are not allowed to use any built-in function which evaluates strings as mathematical expressions, such as <code>eval()</code>.</p>
 
-<pre>
-<b>Example 1:</b>
-Input: s = "3+2*2"
-Output: 7
-</pre>
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-<pre>
-<b>Example 2:</b>
-Input: s = " 3/2 "
-Output: 1
-</pre>
-
-<pre>
-<b>Example 3:</b>
-Input: s = " 3+5 / 2 "
-Output: 5
-</pre>
+<ul>
+	<li><code>1 &lt;= s.length &lt;= 3 * 10<sup>5</sup></code></li>
+	<li><code>s</code> consists of integers and operators <code>('+', '-', '*', '/')</code> separated by some number of spaces.</li>
+	<li><code>s</code> represents a valid expression.</li>
+	<li>All the integers in the expression are non-negative integers in the range <code>[0, 2<sup>31</sup> - 1]</code>.</li>
+	<li>The answer is <strong>guaranteed</strong> to fit in a <strong>32-bit integer</strong>.</li>
+</ul>

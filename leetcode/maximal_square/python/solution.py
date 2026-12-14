@@ -56,11 +56,11 @@ class Solution:
         return max_side ** 2
 
 
-print(Solution().maximalSquare([["1", "1"]]) == 1)
-print(Solution().maximalSquare([["1", "1"], ["1", "1"]]) == 4)
 print(Solution().maximalSquare([["1", "0", "1", "0", "0"], ["1", "0", "1", "1", "1"], ["1", "1", "1", "1", "1"], ["1", "0", "0", "1", "0"]]) == 4)
 print(Solution().maximalSquare([["0", "1"], ["1", "0"]]) == 1)
 print(Solution().maximalSquare([["0"]]) == 0)
+print(Solution().maximalSquare([["1", "1"]]) == 1)
+print(Solution().maximalSquare([["1", "1"], ["1", "1"]]) == 4)
 print(Solution().maximalSquare([["1", "1", "1", "1", "0"], ["1", "1", "1", "1", "0"], ["1", "1", "1", "1", "1"], ["1", "1", "1", "1", "1"], ["0", "0", "1", "1", "1"]]) == 16)
 
 

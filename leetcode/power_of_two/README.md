@@ -1,28 +1,16 @@
 # Power of Two
 https://leetcode.com/problems/power-of-two/
 
-<p>
-Given an integer n, return true if it is a power of two. Otherwise, return false.
+<p>Given an integer <code>n</code>, return <em><code>true</code> if it is a power of two. Otherwise, return <code>false</code></em>.</p>
 
-An integer n is a power of two, if there exists an integer x such that n == 2x.
-</p>
+<p>An integer <code>n</code> is a power of two, if there exists an integer <code>x</code> such that <code>n == 2<sup>x</sup></code>.</p>
 
-<pre>
-<b>Example 1:</b>
-Input: n = 1
-Output: true
-Explanation: 20 = 1
-</pre>
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-<pre>
-<b>Example 2:</b>
-Input: n = 16
-Output: true
-Explanation: 24 = 16
-</pre>
+<ul>
+	<li><code>-2<sup>31</sup> &lt;= n &lt;= 2<sup>31</sup> - 1</code></li>
+</ul>
 
-<pre>
-<b>Example 3:</b>
-Input: n = 3
-Output: false
-</pre>
+<p>&nbsp;</p>
+<strong>Follow up:</strong> Could you solve it without loops/recursion?

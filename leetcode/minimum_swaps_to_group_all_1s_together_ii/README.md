@@ -1,41 +1,16 @@
 # Minimum Swaps to Group All 1's Together II
 https://leetcode.com/problems/minimum-swaps-to-group-all-1s-together-ii/
 
-<p>
-A swap is defined as taking two distinct positions in an array and swapping the values in them.
+<p>A <strong>swap</strong> is defined as taking two <strong>distinct</strong> positions in an array and swapping the values in them.</p>
 
-A circular array is defined as an array where we consider the first element and the last element to be adjacent.
+<p>A <strong>circular</strong> array is defined as an array where we consider the <strong>first</strong> element and the <strong>last</strong> element to be <strong>adjacent</strong>.</p>
 
-Given a binary circular array nums, return the minimum number of swaps required to group all 1's present in the array together at any location.
-</p>
+<p>Given a <strong>binary</strong> <strong>circular</strong> array <code>nums</code>, return <em>the minimum number of swaps required to group all </em><code>1</code><em>'s present in the array together at <strong>any location</strong></em>.</p>
 
-<pre>
-<b>Example 1:</b>
-Input: nums = [0,1,0,1,1,0,0]
-Output: 1
-Explanation: Here are a few of the ways to group all the 1's together:
-[0,0,1,1,1,0,0] using 1 swap.
-[0,1,1,1,0,0,0] using 1 swap.
-[1,1,0,0,0,0,1] using 2 swaps (using the circular property of the array).
-There is no way to group all 1's together with 0 swaps.
-Thus, the minimum number of swaps required is 1.
-</pre>
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-<pre>
-<b>Example 2:</b>
-Input: nums = [0,1,1,1,0,0,1,1,0]
-Output: 2
-Explanation: Here are a few of the ways to group all the 1's together:
-[1,1,1,0,0,0,0,1,1] using 2 swaps (using the circular property of the array).
-[1,1,1,1,1,0,0,0,0] using 2 swaps.
-There is no way to group all 1's together with 0 or 1 swaps.
-Thus, the minimum number of swaps required is 2.
-</pre>
-
-<pre>
-<b>Example 3:</b>
-Input: nums = [1,1,0,0,1]
-Output: 0
-Explanation: All the 1's are already grouped together due to the circular property of the array.
-Thus, the minimum number of swaps required is 0.
-</pre>
+<ul>
+	<li><code>1 &lt;= nums.length &lt;= 10<sup>5</sup></code></li>
+	<li><code>nums[i]</code> is either <code>0</code> or <code>1</code>.</li>
+</ul>

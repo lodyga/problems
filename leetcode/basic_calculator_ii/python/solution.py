@@ -64,8 +64,8 @@ class Solution:
         return res
 
 
-print(Solution().calculate(" 0+0 ") == 0)
-print(Solution().calculate(" 3/2 ") == 1)
 print(Solution().calculate("3+2*2") == 7)
+print(Solution().calculate(" 3/2 ") == 1)
 print(Solution().calculate(" 3+5 / 2 ") == 5)
+print(Solution().calculate(" 0+0 ") == 0)
 print(Solution().calculate(" 50 / 10 ") == 5)

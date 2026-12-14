@@ -1,30 +1,7 @@
 # Minimum Distance Between BST Nodes
 https://leetcode.com/problems/minimum-distance-between-bst-nodes/
 
-<p>
-Given the root of a Binary Search Tree (BST), return the minimum difference between the values of any two different nodes in the tree.
-</p>
- 
-<pre>
-<b>Example 1:</b>
-Input: root = [4,2,6,1,3]
-    __4
-   /   \
-  2     6
- / \
-1   3
+<p>Given the <code>root</code> of a Binary Search Tree (BST), return <em>the minimum difference between the values of any two different nodes in the tree</em>.</p>
 
-Output: 1
-</pre>
-
-<pre>
-<b>Example 2:</b>
-Input: root = [1,0,48,null,null,12,49]
-  1___
- /    \
-0     _48
-     /   \
-    12    49
-
-Output: 1
-</pre>
+<p>&nbsp;</p>
+<p><strong>Note:</strong> This question is the same as 530: <a href="https://leetcode.com/problems/minimum-absolute-difference-in-bst/" target="_blank">https://leetcode.com/problems/minimum-absolute-difference-in-bst/</a></p>

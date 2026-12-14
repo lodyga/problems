@@ -1,32 +1,29 @@
 # Maximum Score From Removing Substrings
 https://leetcode.com/problems/maximum-score-from-removing-substrings/
 
-<p>
-You are given a string s and two integers x and y. You can perform two types of operations any number of times.
+<p>You are given a string <code>s</code> and two integers <code>x</code> and <code>y</code>. You can perform two types of operations any number of times.</p>
 
-- Remove substring "ab" and gain x points.
-    - For example, when removing "ab" from "cabxbae" it becomes "cxbae".
--   Remove substring "ba" and gain y points.
-    - For example, when removing "ba" from "cabxbae" it becomes "cabxe".
+<ul>
+	<li>Remove substring <code>"ab"</code> and gain <code>x</code> points.
 
-Return the maximum points you can gain after applying the above operations on s.
-</p>
+	<ul>
+		<li>For example, when removing <code>"ab"</code> from <code>"c<u>ab</u>xbae"</code> it becomes <code>"cxbae"</code>.</li>
+	</ul>
+	</li>
+	<li>Remove substring <code>"ba"</code> and gain <code>y</code> points.
+	<ul>
+		<li>For example, when removing <code>"ba"</code> from <code>"cabx<u>ba</u>e"</code> it becomes <code>"cabxe"</code>.</li>
+	</ul>
+	</li>
+</ul>
 
-<pre>
-<b>Example 1:</b>
-Input: s = "cdbcbbaaabab", x = 4, y = 5
-Output: 19
-Explanation:
-- Remove the "ba" underlined in "cdbcbbaaabab". Now, s = "cdbcbbaaab" and 5 points are added to the score.
-- Remove the "ab" underlined in "cdbcbbaaab". Now, s = "cdbcbbaa" and 4 points are added to the score.
-- Remove the "ba" underlined in "cdbcbbaa". Now, s = "cdbcba" and 5 points are added to the score.
-- Remove the "ba" underlined in "cdbcba". Now, s = "cdbc" and 5 points are added to the score.
+<p>Return <em>the maximum points you can gain after applying the above operations on</em> <code>s</code>.</p>
 
-Total score = 5 + 4 + 5 + 5 = 19.
-</pre>
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-<pre>
-<b>Example 2:</b>
-Input: s = "aabbaaxybbaabb", x = 5, y = 4
-Output: 20
-</pre>
+<ul>
+	<li><code>1 &lt;= s.length &lt;= 10<sup>5</sup></code></li>
+	<li><code>1 &lt;= x, y &lt;= 10<sup>4</sup></code></li>
+	<li><code>s</code> consists of lowercase English letters.</li>
+</ul>

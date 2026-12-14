@@ -1,48 +1,28 @@
 # LFU Cache
 https://leetcode.com/problems/lfu-cache/
 
-<p>
-Design and implement a data structure for a Least Frequently Used (LFU) cache.
+<p>Design and implement a data structure for a <a href="https://en.wikipedia.org/wiki/Least_frequently_used" target="_blank">Least Frequently Used (LFU)</a> cache.</p>
 
-Implement the LFUCache class:
+<p>Implement the <code>LFUCache</code> class:</p>
 
-- LFUCache(int capacity) Initializes the object with the capacity of the data structure.
-- int get(int key) Gets the value of the key if the key exists in the cache. Otherwise, returns -1.
-- void put(int key, int value) Update the value of the key if present, or inserts the key if not already present. When the cache reaches its capacity, it should invalidate and remove the least frequently used key before inserting a new item. For this problem, when there is a tie (i.e., two or more keys with the same frequency), the least recently used key would be invalidated.
+<ul>
+	<li><code>LFUCache(int capacity)</code> Initializes the object with the <code>capacity</code> of the data structure.</li>
+	<li><code>int get(int key)</code> Gets the value of the <code>key</code> if the <code>key</code> exists in the cache. Otherwise, returns <code>-1</code>.</li>
+	<li><code>void put(int key, int value)</code> Update the value of the <code>key</code> if present, or inserts the <code>key</code> if not already present. When the cache reaches its <code>capacity</code>, it should invalidate and remove the <strong>least frequently used</strong> key before inserting a new item. For this problem, when there is a <strong>tie</strong> (i.e., two or more keys with the same frequency), the <strong>least recently used</strong> <code>key</code> would be invalidated.</li>
+</ul>
 
-To determine the least frequently used key, a use counter is maintained for each key in the cache. The key with the smallest use counter is the least frequently used key.
+<p>To determine the least frequently used key, a <strong>use counter</strong> is maintained for each key in the cache. The key with the smallest <strong>use counter</strong> is the least frequently used key.</p>
 
-When a key is first inserted into the cache, its use counter is set to 1 (due to the put operation). The use counter for a key in the cache is incremented either a get or put operation is called on it.
+<p>When a key is first inserted into the cache, its <strong>use counter</strong> is set to <code>1</code> (due to the <code>put</code> operation). The <strong>use counter</strong> for a key in the cache is incremented either a <code>get</code> or <code>put</code> operation is called on it.</p>
 
-The functions get and put must each run in O(1) average time complexity.
-</p>
+<p>The functions&nbsp;<code data-stringify-type="code">get</code>&nbsp;and&nbsp;<code data-stringify-type="code">put</code>&nbsp;must each run in <code>O(1)</code> average time complexity.</p>
 
-<pre>
-<b>Example 1:</b>
-Input
-["LFUCache", "put", "put", "get", "put", "get", "get", "put", "get", "get", "get"]
-[[2], [1, 1], [2, 2], [1], [3, 3], [2], [3], [4, 4], [1], [3], [4]]
-Output
-[null, null, null, 1, null, -1, 3, null, -1, 3, 4]
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-Explanation
-// cnt(x) = the use counter for key x
-// cache=[] will show the last used order for tiebreakers (leftmost element is  most recent)
-LFUCache lfu = new LFUCache(2);
-lfu.put(1, 1);   // cache=[1,_], cnt(1)=1
-lfu.put(2, 2);   // cache=[2,1], cnt(2)=1, cnt(1)=1
-lfu.get(1);      // return 1
-                 // cache=[1,2], cnt(2)=1, cnt(1)=2
-lfu.put(3, 3);   // 2 is the LFU key because cnt(2)=1 is the smallest, invalidate 2.
-                 // cache=[3,1], cnt(3)=1, cnt(1)=2
-lfu.get(2);      // return -1 (not found)
-lfu.get(3);      // return 3
-                 // cache=[3,1], cnt(3)=2, cnt(1)=2
-lfu.put(4, 4);   // Both 1 and 3 have the same cnt, but 1 is LRU, invalidate 1.
-                 // cache=[4,3], cnt(4)=1, cnt(3)=2
-lfu.get(1);      // return -1 (not found)
-lfu.get(3);      // return 3
-                 // cache=[3,4], cnt(4)=1, cnt(3)=3
-lfu.get(4);      // return 4
-                 // cache=[4,3], cnt(4)=2, cnt(3)=3
-</pre>
+<ul>
+	<li><code>1 &lt;= capacity&nbsp;&lt;= 10<sup>4</sup></code></li>
+	<li><code>0 &lt;= key &lt;= 10<sup>5</sup></code></li>
+	<li><code>0 &lt;= value &lt;= 10<sup>9</sup></code></li>
+	<li>At most <code>2 * 10<sup>5</sup></code>&nbsp;calls will be made to <code>get</code> and <code>put</code>.</li>
+</ul>

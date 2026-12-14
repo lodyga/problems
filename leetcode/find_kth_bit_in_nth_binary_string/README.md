@@ -1,36 +1,30 @@
 # Find Kth Bit in Nth Binary String
 https://leetcode.com/problems/find-kth-bit-in-nth-binary-string/
 
-<p>
-Given two positive integers n and k, the binary string Sn is formed as follows:
+<p>Given two positive integers <code>n</code> and <code>k</code>, the binary string <code>S<sub>n</sub></code> is formed as follows:</p>
 
-- S1 = "0"
-- Si = Si - 1 + "1" + reverse(invert(Si - 1)) for i > 1
+<ul>
+	<li><code>S<sub>1</sub> = "0"</code></li>
+	<li><code>S<sub>i</sub> = S<sub>i - 1</sub> + "1" + reverse(invert(S<sub>i - 1</sub>))</code> for <code>i &gt; 1</code></li>
+</ul>
 
-Where + denotes the concatenation operation, reverse(x) returns the reversed string x, and invert(x) inverts all the bits in x (0 changes to 1 and 1 changes to 0).
+<p>Where <code>+</code> denotes the concatenation operation, <code>reverse(x)</code> returns the reversed string <code>x</code>, and <code>invert(x)</code> inverts all the bits in <code>x</code> (<code>0</code> changes to <code>1</code> and <code>1</code> changes to <code>0</code>).</p>
 
-For example, the first four strings in the above sequence are:
+<p>For example, the first four strings in the above sequence are:</p>
 
-- S1 = "0"
-- S2 = "011"
-- S3 = "0111001"
-- S4 = "011100110110001"
+<ul>
+	<li><code>S<sub>1 </sub>= "0"</code></li>
+	<li><code>S<sub>2 </sub>= "0<strong>1</strong>1"</code></li>
+	<li><code>S<sub>3 </sub>= "011<strong>1</strong>001"</code></li>
+	<li><code>S<sub>4</sub> = "0111001<strong>1</strong>0110001"</code></li>
+</ul>
 
-Return the kth bit in Sn. It is guaranteed that k is valid for the given n.
-</p>
+<p>Return <em>the</em> <code>k<sup>th</sup></code> <em>bit</em> <em>in</em> <code>S<sub>n</sub></code>. It is guaranteed that <code>k</code> is valid for the given <code>n</code>.</p>
 
-<pre>
-<b>Example 1:</b>
-Input: n = 3, k = 1
-Output: "0"
-Explanation: S3 is "0111001".
-The 1st bit is "0".
-</pre>
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-<pre>
-<b>Example 2:</b>
-Input: n = 4, k = 11
-Output: "1"
-Explanation: S4 is "011100110110001".
-The 11th bit is "1".
-</pre>
+<ul>
+	<li><code>1 &lt;= n &lt;= 20</code></li>
+	<li><code>1 &lt;= k &lt;= 2<sup>n</sup> - 1</code></li>
+</ul>

@@ -12,16 +12,17 @@ class Solution {
    isIsomorphic(text1, text2) {
       const isIso = (text1, text2) => {
          const letterMap = new Map();
-         
-         for (let index = 0; index < text1.length; index++) {
-            const letter1 = text1[index];
-            const letter2 = text2[index];
-   
+
+         for (let idx = 0; idx < text1.length; idx++) {
+            const letter1 = text1[idx];
+            const letter2 = text2[idx];
+
             if (letterMap.has(letter1)) {
                if (letterMap.get(letter1) !== letter2) {
-                  return false
+                  return false;
                }
-            } else {
+            }
+            else {
                letterMap.set(letter1, letter2);
             }
          }
@@ -35,7 +36,7 @@ class Solution {
 
 
 const isIsomorphic = new Solution().isIsomorphic;
-console.log(new Solution().isIsomorphic('egg', 'add') === true)
-console.log(new Solution().isIsomorphic('foo', 'bar') === false)
-console.log(new Solution().isIsomorphic('paper', 'title') === true)
-console.log(new Solution().isIsomorphic('badc', 'baba') === false)
+console.log(new Solution().isIsomorphic("egg", "add") === true)
+console.log(new Solution().isIsomorphic("foo", "bar") === false)
+console.log(new Solution().isIsomorphic("paper", "title") === true)
+console.log(new Solution().isIsomorphic("badc", "baba") === false)

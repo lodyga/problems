@@ -1,39 +1,28 @@
 # Detect Squares
 https://leetcode.com/problems/detect-squares/
 
-<p>
-You are given a stream of points on the X-Y plane. Design an algorithm that:
+<p>You are given a stream of points on the X-Y plane. Design an algorithm that:</p>
 
-- Adds new points from the stream into a data structure. Duplicate points are allowed and should be treated as different points.
-- Given a query point, counts the number of ways to choose three points from the data structure such that the three points and the query point form an axis-aligned square with positive area.
+<ul>
+	<li><strong>Adds</strong> new points from the stream into a data structure. <strong>Duplicate</strong> points are allowed and should be treated as different points.</li>
+	<li>Given a query point, <strong>counts</strong> the number of ways to choose three points from the data structure such that the three points and the query point form an <strong>axis-aligned square</strong> with <strong>positive area</strong>.</li>
+</ul>
 
-An axis-aligned square is a square whose edges are all the same length and are either parallel or perpendicular to the x-axis and y-axis.
+<p>An <strong>axis-aligned square</strong> is a square whose edges are all the same length and are either parallel or perpendicular to the x-axis and y-axis.</p>
 
-Implement the DetectSquares class:
+<p>Implement the <code>DetectSquares</code> class:</p>
 
-- DetectSquares() Initializes the object with an empty data structure.
-- void add(int[] point) Adds a new point point = [x, y] to the data structure.
-- int count(int[] point) Counts the number of ways to form axis-aligned squares with point point = [x, y] as described above.
-</p>
+<ul>
+	<li><code>DetectSquares()</code> Initializes the object with an empty data structure.</li>
+	<li><code>void add(int[] point)</code> Adds a new point <code>point = [x, y]</code> to the data structure.</li>
+	<li><code>int count(int[] point)</code> Counts the number of ways to form <strong>axis-aligned squares</strong> with point <code>point = [x, y]</code> as described above.</li>
+</ul>
 
-<pre>
-<b>Example 1:</b>
-Input
-["DetectSquares", "add", "add", "add", "count", "count", "add", "count"]
-[[], [[3, 10]], [[11, 2]], [[3, 2]], [[11, 10]], [[14, 8]], [[11, 2]], [[11, 10]]]
-Output
-[null, null, null, null, 1, 0, null, 2]
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-Explanation
-DetectSquares detectSquares = new DetectSquares();
-detectSquares.add([3, 10]);
-detectSquares.add([11, 2]);
-detectSquares.add([3, 2]);
-detectSquares.count([11, 10]); // return 1. You can choose:
-                               //   - The first, second, and third points
-detectSquares.count([14, 8]);  // return 0. The query point cannot form a square with any points in the data structure.
-detectSquares.add([11, 2]);    // Adding duplicate points is allowed.
-detectSquares.count([11, 10]); // return 2. You can choose:
-                               //   - The first, second, and third points
-                               //   - The first, third, and fourth points
-</pre>
+<ul>
+	<li><code>point.length == 2</code></li>
+	<li><code>0 &lt;= x, y &lt;= 1000</code></li>
+	<li>At most <code>3000</code> calls <strong>in total</strong> will be made to <code>add</code> and <code>count</code>.</li>
+</ul>

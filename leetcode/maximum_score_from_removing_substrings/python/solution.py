@@ -39,10 +39,10 @@ class Solution:
         return score
 
 
-print(Solution().maximumGain("aba", 4, 5) == 5)
-print(Solution().maximumGain("bab", 4, 5) == 5)
 print(Solution().maximumGain("cdbcbbaaabab", 4, 5) == 19)
 print(Solution().maximumGain("aabbaaxybbaabb", 5, 4) == 20)
+print(Solution().maximumGain("aba", 4, 5) == 5)
+print(Solution().maximumGain("bab", 4, 5) == 5)
 print(Solution().maximumGain("aabbrtababbabmaaaeaabeawmvaataabnaabbaaaybbbaabbabbbjpjaabbtabbxaaavsmmnblbbabaeuasvababjbbabbabbasxbbtgbrbbajeabbbfbarbagha", 8484, 4096) == 198644)
 print(Solution().maximumGain("babeaaabbafaaabbnaabuaaaaagabbaabbbbbmaaanaasaebbvlaaabbbaibabbbabaaabasbbryqraryobuabguabaabbmabgubabbaaraaaabapbaabsbbbbbbbbahabbbsanaajbabarbntbqagkbababbabbbbaabaybagababaabbzaaaaaaambwabbbaababmxqbbgbabbbabbbbbaakabaabzabbabfabjbobabaaaabbbaaaaaaaajbbbaqrabnarsaabbbaabaabavgbaaabtmcbbababbbubaaababaedbbtabbalkababiaaaabbaafabaabtvbbzayaaaakzbdafbasbaabbsbbarbebaaboyabbabnyamabbbfubaaebabaababbbbbqxajaaaamfabbabbbapbubaabbehbbnaandabmxbqcaaqbyaabbamafbaufaabblbbbbabbaabgbdbbnbaababaiauaybbtnbnaayasgafadbabblabbbaababbtsbabapbdaaasxxafakaaaaabrbbcabaahzbaaajbbbbbhaabbabbtbababbababaxabaaaipabbxbaagbaaabba", 7275, 9407) == 1220161)
 

@@ -1,38 +1,21 @@
 # Valid Word Abbreviation
+
 https://neetcode.io/problems/valid-word-abbreviation
 
-<p>
-A string can be abbreviated by replacing any number of non-adjacent, non-empty substrings with their lengths. The lengths should not have leading zeros.
+<p>A string can be <strong>abbreviated</strong> by replacing any number of <strong>non-adjacent</strong>, <strong>non-empty</strong> substrings with their lengths. The lengths <strong>should not</strong> have leading zeros.</p>
 
-For example, a string such as "substitution" could be abbreviated as (but not limited to):
+<p>For example, a string such as <code>"substitution"</code> could be abbreviated as (but not limited to):</p>
 
-- "s10n" ("s ubstitutio n")
-- "sub4u4" ("sub stit u tion")
-- "12" ("substitution")
-- "su3i1u2on" ("su bst i t u ti on")
-- "substitution" (no substrings replaced)
+<ul> <li><code>"s10n"</code> (<code>"s <u>ubstitutio</u> n"</code>)</li> <li><code>"sub4u4"</code> (<code>"sub <u>stit</u> u <u>tion</u>"</code>)</li> <li><code>"12"</code> (<code>"<u>substitution</u>"</code>)</li> <li><code>"su3i1u2on"</code> (<code>"su <u>bst</u> i <u>t</u> u <u>ti</u> on"</code>)</li> <li><code>"substitution"</code> (no substrings replaced)</li> </ul>
 
-The following are not valid abbreviations:
+<p>The following are <strong>not <mark data-md-highlight="">valid</mark></strong> <mark data-md-highlight="">abbreviation</mark>s:</p>
 
-- "s55n" ("s ubsti tutio n", the replaced substrings are adjacent)
-- "s010n" (has leading zeros)
-- "s0ubstitution" (replaces an empty substring)
+<ul> <li><code>"s55n"</code> (<code>"s <u>ubsti</u> <u>tutio</u> n"</code>, the replaced substrings are adjacent)</li> <li><code>"s010n"</code> (has leading zeros)</li> <li><code>"s0ubstitution"</code> (replaces an empty substring)</li> </ul>
 
-Given a string word and an abbreviation abbr, return whether the string matches the given abbreviation.
+<p>Given a string <code><mark data-md-highlight="">word</mark></code> and an <mark data-md-highlight="">abbreviation</mark> <code>abbr</code>, return <em>whether the string <strong>matches</strong> the given <mark data-md-highlight="">abbreviation</mark></em>.</p>
 
-A substring is a contiguous non-empty sequence of characters within a string.
-</p>
- 
-<pre>
-<b>Example 1:</b>
-Input: word = "internationalization", abbr = "i12iz4n"
-Output: true
-Explanation: The word "internationalization" can be abbreviated as "i12iz4n" ("i nternational iz atio n").
-</pre>
+<p>A <strong>substring</strong> is a contiguous <strong>non-empty</strong> sequence of characters within a string.</p>
 
-<pre>
-<b>Example 2:</b>
-Input: word = "apple", abbr = "a2e"
-Output: false
-Explanation: The word "apple" cannot be abbreviated as "a2e".
-</pre>
+<p>&nbsp;</p> <p><strong>Constraints:</strong></p>
+
+<ul> <li><code>1 &lt;= <mark data-md-highlight="">word</mark>.length &lt;= 20</code></li> <li><code><mark data-md-highlight="">word</mark></code> consists of only lowercase English letters.</li> <li><code>1 &lt;= abbr.length &lt;= 10</code></li> <li><code>abbr</code> consists of lowercase English letters and digits.</li> <li>All the integers in <code>abbr</code> will fit in a 32-bit integer.</li> </ul>

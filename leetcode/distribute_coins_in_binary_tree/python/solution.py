@@ -36,10 +36,10 @@ class Solution:
         return res
 
 
+print(Solution().distributeCoins(build_tree([3, 0, 0])) == 2)
+print(Solution().distributeCoins(build_tree([0, 3, 0])) == 3)
 print(Solution().distributeCoins(build_tree([1])) == 0)
 print(Solution().distributeCoins(build_tree([2, 0])) == 1)
 print(Solution().distributeCoins(build_tree([0, 2])) == 1)
-print(Solution().distributeCoins(build_tree([3, 0, 0])) == 2)
-print(Solution().distributeCoins(build_tree([0, 3, 0])) == 3)
 print(Solution().distributeCoins(build_tree([1, 0, 0, None, 3])) == 4)
 print(Solution().distributeCoins(build_tree([4, 0, 0, 0])) == 4)

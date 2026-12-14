@@ -1,37 +1,19 @@
 # Sentence Similarity
 https://leetcode.doocs.org/en/lc/734/
 
-<p>
-We can represent a sentence as an array of words, for example, the sentence "I am happy with leetcode" can be represented as arr = ["I","am",happy","with","leetcode"].
+<p>We can represent a sentence as an array of words, for example, the sentence <code>"I am happy with leetcode"</code> can be represented as <code>arr = ["I","am",happy","with","leetcode"]</code>.</p>
 
-Given two sentences sentence1 and sentence2 each represented as a string array and given an array of string pairs similarPairs where similarPairs[i] = [xi, yi] indicates that the two words xi and yi are similar.
+<p>Given two sentences <code>sentence1</code> and <code>sentence2</code> each represented as a string array and given an array of string pairs <code>similarPairs</code> where <code>similarPairs[i] = [x<sub>i</sub>, y<sub>i</sub>]</code> indicates that the two words <code>x<sub>i</sub></code> and <code>y<sub>i</sub></code> are similar.</p>
 
-Return true if sentence1 and sentence2 are similar, or false if they are not similar.
+<p>Return <em><code>true</code> if <code>sentence1</code> and <code>sentence2</code> are similar, or <code>false</code> if they are not similar</em>.</p>
 
-Two sentences are similar if:
+<p>Two sentences are similar if:</p>
 
-They have the same length (i.e., the same number of words)
-sentence1[i] and sentence2[i] are similar.
-Notice that a word is always similar to itself, also notice that the similarity relation is not transitive. For example, if the words a and b are similar, and the words b and c are similar, a and c are not necessarily similar.
-</p>
+<ul> <li>They have <strong>the same length</strong> (i.e., the same number of words)</li> <li><code>sentence1[i]</code> and <code>sentence2[i]</code> are similar.</li> </ul>
 
-<pre>
-<b>Example 1:</b>
-Input: sentence1 = ["great","acting","skills"], sentence2 = ["fine","drama","talent"], similarPairs = [["great","fine"],["drama","acting"],["skills","talent"]]
-Output: true
-Explanation: The two sentences have the same length and each word i of sentence1 is also similar to the corresponding word in sentence2.
-</pre>
+<p>Notice that a word is always similar to itself, also notice that the similarity relation is not transitive. For example, if the words <code>a</code> and <code>b</code> are similar, and the words <code>b</code> and <code>c</code> are similar, <code>a</code> and <code>c</code> are <strong>not necessarily similar</strong>.</p>
 
-<pre>
-<b>Example 2:</b>
-Input: sentence1 = ["great"], sentence2 = ["great"], similarPairs = []
-Output: true
-Explanation: A word is similar to itself.
-</pre>
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-<pre>
-<b>Example 3:</b>
-Input: sentence1 = ["great"], sentence2 = ["doubleplus","good"], similarPairs = [["great","doubleplus"]]
-Output: false
-Explanation: As they don't have the same length, we return false.
-</pre>
+<ul> <li><code>1 &lt;= sentence1.length, sentence2.length &lt;= 1000</code></li> <li><code>1 &lt;= sentence1[i].length, sentence2[i].length &lt;= 20</code></li> <li><code>sentence1[i]</code> and <code>sentence2[i]</code> consist of English letters.</li> <li><code>0 &lt;= similarPairs.length &lt;= 1000</code></li> <li><code>similarPairs[i].length == 2</code></li> <li><code>1 &lt;= x<sub>i</sub>.length, y<sub>i</sub>.length &lt;= 20</code></li> <li><code>x<sub>i</sub></code> and <code>y<sub>i</sub></code> consist of lower-case and upper-case English letters.</li> <li>All the pairs <code>(x<sub>i</sub>,<sub> </sub>y<sub>i</sub>)</code> are <strong>distinct</strong>.</li> </ul>

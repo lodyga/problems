@@ -13,4 +13,5 @@ class Solution:
 
 
 print(Solution().largestOddNumber("52") == "5")
+print(Solution().largestOddNumber("4206") == "")
 print(Solution().largestOddNumber("35427") == "35427")

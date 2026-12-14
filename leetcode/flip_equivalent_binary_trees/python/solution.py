@@ -40,8 +40,8 @@ class Solution:
             return False
 
 
-print(Solution().flipEquiv(build_tree([1]), build_tree([1])) == True)
-print(Solution().flipEquiv(build_tree([1, 2, 3]), build_tree([1, 3, 2])) == True)
 print(Solution().flipEquiv(build_tree([1, 2, 3, 4, 5, 6, None, None, None, 7, 8]), build_tree([1, 3, 2, None, 6, 4, 5, None, None, None, None, 8, 7])) == True)
 print(Solution().flipEquiv(build_tree([]), build_tree([])) == True)
 print(Solution().flipEquiv(build_tree([]), build_tree([1])) == False)
+print(Solution().flipEquiv(build_tree([1]), build_tree([1])) == True)
+print(Solution().flipEquiv(build_tree([1, 2, 3]), build_tree([1, 3, 2])) == True)

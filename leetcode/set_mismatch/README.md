@@ -1,22 +1,16 @@
 # Set Mismatch
 https://leetcode.com/problems/set-mismatch/
 
-<p>
-You have a set of integers s, which originally contains all the numbers from 1 to n. Unfortunately, due to some error, one of the numbers in s got duplicated to another number in the set, which results in repetition of one number and loss of another number.
+<p>You have a set of integers <code>s</code>, which originally contains all the numbers from <code>1</code> to <code>n</code>. Unfortunately, due to some error, one of the numbers in <code>s</code> got duplicated to another number in the set, which results in <strong>repetition of one</strong> number and <strong>loss of another</strong> number.</p>
 
-You are given an integer array nums representing the data status of this set after the error.
+<p>You are given an integer array <code>nums</code> representing the data status of this set after the error.</p>
 
-Find the number that occurs twice and the number that is missing and return them in the form of an array.
-</p>
+<p>Find the number that occurs twice and the number that is missing and return <em>them in the form of an array</em>.</p>
 
-<pre>
-<b>Example 1:</b>
-Input: nums = [1,2,2,4]
-Output: [2,3]
-</pre>
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-<pre>
-<b>Example 2:</b>
-Input: nums = [1,1]
-Output: [1,2]
-</pre>
+<ul>
+	<li><code>2 &lt;= nums.length &lt;= 10<sup>4</sup></code></li>
+	<li><code>1 &lt;= nums[i] &lt;= 10<sup>4</sup></code></li>
+</ul>

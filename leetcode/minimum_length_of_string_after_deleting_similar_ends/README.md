@@ -1,41 +1,22 @@
 # Minimum Length of String After Deleting Similar Ends
 https://leetcode.com/problems/minimum-length-of-string-after-deleting-similar-ends/
 
-<p>
-Given a string s consisting only of characters 'a', 'b', and 'c'. You are asked to apply the following algorithm on the string any number of times:
+<p>Given a string <code>s</code> consisting only of characters <code>'a'</code>, <code>'b'</code>, and <code>'c'</code>. You are asked to apply the following algorithm on the string any number of times:</p>
 
-- Pick a non-empty prefix from the string s where all the characters in the prefix are equal.
-- Pick a non-empty suffix from the string s where all the characters in this suffix are equal.
-- The prefix and the suffix should not intersect at any index.
-- The characters from the prefix and suffix must be the same.
-- Delete both the prefix and the suffix.
+<ol>
+	<li>Pick a <strong>non-empty</strong> prefix from the string <code>s</code> where all the characters in the prefix are equal.</li>
+	<li>Pick a <strong>non-empty</strong> suffix from the string <code>s</code> where all the characters in this suffix are equal.</li>
+	<li>The prefix and the suffix should not intersect at any index.</li>
+	<li>The characters from the prefix and suffix must be the same.</li>
+	<li>Delete both the prefix and the suffix.</li>
+</ol>
 
-Return the minimum length of s after performing the above operation any number of times (possibly zero times).
-</p>
+<p>Return <em>the <strong>minimum length</strong> of </em><code>s</code> <em>after performing the above operation any number of times (possibly zero times)</em>.</p>
 
-<pre>
-<b>Example 1:</b>
-Input: s = "ca"
-Output: 2
-Explanation: You can't remove any characters, so the string stays as is.
-</pre>
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-<pre>
-<b>Example 2:</b>
-Input: s = "cabaabac"
-Output: 0
-Explanation: An optimal sequence of operations is:
-- Take prefix = "c" and suffix = "c" and remove them, s = "abaaba".
-- Take prefix = "a" and suffix = "a" and remove them, s = "baab".
-- Take prefix = "b" and suffix = "b" and remove them, s = "aa".
-- Take prefix = "a" and suffix = "a" and remove them, s = "".
-</pre>
-
-<pre>
-<b>Example 3:</b>
-Input: s = "aabccabba"
-Output: 3
-Explanation: An optimal sequence of operations is:
-- Take prefix = "aa" and suffix = "a" and remove them, s = "bccabb".
-- Take prefix = "b" and suffix = "bb" and remove them, s = "cca".
-</pre>
+<ul>
+	<li><code>1 &lt;= s.length &lt;= 10<sup>5</sup></code></li>
+	<li><code>s</code> only consists of characters <code>'a'</code>, <code>'b'</code>, and <code>'c'</code>.</li>
+</ul>

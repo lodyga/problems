@@ -21,6 +21,6 @@ class Solution:
         return beams
 
 
-print(Solution().numberOfBeams(["11", "11"]) == 4)
-print(Solution().numberOfBeams(["000", "111", "000"]) == 0)
 print(Solution().numberOfBeams(["011001", "000000", "010100", "001000"]) == 8)
+print(Solution().numberOfBeams(["000", "111", "000"]) == 0)
+print(Solution().numberOfBeams(["11", "11"]) == 4)

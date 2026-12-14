@@ -1,31 +1,20 @@
 # Add to Array-Form of Integer
 https://leetcode.com/problems/add-to-array-form-of-integer/
 
-<p>
-The array-form of an integer num is an array representing its digits in left to right order.
+<p>The <strong>array-form</strong> of an integer <code>num</code> is an array representing its digits in left to right order.</p>
 
-- For example, for num = 1321, the array form is [1,3,2,1].
+<ul>
+	<li>For example, for <code>num = 1321</code>, the array form is <code>[1,3,2,1]</code>.</li>
+</ul>
 
-Given num, the array-form of an integer, and an integer k, return the array-form of the integer num + k.
-</p>
+<p>Given <code>num</code>, the <strong>array-form</strong> of an integer, and an integer <code>k</code>, return <em>the <strong>array-form</strong> of the integer</em> <code>num + k</code>.</p>
 
-<pre>
-<b>Example 1:</b>
-Input: num = [1,2,0,0], k = 34
-Output: [1,2,3,4]
-Explanation: 1200 + 34 = 1234
-</pre>
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-<pre>
-<b>Example 2:</b>
-Input: num = [2,7,4], k = 181
-Output: [4,5,5]
-Explanation: 274 + 181 = 455
-</pre>
-
-<pre>
-<b>Example 3:</b>
-Input: num = [2,1,5], k = 806
-Output: [1,0,2,1]
-Explanation: 215 + 806 = 1021
-</pre>
+<ul>
+	<li><code>1 &lt;= num.length &lt;= 10<sup>4</sup></code></li>
+	<li><code>0 &lt;= num[i] &lt;= 9</code></li>
+	<li><code>num</code> does not contain any leading zeros except for the zero itself.</li>
+	<li><code>1 &lt;= k &lt;= 10<sup>4</sup></code></li>
+</ul>

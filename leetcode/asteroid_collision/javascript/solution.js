@@ -21,21 +21,24 @@ class Solution {
          ) {
             if (stack[stack.length - 1] < Math.abs(asteroid)) {
                stack.pop();
-            } else if (stack[stack.length - 1] + asteroid === 0) {
+            }
+            else if (stack[stack.length - 1] + asteroid === 0) {
                stack.pop();
                addAsteroid = false;
                break;
-            } else {
+            }
+            else {
                addAsteroid = false;
                break;
             }
          }
 
-         if (addAsteroid)
+         if (addAsteroid) {
             stack.push(asteroid);
+         }
       }
-      return stack
 
+      return stack;
    }
 }
 

@@ -1,78 +1,35 @@
 # Walking Robot Simulation
 https://leetcode.com/problems/walking-robot-simulation/
 
-<p>
-A robot on an infinite XY-plane starts at point (0, 0) facing north. The robot receives an array of integers commands, which represents a sequence of moves that it needs to execute. There are only three possible types of instructions the robot can receive:
+<p>A robot on an infinite XY-plane starts at point <code>(0, 0)</code> facing north. The robot receives an array of integers <code>commands</code>, which represents a sequence of moves that it needs to execute. There are only three possible types of instructions the robot can receive:</p>
 
-- -2: Turn left 90 degrees.
-- -1: Turn right 90 degrees.
-- 1 <= k <= 9: Move forward k units, one unit at a time.
+<ul>
+	<li><code>-2</code>: Turn left <code>90</code> degrees.</li>
+	<li><code>-1</code>: Turn right <code>90</code> degrees.</li>
+	<li><code>1 &lt;= k &lt;= 9</code>: Move forward <code>k</code> units, one unit at a time.</li>
+</ul>
 
-Some of the grid squares are obstacles. The ith obstacle is at grid point obstacles[i] = (xi, yi). If the robot runs into an obstacle, it will stay in its current location (on the block adjacent to the obstacle) and move onto the next command.
+<p>Some of the grid squares are <code>obstacles</code>. The <code>i<sup>th</sup></code> obstacle is at grid point <code>obstacles[i] = (x<sub>i</sub>, y<sub>i</sub>)</code>. If the robot runs into an obstacle, it will stay in its current location (on the block adjacent to the obstacle) and move onto the next command.</p>
 
-Return the maximum squared Euclidean distance that the robot reaches at any point in its path (i.e. if the distance is 5, return 25).
+<p>Return the <strong>maximum squared Euclidean distance</strong> that the robot reaches at any point in its path (i.e. if the distance is <code>5</code>, return <code>25</code>).</p>
 
-Note:
-- There can be an obstacle at (0, 0). If this happens, the robot will ignore the obstacle until it has moved off the origin. However, it will be unable to return to (0, 0) due to the obstacle.
-- North means +Y direction.
-- East means +X direction.
-- South means -Y direction.
-- West means -X direction.
-</i>
+<p><strong>Note:</strong></p>
 
-<pre>
-<b>Example 1:</b>
+<ul>
+	<li>There can be an obstacle at <code>(0, 0)</code>. If this happens, the robot will ignore the obstacle until it has moved off the origin. However, it will be unable to return to <code>(0, 0)</code> due to the obstacle.</li>
+	<li>North means +Y direction.</li>
+	<li>East means +X direction.</li>
+	<li>South means -Y direction.</li>
+	<li>West means -X direction.</li>
+</ul>
 
-Input: commands = [4,-1,3], obstacles = []
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-Output: 25
-
-Explanation:
-
-The robot starts at (0, 0):
-
-    Move north 4 units to (0, 4).
-    Turn right.
-    Move east 3 units to (3, 4).
-
-The furthest point the robot ever gets from the origin is (3, 4), which squared is 32 + 42 = 25 units away.
-</pre>
-
-<pre>
-<b>Example 2:</b>
-
-Input: commands = [4,-1,4,-2,4], obstacles = [[2,4]]
-
-Output: 65
-
-Explanation:
-
-The robot starts at (0, 0):
-
-    Move north 4 units to (0, 4).
-    Turn right.
-    Move east 1 unit and get blocked by the obstacle at (2, 4), robot is at (1, 4).
-    Turn left.
-    Move north 4 units to (1, 8).
-
-The furthest point the robot ever gets from the origin is (1, 8), which squared is 12 + 82 = 65 units away.
-</pre>
-
-<pre>
-<b>Example 3:</b>
-
-Input: commands = [6,-1,-1,6], obstacles = [[0,0]]
-
-Output: 36
-
-Explanation:
-
-The robot starts at (0, 0):
-
-    Move north 6 units to (0, 6).
-    Turn right.
-    Turn right.
-    Move south 5 units and get blocked by the obstacle at (0,0), robot is at (0, 1).
-
-The furthest point the robot ever gets from the origin is (0, 6), which squared is 62 = 36 units away.
-</pre>
+<ul>
+	<li><code>1 &lt;= commands.length &lt;= 10<sup>4</sup></code></li>
+	<li><code>commands[i]</code> is either <code>-2</code>, <code>-1</code>, or an integer in the range <code>[1, 9]</code>.</li>
+	<li><code>0 &lt;= obstacles.length &lt;= 10<sup>4</sup></code></li>
+	<li><code>-3 * 10<sup>4</sup> &lt;= x<sub>i</sub>, y<sub>i</sub> &lt;= 3 * 10<sup>4</sup></code></li>
+	<li>The answer is guaranteed to be less than <code>2<sup>31</sup></code>.</li>
+</ul>

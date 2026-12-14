@@ -103,6 +103,6 @@ class Solution:
         return "U" * len(start_path[i:]) + "".join(dest_path[i:])
 
 
-print(Solution().getDirections(build_tree([2, 1, 3]), 1, 3) == "UR")
-print(Solution().getDirections(build_tree([2, 1]), 2, 1) == "L")
 print(Solution().getDirections(build_tree([5, 1, 2, 3, None, 6, 4]), 3, 6) == "UURL")
+print(Solution().getDirections(build_tree([2, 1]), 2, 1) == "L")
+print(Solution().getDirections(build_tree([2, 1, 3]), 1, 3) == "UR")

@@ -1,33 +1,41 @@
 # Maximum Points You Can Obtain from Cards
 https://leetcode.com/problems/maximum-points-you-can-obtain-from-cards/
 
-<p>
-There are several cards arranged in a row, and each card has an associated number of points. The points are given in the integer array cardPoints.
+<p>There are several cards <strong>arranged in a row</strong>, and each card has an associated number of points. The points are given in the integer array <code>cardPoints</code>.</p>
 
-In one step, you can take one card from the beginning or from the end of the row. You have to take exactly k cards.
+<p>In one step, you can take one card from the beginning or from the end of the row. You have to take exactly <code>k</code> cards.</p>
 
-Your score is the sum of the points of the cards you have taken.
+<p>Your score is the sum of the points of the cards you have taken.</p>
 
-Given the integer array cardPoints and the integer k, return the maximum score you can obtain.
-</p>
+<p>Given the integer array <code>cardPoints</code> and the integer <code>k</code>, return the <em>maximum score</em> you can obtain.</p>
 
-<pre>
-<b>Example 1:</b>
-Input: cardPoints = [1,2,3,4,5,6,1], k = 3
-Output: 12
-Explanation: After the first step, your score will always be 1. However, choosing the rightmost card first will maximize your total score. The optimal strategy is to take the three cards on the right, giving a final score of 1 + 6 + 5 = 12.
+<p>&nbsp;</p>
+<p><span class="float-right -my-0.5 ml-2 inline-flex select-none items-center" data-example-lang-controls=""><span role="group" class="inline-flex h-6 items-center rounded-sd-md bg-sd-muted p-0.5" data-example-lang-toggle=""><button type="button" aria-pressed="true" class="h-5 max-w-[10rem] truncate whitespace-nowrap rounded-sd-sm border px-2 text-xs font-normal leading-none border-sd-border bg-sd-background text-sd-foreground">Original</button><button type="button" aria-pressed="false" class="h-5 max-w-[10rem] truncate whitespace-nowrap rounded-sd-sm border px-2 text-xs font-normal leading-none border-transparent text-sd-muted-foreground hover:text-sd-foreground">JavaScript</button></span></span><strong class="example">Example 1:</strong></p>
+
+<pre><strong>Input:</strong> cardPoints = [1,2,3,4,5,6,1], k = 3
+<strong>Output:</strong> 12
+<strong>Explanation:</strong> After the first step, your score will always be 1. However, choosing the rightmost card first will maximize your total score. The optimal strategy is to take the three cards on the right, giving a final score of 1 + 6 + 5 = 12.
 </pre>
 
-<pre>
-<b>Example 2:</b>
-Input: cardPoints = [2,2,2], k = 2
-Output: 4
-Explanation: Regardless of which two cards you take, your score will always be 4.
+<p><strong class="example">Example 2:</strong></p>
+
+<pre><strong>Input:</strong> cardPoints = [2,2,2], k = 2
+<strong>Output:</strong> 4
+<strong>Explanation:</strong> Regardless of which two cards you take, your score will always be 4.
 </pre>
 
-<pre>
-<b>Example 3:</b>
-Input: cardPoints = [9,7,7,9,7,7,9], k = 7
-Output: 55
-Explanation: You have to take all the cards. Your score is the sum of points of all cards.
+<p><strong class="example">Example 3:</strong></p>
+
+<pre><strong>Input:</strong> cardPoints = [9,7,7,9,7,7,9], k = 7
+<strong>Output:</strong> 55
+<strong>Explanation:</strong> You have to take all the cards. Your score is the sum of points of all cards.
 </pre>
+
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
+
+<ul>
+	<li><code>1 &lt;= cardPoints.length &lt;= 10<sup>5</sup></code></li>
+	<li><code>1 &lt;= cardPoints[i] &lt;= 10<sup>4</sup></code></li>
+	<li><code>1 &lt;= k &lt;= cardPoints.length</code></li>
+</ul>

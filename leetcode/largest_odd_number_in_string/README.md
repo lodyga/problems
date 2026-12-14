@@ -1,29 +1,14 @@
 # Largest Odd Number in String
 https://leetcode.com/problems/largest-odd-number-in-string/
 
-<p>
-You are given a string num, representing a large integer. Return the largest-valued odd integer (as a string) that is a non-empty substring of num, or an empty string "" if no odd integer exists.
+<p>You are given a string <code>num</code>, representing a large integer. Return <em>the <strong>largest-valued odd</strong> integer (as a string) that is a <strong>non-empty substring</strong> of </em><code>num</code><em>, or an empty string </em><code>""</code><em> if no odd integer exists</em>.</p>
 
-A substring is a contiguous sequence of characters within a string.
-</p>
+<p>A <strong>substring</strong> is a contiguous sequence of characters within a string.</p>
 
-<pre>
-<b>Example 1:</b>
-Input: num = "52"
-Output: "5"
-Explanation: The only non-empty substrings are "5", "2", and "52". "5" is the only odd number.
-</pre>
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-<pre>
-<b>Example 2:</b>
-Input: num = "4206"
-Output: ""
-Explanation: There are no odd numbers in "4206".
-</pre>
-
-<pre>
-<b>Example 3:</b>
-Input: num = "35427"
-Output: "35427"
-Explanation: "35427" is already an odd number.
-</pre>
+<ul>
+	<li><code>1 &lt;= num.length &lt;= 10<sup>5</sup></code></li>
+	<li><code>num</code> only consists of digits and does not contain any leading zeros.</li>
+</ul>

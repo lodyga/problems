@@ -1,31 +1,16 @@
 # Buildings With an Ocean View
 https://neetcode.io/problems/buildings-with-an-ocean-view/
 
-<p>
-There are n buildings in a line. You are given an integer array heights of size n that represents the heights of the buildings in the line.
+<p dir="auto">There are <code>n</code> buildings in a line. You are given an integer array <code>heights</code> of size <code>n</code> that represents the heights of the buildings in the line.</p>
 
-The ocean is to the right of the buildings. A building has an ocean view if the building can see the ocean without obstructions. Formally, a building has an ocean view if all the buildings to its right have a smaller height.
+<p dir="auto">The ocean is to the right of the buildings. A building has an ocean view if the building can see the ocean without obstructions. Formally, a building has an ocean view if all the buildings to its right have a <strong>smaller</strong> height.</p>
 
-Return a list of indices (0-indexed) of buildings that have an ocean view, sorted in increasing order.
-</p>
+<p dir="auto">Return a list of indices <strong>(0-indexed)</strong> of buildings that have an ocean view, sorted in increasing order.</p>
 
-<pre>
-<b>Example 1:</b>
-Input: heights = [4,2,3,1]
-Output: [0,2,3]
-Explanation: Building 1 (0-indexed) does not have an ocean view because building 2 is taller.
-</pre>
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-<pre>
-<b>Example 2:</b>
-Input: heights = [4,3,2,1]
-Output: [0,1,2,3]
-Explanation: All the buildings have an ocean view.
-</pre>
-
-<pre>
-<b>Example 3:</b>
-Input: heights = [1,3,2,4]
-Output: [3]
-Explanation: Only building 3 has an ocean view.
-</pre>
+<ul dir="auto">
+	<li><code>1 &lt;= heights.length &lt;= 10<sup>5</sup></code></li>
+	<li><code>1 &lt;= heights[i] &lt;= 10<sup>9</sup></code></li>
+</ul>

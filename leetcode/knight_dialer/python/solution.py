@@ -40,5 +40,5 @@ class Solution:
 
 print(Solution().knightDialer(1) == 10)
 print(Solution().knightDialer(2) == 20)
-print(Solution().knightDialer(3) == 46)
 print(Solution().knightDialer(3131) == 136006598)
+print(Solution().knightDialer(3) == 46)

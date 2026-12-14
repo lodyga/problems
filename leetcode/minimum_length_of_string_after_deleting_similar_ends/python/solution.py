@@ -21,10 +21,10 @@ class Solution:
         return right - left + 1
 
 
-print(Solution().minimumLength("a") == 1)
-print(Solution().minimumLength("aa") == 0)
-print(Solution().minimumLength("aabaaa") == 1)
 print(Solution().minimumLength("ca") == 2)
 print(Solution().minimumLength("cabaabac") == 0)
 print(Solution().minimumLength("aabccabba") == 3)
+print(Solution().minimumLength("a") == 1)
+print(Solution().minimumLength("aa") == 0)
+print(Solution().minimumLength("aabaaa") == 1)
 print(Solution().minimumLength("abbbbbbbbbbbbbbbbbbba") == 0)

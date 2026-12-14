@@ -1,31 +1,23 @@
 # Shortest Path in Binary Matrix
 https://leetcode.com/problems/shortest-path-in-binary-matrix/
 
-<p>
-Given an n x n binary matrix grid, return the length of the shortest clear path in the matrix. If there is no clear path, return -1.
+<p>Given an <code>n x n</code> binary matrix <code>grid</code>, return <em>the length of the shortest <strong>clear path</strong> in the matrix</em>. If there is no clear path, return <code>-1</code>.</p>
 
-A clear path in a binary matrix is a path from the top-left cell (i.e., (0, 0)) to the bottom-right cell (i.e., (n - 1, n - 1)) such that:
+<p>A <strong>clear path</strong> in a binary matrix is a path from the <strong>top-left</strong> cell (i.e., <code>(0, 0)</code>) to the <strong>bottom-right</strong> cell (i.e., <code>(n - 1, n - 1)</code>) such that:</p>
 
-- All the visited cells of the path are 0.
-- All the adjacent cells of the path are 8-directionally connected (i.e., they are different and they share an edge or a corner).
+<ul>
+	<li>All the visited cells of the path are <code>0</code>.</li>
+	<li>All the adjacent cells of the path are <strong>8-directionally</strong> connected (i.e., they are different and they share an edge or a corner).</li>
+</ul>
 
-The length of a clear path is the number of visited cells of this path.
-<p>
+<p>The <strong>length of a clear path</strong> is the number of visited cells of this path.</p>
 
-<pre>
-<b>Example 1:</b>
-Input: grid = [[0,1],[1,0]]
-Output: 2
-</pre>
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-<pre>
-<b>Example 2:</b>
-Input: grid = [[0,0,0],[1,1,0],[1,1,0]]
-Output: 4
-</pre>
-
-<pre>
-<b>Example 3:</b>
-Input: grid = [[1,0,0],[1,1,0],[1,1,0]]
-Output: -1
-</pre>
+<ul>
+	<li><code>n == grid.length</code></li>
+	<li><code>n == grid[i].length</code></li>
+	<li><code>1 &lt;= n &lt;= 100</code></li>
+	<li><code>grid[i][j] is 0 or 1</code></li>
+</ul>

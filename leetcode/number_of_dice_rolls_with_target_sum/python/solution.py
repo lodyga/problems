@@ -101,5 +101,5 @@ class Solution:
 
 print(Solution().numRollsToTarget(1, 6, 3) == 1)
 print(Solution().numRollsToTarget(2, 6, 7) == 6)
-print(Solution().numRollsToTarget(3, 6, 9) == 25)
 print(Solution().numRollsToTarget(30, 30, 500) == 222616187)
+print(Solution().numRollsToTarget(3, 6, 9) == 25)

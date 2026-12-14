@@ -42,5 +42,5 @@ class Solution:
 
 print(Solution().isCompleteTree(build_tree([1, 2, 3, 4, 5, 6])) == True)
 print(Solution().isCompleteTree(build_tree([1, 2, 3, 4, 5, None, 7])) == False)
-print(Solution().isCompleteTree(build_tree([1])) == True)
 print(Solution().isCompleteTree(build_tree([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, None, None, 15])) == False)
+print(Solution().isCompleteTree(build_tree([1])) == True)

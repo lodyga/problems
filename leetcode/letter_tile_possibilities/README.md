@@ -1,27 +1,14 @@
 # Letter Tile Possibilities
 https://leetcode.com/problems/letter-tile-possibilities/
 
-<p>
-You have n  tiles, where each tile has one letter tiles[i] printed on it.
+<p>You have <code>n</code>&nbsp;&nbsp;<code>tiles</code>, where each tile has one letter <code>tiles[i]</code> printed on it.</p>
 
-Return the number of possible non-empty sequences of letters you can make using the letters printed on those tiles.
-</p>
+<p>Return <em>the number of possible non-empty sequences of letters</em> you can make using the letters printed on those <code>tiles</code>.</p>
 
-<pre>
-<b>Example 1:</b>
-Input: tiles = "AAB"
-Output: 8
-Explanation: The possible sequences are "A", "B", "AA", "AB", "BA", "AAB", "ABA", "BAA".
-</pre>
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-<pre>
-<b>Example 2:</b>
-Input: tiles = "AAABBC"
-Output: 188
-</pre>
-
-<pre>
-<b>Example 3:</b>
-Input: tiles = "V"
-Output: 1
-</pre>
+<ul>
+	<li><code>1 &lt;= tiles.length &lt;= 7</code></li>
+	<li><code>tiles</code> consists of uppercase English letters.</li>
+</ul>

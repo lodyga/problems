@@ -41,5 +41,5 @@ class Solution:
 
 print(Solution().finalPrices([8, 4, 6, 2, 3]) == [4, 2, 4, 2, 3])
 print(Solution().finalPrices([1, 2, 3, 4, 5]) == [1, 2, 3, 4, 5])
-print(Solution().finalPrices([5, 4, 3, 2, 1]) == [1, 1, 1, 1, 1])
 print(Solution().finalPrices([10, 1, 1, 6]) == [9, 0, 1, 6])
+print(Solution().finalPrices([5, 4, 3, 2, 1]) == [1, 1, 1, 1, 1])

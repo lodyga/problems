@@ -1,28 +1,13 @@
 # Construct K Palindrome Strings
 https://leetcode.com/problems/construct-k-palindrome-strings/
 
-<p>
-Given a string s and an integer k, return true if you can use all the characters in s to construct non-empty k palindrome strings or false otherwise.
-</p>
+<p>Given a string <code>s</code> and an integer <code>k</code>, return <code>true</code> if you can use all the characters in <code>s</code> to construct <strong>non-empty</strong> <code>k</code> <span data-keyword="palindrome-string" class=" cursor-pointer relative text-dark-blue-s text-sm"><button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="radix-_r_u_" data-state="closed" class="">palindrome strings</button></span> or <code>false</code> otherwise.</p>
 
-<pre>
-<b>Example 1:</b>
-Input: s = "annabelle", k = 2
-Output: true
-Explanation: You can construct two palindromes using all characters in s.
-Some possible constructions "anna" + "elble", "anbna" + "elle", "anellena" + "b"
-</pre>
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-<pre>
-<b>Example 2:</b>
-Input: s = "leetcode", k = 3
-Output: false
-Explanation: It is impossible to construct 3 palindromes using all the characters of s.
-</pre>
-
-<pre>
-<b>Example 3:</b>
-Input: s = "true", k = 4
-Output: true
-Explanation: The only possible solution is to put each character in a separate string.
-</pre>
+<ul>
+	<li><code>1 &lt;= s.length &lt;= 10<sup>5</sup></code></li>
+	<li><code>s</code> consists of lowercase English letters.</li>
+	<li><code>1 &lt;= k &lt;= 10<sup>5</sup></code></li>
+</ul>

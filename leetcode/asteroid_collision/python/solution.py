@@ -23,7 +23,7 @@ class Solution:
                     break
                 elif stack[-1] < abs(asteroid):
                     stack.pop()
-                else: #  stack[-1] > abs(asteroid):
+                else:  # stack[-1] > abs(asteroid):
                     add_asteroid = False
                     break
 

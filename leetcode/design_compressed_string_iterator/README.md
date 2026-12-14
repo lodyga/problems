@@ -2,33 +2,13 @@
 https://neetcode.io/solutions/design-compressed-string-iterator
 https://leetcode.com/problems/design-compressed-string-iterator
 
-<p>
-Design and implement a data structure for a compressed string iterator. The given compressed string will be in the form of each letter followed by a positive integer representing the number of this letter existing in the original uncompressed string.
+<p><mark data-md-highlight="">Design</mark> and implement a data structure for a <mark data-md-highlight="">compressed string iterator</mark>. The given <mark data-md-highlight="">compressed string</mark> will be in the form of each letter followed by a positive integer representing the number of this letter existing in the original un<mark data-md-highlight="">compressed string</mark>.</p>
 
-Implement the StringIterator class:
-- next() Returns the next character if the original string still has uncompressed characters, otherwise returns a white space.
-- hasNext() Returns true if there is any letter needs to be uncompressed in the original string, otherwise returns false.
-</p>
+<p>Implement the&nbsp;<mark data-md-highlight="">String</mark><mark data-md-highlight="">Iterator</mark> class:</p>
 
-<pre>
-<b>Example 1:</b>
-Input
-["StringIterator","next","next","next","next","next","next","next", "hasNext", "next", "hasNext", "next"]
-[["L1e2t1C1o1d1e1"],[],[],[],[],[],[],[],[],[],[],[]]
-Output
-[null,"L","e","e","t","C","o","d",true,"e",false," "]
+<ul> <li><code>next()</code>&nbsp;Returns <strong>the next character</strong> if the original <mark data-md-highlight="">string</mark> still has un<mark data-md-highlight="">compressed</mark> characters, otherwise returns a <strong>white space</strong>.</li> <li><code>hasNext()</code>&nbsp;Returns true if&nbsp;there is any letter needs to be un<mark data-md-highlight="">compressed</mark> in the original <mark data-md-highlight="">string</mark>, otherwise returns <code>false</code>.</li> </ul>
 
-Explanation
-StringIterator iterator = new StringIterator("L1e2t1C1o1d1e1");
-iterator.next(); // return 'L'
-iterator.next(); // return 'e'
-iterator.next(); // return 'e'
-iterator.next(); // return 't'
-iterator.next(); // return 'C'
-iterator.next(); // return 'o'
-iterator.next(); // return 'd'
-iterator.hasNext(); // return true
-iterator.next(); // return 'e'
-iterator.hasNext(); // return false
-iterator.next(); // return ' '
-</pre>
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
+
+<ul> <li><code>1 &lt;=&nbsp;<mark data-md-highlight="">compressed</mark><mark data-md-highlight="">String</mark>.length &lt;= 1000</code></li> <li><code><mark data-md-highlight="">compressed</mark><mark data-md-highlight="">String</mark></code> consists of lower-case an upper-case English letters and digits.</li> <li>The number of a single character repetitions in&nbsp;<code><mark data-md-highlight="">compressed</mark><mark data-md-highlight="">String</mark></code> is in the range <code>[1, 10^9]</code></li> <li>At most <code>100</code> calls will be made to <code>next</code> and <code>hasNext</code>.</li> </ul>
